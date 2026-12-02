@@ -1,8 +1,27 @@
 {
     "countryCode": "LT",
     "country": "Lithuania",
-    "count": 2,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Lithuania",
+            "countryCode": "LT",
+            "region": "TE",
+            "regionName": "Telsiai",
+            "city": "Plung\u0117",
+            "zip": "90001",
+            "lat": 55.9153,
+            "lon": 21.8427,
+            "timezone": "Europe/Vilnius",
+            "isp": "KLI",
+            "org": "",
+            "as": "AS43627 UAB \"Besmegeniai\"",
+            "query": "46.36.74.66",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.45
+        },
         {
             "status": "success",
             "country": "Lithuania",
@@ -20,7 +39,7 @@
             "query": "93.93.61.153",
             "type": "socks4",
             "port": "1080",
-            "response_time": 7.67
+            "response_time": 3.53
         },
         {
             "status": "success",
@@ -36,10 +55,10 @@
             "isp": "UAB Delska Lithuania",
             "org": "UAB Rakrejus",
             "as": "AS62282 UAB Rakrejus",
-            "query": "185.193.26.120",
-            "type": "socks4",
+            "query": "185.193.25.181",
+            "type": "socks5",
             "port": "9050",
-            "response_time": 8.85
+            "response_time": 14.91
         }
     ]
 }
