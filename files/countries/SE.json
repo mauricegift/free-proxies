@@ -1,7 +1,7 @@
 {
     "countryCode": "SE",
     "country": "Sweden",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "171.25.158.95",
             "type": "socks5",
             "port": "1080",
-            "response_time": 5.93
+            "response_time": 1.72
+        },
+        {
+            "status": "success",
+            "country": "Sweden",
+            "countryCode": "SE",
+            "region": "N",
+            "regionName": "Halland County",
+            "city": "Halmstad",
+            "zip": "302 28",
+            "lat": 56.6732,
+            "lon": 12.8598,
+            "timezone": "Europe/Stockholm",
+            "isp": "Bahnhof Internet",
+            "org": "Bahnhof AB",
+            "as": "AS8473 Bahnhof AB",
+            "query": "46.59.120.87",
+            "type": "http",
+            "port": "81",
+            "response_time": 3.91
         }
     ]
 }
