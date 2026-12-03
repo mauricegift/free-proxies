@@ -1,7 +1,7 @@
 {
     "countryCode": "MY",
     "country": "Malaysia",
-    "count": 14,
+    "count": 11,
     "proxies": [
         {
             "status": "success",
@@ -18,28 +18,28 @@
             "org": "Alibaba Cloud - MY",
             "as": "AS45102 Alibaba (US) Technology Co., Ltd.",
             "query": "47.254.213.60",
+            "type": "http",
+            "port": "1081",
+            "response_time": 1.1
+        },
+        {
+            "status": "success",
+            "country": "Malaysia",
+            "countryCode": "MY",
+            "region": "14",
+            "regionName": "Kuala Lumpur",
+            "city": "Kuala Lumpur",
+            "zip": "55100",
+            "lat": 3.139,
+            "lon": 101.72,
+            "timezone": "Asia/Kuala_Lumpur",
+            "isp": "TM TECHNOLOGY SERVICES SDN BHD",
+            "org": "Adsl Streamyx",
+            "as": "AS4788 TM TECHNOLOGY SERVICES SDN. BHD.",
+            "query": "175.139.200.17",
             "type": "socks4",
-            "port": "1081",
-            "response_time": 1.16
-        },
-        {
-            "status": "success",
-            "country": "Malaysia",
-            "countryCode": "MY",
-            "region": "14",
-            "regionName": "Kuala Lumpur",
-            "city": "Kuala Lumpur",
-            "zip": "50515",
-            "lat": 3.1408,
-            "lon": 101.6852,
-            "timezone": "Asia/Kuala_Lumpur",
-            "isp": "Alibaba Cloud LLC",
-            "org": "Alibaba Cloud - MY",
-            "as": "AS45102 Alibaba (US) Technology Co., Ltd.",
-            "query": "47.254.213.60",
-            "type": "socks5",
-            "port": "1081",
-            "response_time": 1.16
+            "port": "4153",
+            "response_time": 1.28
         },
         {
             "status": "success",
@@ -57,8 +57,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "56.68.116.64",
             "type": "http",
-            "port": "5555",
-            "response_time": 2.29
+            "port": "48247",
+            "response_time": 2.64
         },
         {
             "status": "success",
@@ -76,7 +76,7 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "56.68.116.64",
             "type": "http",
-            "port": "35037",
+            "port": "26951",
             "response_time": 2.77
         },
         {
@@ -96,7 +96,7 @@
             "query": "56.68.116.64",
             "type": "http",
             "port": "10086",
-            "response_time": 2.88
+            "response_time": 2.81
         },
         {
             "status": "success",
@@ -114,8 +114,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "56.68.116.64",
             "type": "http",
-            "port": "18398",
-            "response_time": 3.03
+            "port": "5019",
+            "response_time": 2.97
         },
         {
             "status": "success",
@@ -133,8 +133,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "56.68.116.64",
             "type": "http",
-            "port": "18898",
-            "response_time": 3.07
+            "port": "21002",
+            "response_time": 3.08
         },
         {
             "status": "success",
@@ -143,17 +143,17 @@
             "region": "14",
             "regionName": "Kuala Lumpur",
             "city": "Kuala Lumpur",
-            "zip": "55100",
-            "lat": 3.139,
-            "lon": 101.72,
+            "zip": "",
+            "lat": 3.1412,
+            "lon": 101.68653,
             "timezone": "Asia/Kuala_Lumpur",
-            "isp": "TM TECHNOLOGY SERVICES SDN BHD",
-            "org": "Adsl Streamyx",
-            "as": "AS4788 TM TECHNOLOGY SERVICES SDN. BHD.",
-            "query": "175.139.200.17",
-            "type": "socks4",
-            "port": "4153",
-            "response_time": 3.28
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-southeast-5)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "43.216.197.62",
+            "type": "http",
+            "port": "34340",
+            "response_time": 3.16
         },
         {
             "status": "success",
@@ -171,8 +171,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "56.68.116.64",
             "type": "http",
-            "port": "2706",
-            "response_time": 4.0
+            "port": "52083",
+            "response_time": 3.24
         },
         {
             "status": "success",
@@ -190,8 +190,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "56.68.116.64",
             "type": "http",
-            "port": "1062",
-            "response_time": 4.92
+            "port": "5555",
+            "response_time": 4.08
         },
         {
             "status": "success",
@@ -210,64 +210,7 @@
             "query": "113.23.230.90",
             "type": "http",
             "port": "8080",
-            "response_time": 5.8
-        },
-        {
-            "status": "success",
-            "country": "Malaysia",
-            "countryCode": "MY",
-            "region": "14",
-            "regionName": "Kuala Lumpur",
-            "city": "Kuala Lumpur",
-            "zip": "",
-            "lat": 3.1412,
-            "lon": 101.68653,
-            "timezone": "Asia/Kuala_Lumpur",
-            "isp": "Amazon.com",
-            "org": "AWS EC2 (ap-southeast-5)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "56.68.116.64",
-            "type": "http",
-            "port": "48247",
-            "response_time": 6.14
-        },
-        {
-            "status": "success",
-            "country": "Malaysia",
-            "countryCode": "MY",
-            "region": "08",
-            "regionName": "Perak",
-            "city": "Ipoh",
-            "zip": "31400",
-            "lat": 4.6117,
-            "lon": 101.1045,
-            "timezone": "Asia/Kuala_Lumpur",
-            "isp": "TM TECHNOLOGY SERVICES SDN BHD",
-            "org": "TM Technology Services",
-            "as": "AS4788 TM TECHNOLOGY SERVICES SDN. BHD.",
-            "query": "219.93.248.80",
-            "type": "socks4",
-            "port": "4153",
-            "response_time": 7.12
-        },
-        {
-            "status": "success",
-            "country": "Malaysia",
-            "countryCode": "MY",
-            "region": "04",
-            "regionName": "Melaka",
-            "city": "Malacca",
-            "zip": "75250",
-            "lat": 2.23,
-            "lon": 102.2369,
-            "timezone": "Asia/Kuala_Lumpur",
-            "isp": "TM TECHNOLOGY SERVICES SDN BHD",
-            "org": "Unifi Home",
-            "as": "AS4788 TM TECHNOLOGY SERVICES SDN. BHD.",
-            "query": "180.74.105.95",
-            "type": "http",
-            "port": "8080",
-            "response_time": 11.99
+            "response_time": 6.45
         }
     ]
 }
