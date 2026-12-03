@@ -1,7 +1,7 @@
 {
     "countryCode": "AT",
     "country": "Austria",
-    "count": 1,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,45 @@
             "query": "185.196.178.238",
             "type": "socks4",
             "port": "60606",
-            "response_time": 1.27
+            "response_time": 1.06
+        },
+        {
+            "status": "success",
+            "country": "Austria",
+            "countryCode": "AT",
+            "region": "6",
+            "regionName": "Styria",
+            "city": "Ratsch an der Weinstra\u00dfe",
+            "zip": "8462",
+            "lat": 46.6894,
+            "lon": 15.5711,
+            "timezone": "Europe/Vienna",
+            "isp": "customers with static IP",
+            "org": "",
+            "as": "AS25255 ==> TELE2 AUSTRIA <==",
+            "query": "178.115.236.219",
+            "type": "http",
+            "port": "8080",
+            "response_time": 4.21
+        },
+        {
+            "status": "success",
+            "country": "Austria",
+            "countryCode": "AT",
+            "region": "4",
+            "regionName": "Upper Austria",
+            "city": "Ansfelden",
+            "zip": "4052",
+            "lat": 48.2134,
+            "lon": 14.2875,
+            "timezone": "Europe/Vienna",
+            "isp": "LIWEST Kabelmedien GmbH",
+            "org": "LIWEST",
+            "as": "AS12605 LIWEST Kabelmedien GmbH",
+            "query": "90.146.196.18",
+            "type": "http",
+            "port": "8080",
+            "response_time": 6.28
         }
     ]
 }
