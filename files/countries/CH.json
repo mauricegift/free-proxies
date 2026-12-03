@@ -1,8 +1,27 @@
 {
     "countryCode": "CH",
     "country": "Switzerland",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Switzerland",
+            "countryCode": "CH",
+            "region": "ZH",
+            "regionName": "Zurich",
+            "city": "Zurich",
+            "zip": "",
+            "lat": 47.36667,
+            "lon": 8.55,
+            "timezone": "Europe/Zurich",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (eu-central-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "16.18.22.211",
+            "type": "http",
+            "port": "42187",
+            "response_time": 1.84
+        },
         {
             "status": "success",
             "country": "Switzerland",
@@ -19,8 +38,8 @@
             "as": "AS264617 GRUPO PANAGLOBAL 15 S.A",
             "query": "185.191.239.248",
             "type": "http",
-            "port": "8080",
-            "response_time": 8.65
+            "port": "3128",
+            "response_time": 3.74
         }
     ]
 }
