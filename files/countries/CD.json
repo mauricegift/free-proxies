@@ -1,7 +1,7 @@
 {
     "countryCode": "CD",
     "country": "Democratic Republic of the Congo",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -14,13 +14,32 @@
             "lat": -4.32758,
             "lon": 15.3136,
             "timezone": "Africa/Kinshasa",
-            "isp": "Orioncom SPRL",
-            "org": "Orioncom",
-            "as": "AS37638 Orioncom SPRL",
-            "query": "102.222.231.25",
-            "type": "http",
-            "port": "2333",
-            "response_time": 11.93
+            "isp": "Global Broadband Solution Inc",
+            "org": "Global Broadband Solution",
+            "as": "AS43256 Global Broadband Solution Inc",
+            "query": "217.171.94.166",
+            "type": "socks5",
+            "port": "1081",
+            "response_time": 3.26
+        },
+        {
+            "status": "success",
+            "country": "Democratic Republic of the Congo",
+            "countryCode": "CD",
+            "region": "TA",
+            "regionName": "Tanganyika",
+            "city": "Kalemie",
+            "zip": "",
+            "lat": -5.94749,
+            "lon": 29.1947,
+            "timezone": "Africa/Lubumbashi",
+            "isp": "Global Broadband Solution Inc",
+            "org": "Global Broadband Solution",
+            "as": "AS43076 Global Broadband Solution Inc",
+            "query": "217.171.85.178",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.99
         }
     ]
 }
