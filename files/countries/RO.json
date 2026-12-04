@@ -1,26 +1,45 @@
 {
     "countryCode": "RO",
     "country": "Romania",
-    "count": 2,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
             "country": "Romania",
             "countryCode": "RO",
-            "region": "B",
-            "regionName": "Bucharest",
-            "city": "Bucharest",
-            "zip": "020335",
-            "lat": 44.4205,
-            "lon": 26.169,
+            "region": "OT",
+            "regionName": "Olt",
+            "city": "Criva de Sus",
+            "zip": "235500",
+            "lat": 44.3773,
+            "lon": 24.3185,
             "timezone": "Europe/Bucharest",
-            "isp": "FlokiNET ehf",
-            "org": "FlokiNET Romania",
-            "as": "AS200651 FlokiNET ehf",
-            "query": "185.100.85.64",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 0.95
+            "isp": "Vodafone RO",
+            "org": "Vodafone Romania S.A.",
+            "as": "AS12302 Vodafone Romania S.A.",
+            "query": "81.12.169.254",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 0.37
+        },
+        {
+            "status": "success",
+            "country": "Romania",
+            "countryCode": "RO",
+            "region": "MS",
+            "regionName": "Mure\u0219 County",
+            "city": "T\u00e2rgu Mure\u015f",
+            "zip": "540027",
+            "lat": 46.5428,
+            "lon": 24.5692,
+            "timezone": "Europe/Bucharest",
+            "isp": "RCS & RDS",
+            "org": "RCS & RDS Business",
+            "as": "AS8708 RCS & RDS",
+            "query": "81.18.90.43",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 1.28
         },
         {
             "status": "success",
@@ -39,7 +58,26 @@
             "query": "92.86.92.126",
             "type": "socks4",
             "port": "42740",
-            "response_time": 2.45
+            "response_time": 3.5
+        },
+        {
+            "status": "success",
+            "country": "Romania",
+            "countryCode": "RO",
+            "region": "SB",
+            "regionName": "Sibiu County",
+            "city": "Sibiu",
+            "zip": "550003",
+            "lat": 45.8017,
+            "lon": 24.1455,
+            "timezone": "Europe/Bucharest",
+            "isp": "RCS & RDS",
+            "org": "RCS & RDS Business",
+            "as": "AS8708 RCS & RDS",
+            "query": "86.121.33.98",
+            "type": "http",
+            "port": "80",
+            "response_time": 12.54
         }
     ]
 }
