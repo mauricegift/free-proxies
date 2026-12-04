@@ -1,8 +1,46 @@
 {
     "countryCode": "HU",
     "country": "Hungary",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Hungary",
+            "countryCode": "HU",
+            "region": "BU",
+            "regionName": "Budapest",
+            "city": "Budapest",
+            "zip": "1007",
+            "lat": 47.4979,
+            "lon": 19.0402,
+            "timezone": "Europe/Budapest",
+            "isp": "Dravanet",
+            "org": "Dravanet Co Ltd",
+            "as": "AS197248 Dravanet Co Ltd.",
+            "query": "109.61.117.11",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 2.44
+        },
+        {
+            "status": "success",
+            "country": "Hungary",
+            "countryCode": "HU",
+            "region": "BU",
+            "regionName": "Budapest",
+            "city": "Budapest",
+            "zip": "1007",
+            "lat": 47.4979,
+            "lon": 19.0402,
+            "timezone": "Europe/Budapest",
+            "isp": "2Connect Telecommunications Infrastructure & Network Services Ltd.",
+            "org": "One Hungary Ltd",
+            "as": "AS21334 2Connect Telecommunications Infrastructure & Network Services Ltd.",
+            "query": "89.135.59.71",
+            "type": "http",
+            "port": "8090",
+            "response_time": 4.09
+        },
         {
             "status": "success",
             "country": "Hungary",
@@ -20,7 +58,7 @@
             "query": "89.132.170.211",
             "type": "socks4",
             "port": "4145",
-            "response_time": 2.78
+            "response_time": 5.41
         }
     ]
 }
