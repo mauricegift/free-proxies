@@ -1,7 +1,7 @@
 {
     "countryCode": "GR",
     "country": "Greece",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "84.205.229.213",
             "type": "socks5",
             "port": "8080",
-            "response_time": 0.46
+            "response_time": 1.14
+        },
+        {
+            "status": "success",
+            "country": "Greece",
+            "countryCode": "GR",
+            "region": "M",
+            "regionName": "Crete",
+            "city": "Episkopi",
+            "zip": "740 55",
+            "lat": 35.3282,
+            "lon": 24.3353,
+            "timezone": "Europe/Athens",
+            "isp": "OTEnet",
+            "org": "OTEnet S.A.",
+            "as": "AS6799 Ote SA (Hellenic Telecommunications Organisation)",
+            "query": "94.68.245.147",
+            "type": "http",
+            "port": "8080",
+            "response_time": 2.74
         }
     ]
 }
