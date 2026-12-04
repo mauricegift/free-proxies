@@ -1,26 +1,26 @@
 {
     "countryCode": "AU",
     "country": "Australia",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
             "country": "Australia",
             "countryCode": "AU",
-            "region": "VIC",
-            "regionName": "Victoria",
-            "city": "Melbourne",
+            "region": "NSW",
+            "regionName": "New South Wales",
+            "city": "Sydney",
             "zip": "",
-            "lat": -37.814,
-            "lon": 144.96332,
-            "timezone": "Australia/Melbourne",
-            "isp": "Amazon.com",
-            "org": "AWS EC2 (ap-southeast-4)",
+            "lat": -33.86785,
+            "lon": 151.20732,
+            "timezone": "Australia/Sydney",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ap-southeast-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.51.5.77",
+            "query": "13.239.253.213",
             "type": "http",
-            "port": "1011",
-            "response_time": 3.75
+            "port": "13631",
+            "response_time": 3.28
         },
         {
             "status": "success",
@@ -38,8 +38,27 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "16.51.5.77",
             "type": "http",
-            "port": "58605",
-            "response_time": 4.8
+            "port": "2775",
+            "response_time": 3.8
+        },
+        {
+            "status": "success",
+            "country": "Australia",
+            "countryCode": "AU",
+            "region": "QLD",
+            "regionName": "Queensland",
+            "city": "Brisbane",
+            "zip": "4000",
+            "lat": -27.4683,
+            "lon": 153.0322,
+            "timezone": "Australia/Brisbane",
+            "isp": "Telstra Internet",
+            "org": "",
+            "as": "AS1221 Telstra Limited",
+            "query": "144.139.247.178",
+            "type": "http",
+            "port": "58000",
+            "response_time": 5.4
         }
     ]
 }
