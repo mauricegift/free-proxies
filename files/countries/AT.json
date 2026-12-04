@@ -1,27 +1,8 @@
 {
     "countryCode": "AT",
     "country": "Austria",
-    "count": 3,
+    "count": 5,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Austria",
-            "countryCode": "AT",
-            "region": "6",
-            "regionName": "Styria",
-            "city": "Bruck an der Mur",
-            "zip": "8600",
-            "lat": 47.4194,
-            "lon": 15.2842,
-            "timezone": "Europe/Vienna",
-            "isp": "A1 Telekom Austria AG",
-            "org": "A1 Telekom Austria AG",
-            "as": "AS8447 A1 Telekom Austria AG",
-            "query": "178.189.56.158",
-            "type": "socks4",
-            "port": "4153",
-            "response_time": 0.39
-        },
         {
             "status": "success",
             "country": "Austria",
@@ -39,7 +20,26 @@
             "query": "185.196.178.238",
             "type": "socks4",
             "port": "60606",
-            "response_time": 1.25
+            "response_time": 0.25
+        },
+        {
+            "status": "success",
+            "country": "Austria",
+            "countryCode": "AT",
+            "region": "6",
+            "regionName": "Styria",
+            "city": "Bruck an der Mur",
+            "zip": "8600",
+            "lat": 47.4194,
+            "lon": 15.2842,
+            "timezone": "Europe/Vienna",
+            "isp": "A1 Telekom Austria AG",
+            "org": "A1 Telekom Austria AG",
+            "as": "AS8447 A1 Telekom Austria AG",
+            "query": "178.189.56.158",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 1.3
         },
         {
             "status": "success",
@@ -58,7 +58,45 @@
             "query": "83.218.186.22",
             "type": "socks4",
             "port": "5678",
-            "response_time": 2.08
+            "response_time": 1.87
+        },
+        {
+            "status": "success",
+            "country": "Austria",
+            "countryCode": "AT",
+            "region": "6",
+            "regionName": "Styria",
+            "city": "Ratsch an der Weinstra\u00dfe",
+            "zip": "8462",
+            "lat": 46.6894,
+            "lon": 15.5711,
+            "timezone": "Europe/Vienna",
+            "isp": "customers with static IP",
+            "org": "",
+            "as": "AS25255 ==> TELE2 AUSTRIA <==",
+            "query": "178.115.236.219",
+            "type": "http",
+            "port": "8080",
+            "response_time": 5.05
+        },
+        {
+            "status": "success",
+            "country": "Austria",
+            "countryCode": "AT",
+            "region": "4",
+            "regionName": "Upper Austria",
+            "city": "Ansfelden",
+            "zip": "4052",
+            "lat": 48.2134,
+            "lon": 14.2875,
+            "timezone": "Europe/Vienna",
+            "isp": "LIWEST Kabelmedien GmbH",
+            "org": "LIWEST",
+            "as": "AS12605 LIWEST Kabelmedien GmbH",
+            "query": "90.146.196.18",
+            "type": "http",
+            "port": "8080",
+            "response_time": 8.87
         }
     ]
 }
