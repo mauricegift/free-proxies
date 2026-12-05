@@ -1,7 +1,7 @@
 {
     "countryCode": "PT",
     "country": "Portugal",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "185.228.160.145",
             "type": "socks4",
             "port": "1080",
-            "response_time": 7.51
+            "response_time": 7.45
+        },
+        {
+            "status": "success",
+            "country": "Portugal",
+            "countryCode": "PT",
+            "region": "13",
+            "regionName": "Porto",
+            "city": "Porto",
+            "zip": "4000-001",
+            "lat": 41.1459,
+            "lon": -8.6169,
+            "timezone": "Europe/Lisbon",
+            "isp": "Vodafone Portugal",
+            "org": "Vodafone Telecel, Comunicacoes Pessoais, SA",
+            "as": "AS12353 Vodafone Portugal",
+            "query": "94.60.14.97",
+            "type": "http",
+            "port": "3128",
+            "response_time": 8.15
         }
     ]
 }
