@@ -1,7 +1,7 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 3,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,26 +20,26 @@
             "query": "188.0.153.235",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.43
+            "response_time": 1.22
         },
         {
             "status": "success",
             "country": "Kazakhstan",
             "countryCode": "KZ",
-            "region": "43",
-            "regionName": "Kyzylorda",
-            "city": "Kyzylorda",
+            "region": "75",
+            "regionName": "Almaty",
+            "city": "Almaty",
             "zip": "",
-            "lat": 44.8496,
-            "lon": 65.5155,
-            "timezone": "Asia/Qyzylorda",
-            "isp": "JSC Kazakhtelecom",
-            "org": "Kgushkolaimsatpaeva",
-            "as": "AS9198 JSC Kazakhtelecom",
-            "query": "31.169.30.214",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 2.0
+            "lat": 43.2525,
+            "lon": 76.9115,
+            "timezone": "Asia/Almaty",
+            "isp": "Kazakhstan Network Communication LLP",
+            "org": "",
+            "as": "AS58289 Kazakhstan Network Communication LLP",
+            "query": "92.240.243.117",
+            "type": "http",
+            "port": "81",
+            "response_time": 3.52
         },
         {
             "status": "success",
@@ -58,7 +58,26 @@
             "query": "37.151.124.215",
             "type": "http",
             "port": "3128",
-            "response_time": 3.51
+            "response_time": 9.36
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "75",
+            "regionName": "Almaty",
+            "city": "Almaty",
+            "zip": "050000",
+            "lat": 43.2525,
+            "lon": 76.9115,
+            "timezone": "Asia/Almaty",
+            "isp": "NLS Kazakhstan LLC",
+            "org": "NLS Kazakhstan LLC",
+            "as": "AS200590 NLS Kazakhstan LLC",
+            "query": "82.115.62.140",
+            "type": "http",
+            "port": "81",
+            "response_time": 10.1
         }
     ]
 }
