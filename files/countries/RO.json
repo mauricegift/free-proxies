@@ -1,26 +1,26 @@
 {
     "countryCode": "RO",
     "country": "Romania",
-    "count": 3,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
             "country": "Romania",
             "countryCode": "RO",
-            "region": "B",
-            "regionName": "Bucharest",
-            "city": "Bucharest",
-            "zip": "020335",
-            "lat": 44.4205,
-            "lon": 26.169,
+            "region": "CT",
+            "regionName": "Constan\u021ba County",
+            "city": "N\u0103vodari",
+            "zip": "905700",
+            "lat": 44.3192,
+            "lon": 28.5956,
             "timezone": "Europe/Bucharest",
-            "isp": "FlokiNET ehf",
-            "org": "FlokiNET Romania",
-            "as": "AS200651 FlokiNET ehf",
-            "query": "185.100.85.64",
+            "isp": "Orasul Navodari - Primarie",
+            "org": "",
+            "as": "AS39347 STYLISH BY A&L SRL",
+            "query": "89.33.93.134",
             "type": "socks5",
-            "port": "1080",
-            "response_time": 0.71
+            "port": "30000",
+            "response_time": 1.59
         },
         {
             "status": "success",
@@ -39,7 +39,26 @@
             "query": "81.196.198.208",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.72
+            "response_time": 3.6
+        },
+        {
+            "status": "success",
+            "country": "Romania",
+            "countryCode": "RO",
+            "region": "CV",
+            "regionName": "Covasna County",
+            "city": "Sfantu Gheorghe",
+            "zip": "520008",
+            "lat": 45.8647,
+            "lon": 25.7862,
+            "timezone": "Europe/Bucharest",
+            "isp": "Alter-NET SRL",
+            "org": "Alter-NET SRL",
+            "as": "AS39531 Alter-NET SRL",
+            "query": "194.50.50.100",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 4.55
         },
         {
             "status": "success",
@@ -58,7 +77,7 @@
             "query": "86.125.19.21",
             "type": "http",
             "port": "8080",
-            "response_time": 3.5
+            "response_time": 4.83
         }
     ]
 }
