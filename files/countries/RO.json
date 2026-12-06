@@ -1,27 +1,8 @@
 {
     "countryCode": "RO",
     "country": "Romania",
-    "count": 4,
+    "count": 3,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Romania",
-            "countryCode": "RO",
-            "region": "MS",
-            "regionName": "Mure\u0219 County",
-            "city": "T\u00e2rgu Mure\u015f",
-            "zip": "540027",
-            "lat": 46.5428,
-            "lon": 24.5692,
-            "timezone": "Europe/Bucharest",
-            "isp": "RCS & RDS",
-            "org": "RCS & RDS Business",
-            "as": "AS8708 RCS & RDS",
-            "query": "81.18.90.43",
-            "type": "socks4",
-            "port": "4153",
-            "response_time": 0.25
-        },
         {
             "status": "success",
             "country": "Romania",
@@ -45,25 +26,6 @@
             "status": "success",
             "country": "Romania",
             "countryCode": "RO",
-            "region": "CV",
-            "regionName": "Covasna County",
-            "city": "Sfantu Gheorghe",
-            "zip": "520008",
-            "lat": 45.8647,
-            "lon": 25.7862,
-            "timezone": "Europe/Bucharest",
-            "isp": "Alter-NET SRL",
-            "org": "Alter-NET SRL",
-            "as": "AS39531 Alter-NET SRL",
-            "query": "194.50.50.100",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 1.46
-        },
-        {
-            "status": "success",
-            "country": "Romania",
-            "countryCode": "RO",
             "region": "B",
             "regionName": "Bucharest",
             "city": "Bucharest",
@@ -77,7 +39,26 @@
             "query": "185.100.85.64",
             "type": "socks5",
             "port": "1080",
-            "response_time": 2.37
+            "response_time": 0.67
+        },
+        {
+            "status": "success",
+            "country": "Romania",
+            "countryCode": "RO",
+            "region": "TM",
+            "regionName": "Timi\u0219 County",
+            "city": "F\u0103get",
+            "zip": "305300",
+            "lat": 45.85,
+            "lon": 22.1833,
+            "timezone": "Europe/Bucharest",
+            "isp": "DAM TELECOM SERVICES SRL",
+            "org": "DAM TELECOM SERVICES SRL",
+            "as": "AS214529 DAM TELECOM SERVICES SRL",
+            "query": "188.211.30.65",
+            "type": "http",
+            "port": "8787",
+            "response_time": 13.38
         }
     ]
 }
