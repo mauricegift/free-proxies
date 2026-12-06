@@ -1,7 +1,7 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 4,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "95.182.107.210",
             "type": "socks4",
             "port": "1080",
-            "response_time": 0.83
+            "response_time": 0.82
         },
         {
             "status": "success",
@@ -29,36 +29,55 @@
             "region": "75",
             "regionName": "Almaty",
             "city": "Almaty",
-            "zip": "",
-            "lat": 43.2525,
-            "lon": 76.9115,
+            "zip": "050000",
+            "lat": 43.2511,
+            "lon": 76.9447,
             "timezone": "Asia/Almaty",
-            "isp": "Kazakhstan Network Communication LLP",
-            "org": "",
-            "as": "AS58289 Kazakhstan Network Communication LLP",
-            "query": "92.240.243.117",
-            "type": "http",
-            "port": "81",
-            "response_time": 2.07
+            "isp": "JSC Kazakhtelecom",
+            "org": "JSC Kazakhtelecom",
+            "as": "AS50482 JSC Kazakhtelecom",
+            "query": "212.154.248.46",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.4
         },
         {
             "status": "success",
             "country": "Kazakhstan",
             "countryCode": "KZ",
-            "region": "71",
-            "regionName": "Astana",
-            "city": "Astana",
-            "zip": "010000",
-            "lat": 51.1655,
-            "lon": 71.4272,
+            "region": "43",
+            "regionName": "Kyzylorda",
+            "city": "Kyzylorda",
+            "zip": "",
+            "lat": 44.8496,
+            "lon": 65.5155,
+            "timezone": "Asia/Qyzylorda",
+            "isp": "JSC Kazakhtelecom",
+            "org": "Kgushkolaimsatpaeva",
+            "as": "AS9198 JSC Kazakhtelecom",
+            "query": "31.169.30.214",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 5.06
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "75",
+            "regionName": "Almaty",
+            "city": "Almaty",
+            "zip": "050000",
+            "lat": 43.238,
+            "lon": 76.8829,
             "timezone": "Asia/Almaty",
-            "isp": "TTC Network",
-            "org": "",
-            "as": "AS41798 JSC Transtelecom",
-            "query": "91.185.20.162",
-            "type": "http",
-            "port": "8080",
-            "response_time": 3.63
+            "isp": "JSC Kazakhtelecom",
+            "org": "ITSpace",
+            "as": "AS9198 JSC Kazakhtelecom",
+            "query": "95.56.242.36",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 5.9
         },
         {
             "status": "success",
@@ -77,7 +96,7 @@
             "query": "37.221.202.30",
             "type": "http",
             "port": "8080",
-            "response_time": 4.11
+            "response_time": 7.92
         }
     ]
 }
