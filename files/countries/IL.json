@@ -1,7 +1,7 @@
 {
     "countryCode": "IL",
     "country": "Israel",
-    "count": 4,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -19,8 +19,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "51.85.44.149",
             "type": "http",
-            "port": "8928",
-            "response_time": 2.09
+            "port": "55322",
+            "response_time": 1.15
         },
         {
             "status": "success",
@@ -38,8 +38,27 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "51.85.44.149",
             "type": "http",
-            "port": "891",
-            "response_time": 3.77
+            "port": "12026",
+            "response_time": 1.79
+        },
+        {
+            "status": "success",
+            "country": "Israel",
+            "countryCode": "IL",
+            "region": "",
+            "regionName": "Judea and Samaria Area",
+            "city": "Dolev",
+            "zip": "",
+            "lat": 31.9147,
+            "lon": 35.2068,
+            "timezone": "Asia/Hebron",
+            "isp": "BNET network",
+            "org": "BCI Telecommunication & Advanced Technology Company",
+            "as": "AS47253 BCI Telecommunication & Advanced Technology Company",
+            "query": "93.184.7.73",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 3.7
         },
         {
             "status": "success",
@@ -49,35 +68,35 @@
             "regionName": "Tel Aviv",
             "city": "Tel Aviv",
             "zip": "",
-            "lat": 32.0804,
-            "lon": 34.7807,
+            "lat": 32.08088,
+            "lon": 34.78057,
             "timezone": "Asia/Jerusalem",
-            "isp": "ITC NG ltd",
-            "org": "ITC NG ltd",
-            "as": "AS202940 ITC NG ltd",
-            "query": "147.236.181.86",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (il-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "51.85.44.149",
             "type": "http",
-            "port": "50009",
-            "response_time": 5.31
+            "port": "21302",
+            "response_time": 4.15
         },
         {
             "status": "success",
             "country": "Israel",
             "countryCode": "IL",
-            "region": "HA",
-            "regionName": "Haifa",
-            "city": "Haifa",
-            "zip": "35085",
-            "lat": 32.794,
-            "lon": 34.9895,
+            "region": "TA",
+            "regionName": "Tel Aviv",
+            "city": "Tel Aviv",
+            "zip": "",
+            "lat": 32.08088,
+            "lon": 34.78057,
             "timezone": "Asia/Jerusalem",
-            "isp": "O.M.C. COMPUTERS & COMMUNICATIONS LTD",
-            "org": "Cloudwebmanage IL HA",
-            "as": "AS44709 O.M.C. COMPUTERS & COMMUNICATIONS LTD",
-            "query": "83.229.73.113",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (il-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "51.85.44.149",
             "type": "http",
-            "port": "13554",
-            "response_time": 10.02
+            "port": "8631",
+            "response_time": 5.0
         }
     ]
 }
