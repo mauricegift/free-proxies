@@ -1,8 +1,27 @@
 {
     "countryCode": "AU",
     "country": "Australia",
-    "count": 3,
+    "count": 4,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Australia",
+            "countryCode": "AU",
+            "region": "NSW",
+            "regionName": "New South Wales",
+            "city": "Sydney",
+            "zip": "2017",
+            "lat": -33.9062,
+            "lon": 151.2107,
+            "timezone": "Australia/Sydney",
+            "isp": "Aussie Broadband",
+            "org": "Aussie Broadband Ltd",
+            "as": "AS4764 Aussie Fibre Pty Ltd",
+            "query": "159.196.163.64",
+            "type": "socks5",
+            "port": "80",
+            "response_time": 1.64
+        },
         {
             "status": "success",
             "country": "Australia",
@@ -10,17 +29,17 @@
             "region": "VIC",
             "regionName": "Victoria",
             "city": "Melbourne",
-            "zip": "",
-            "lat": -37.814,
-            "lon": 144.96332,
+            "zip": "3000",
+            "lat": -37.8159,
+            "lon": 144.9669,
             "timezone": "Australia/Melbourne",
-            "isp": "Amazon.com",
-            "org": "AWS EC2 (ap-southeast-4)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.51.53.116",
+            "isp": "AAPT Limited",
+            "org": "AAPT Limited",
+            "as": "AS2764 AAPT Limited",
+            "query": "61.29.96.146",
             "type": "http",
-            "port": "37101",
-            "response_time": 3.06
+            "port": "8000",
+            "response_time": 4.04
         },
         {
             "status": "success",
@@ -38,27 +57,27 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "13.239.253.213",
             "type": "http",
-            "port": "3128",
-            "response_time": 4.31
+            "port": "16186",
+            "response_time": 4.17
         },
         {
             "status": "success",
             "country": "Australia",
             "countryCode": "AU",
-            "region": "QLD",
-            "regionName": "Queensland",
-            "city": "Brisbane",
-            "zip": "4113",
-            "lat": -27.5996,
-            "lon": 153.0799,
-            "timezone": "Australia/Brisbane",
-            "isp": "Host Networks",
-            "org": "Brander Group Inc",
-            "as": "AS4851 Host Networks",
-            "query": "202.174.103.98",
+            "region": "NSW",
+            "regionName": "New South Wales",
+            "city": "Sydney",
+            "zip": "2000",
+            "lat": -33.8715,
+            "lon": 151.2006,
+            "timezone": "Australia/Sydney",
+            "isp": "OVH SAS",
+            "org": "OVH Australia PTY LTD",
+            "as": "AS16276 OVH SAS",
+            "query": "139.99.171.39",
             "type": "http",
-            "port": "3128",
-            "response_time": 4.67
+            "port": "80",
+            "response_time": 7.03
         }
     ]
 }
