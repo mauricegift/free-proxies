@@ -1,8 +1,46 @@
 {
     "countryCode": "MY",
     "country": "Malaysia",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Malaysia",
+            "countryCode": "MY",
+            "region": "14",
+            "regionName": "Kuala Lumpur",
+            "city": "Kuala Lumpur",
+            "zip": "55100",
+            "lat": 3.139,
+            "lon": 101.72,
+            "timezone": "Asia/Kuala_Lumpur",
+            "isp": "TM TECHNOLOGY SERVICES SDN BHD",
+            "org": "Adsl Streamyx",
+            "as": "AS4788 TM TECHNOLOGY SERVICES SDN. BHD.",
+            "query": "175.139.200.17",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 2.17
+        },
+        {
+            "status": "success",
+            "country": "Malaysia",
+            "countryCode": "MY",
+            "region": "14",
+            "regionName": "Kuala Lumpur",
+            "city": "Kuala Lumpur",
+            "zip": "",
+            "lat": 3.1412,
+            "lon": 101.68653,
+            "timezone": "Asia/Kuala_Lumpur",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-southeast-5)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "43.216.197.62",
+            "type": "http",
+            "port": "44785",
+            "response_time": 2.33
+        },
         {
             "status": "success",
             "country": "Malaysia",
@@ -20,7 +58,7 @@
             "query": "1.32.57.85",
             "type": "socks4",
             "port": "5678",
-            "response_time": 2.68
+            "response_time": 5.31
         }
     ]
 }
