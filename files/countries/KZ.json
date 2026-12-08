@@ -1,26 +1,45 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "Kazakhstan",
             "countryCode": "KZ",
-            "region": "75",
-            "regionName": "Almaty",
-            "city": "Almaty",
-            "zip": "050000",
-            "lat": 43.2511,
-            "lon": 76.9447,
-            "timezone": "Asia/Almaty",
-            "isp": "JSC Kazakhtelecom",
-            "org": "JSC Kazakhtelecom",
-            "as": "AS50482 JSC Kazakhtelecom",
-            "query": "212.154.248.46",
+            "region": "23",
+            "regionName": "Atyrau Oblisi",
+            "city": "Atyrau",
+            "zip": "060011",
+            "lat": 47.1169,
+            "lon": 51.8853,
+            "timezone": "Asia/Atyrau",
+            "isp": "JSC \"KazTransCom\"",
+            "org": "Kozhan LLP",
+            "as": "AS35104 QMOBILE JSC",
+            "query": "93.185.68.82",
+            "type": "http",
+            "port": "8080",
+            "response_time": 6.44
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "47",
+            "regionName": "Mangystau",
+            "city": "Aktau",
+            "zip": "",
+            "lat": 43.6611,
+            "lon": 51.1739,
+            "timezone": "Asia/Aqtau",
+            "isp": "Jusan Mobile JSC",
+            "org": "Qmobile",
+            "as": "AS35104 QMOBILE JSC",
+            "query": "188.0.153.235",
             "type": "socks5",
             "port": "1080",
-            "response_time": 6.03
+            "response_time": 8.06
         }
     ]
 }
