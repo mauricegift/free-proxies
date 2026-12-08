@@ -1,7 +1,7 @@
 {
     "countryCode": "FI",
     "country": "Finland",
-    "count": 5,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -19,8 +19,8 @@
             "as": "AS24940 Hetzner Online GmbH",
             "query": "65.21.252.66",
             "type": "socks5",
-            "port": "10809",
-            "response_time": 1.58
+            "port": "10811",
+            "response_time": 2.37
         },
         {
             "status": "success",
@@ -39,45 +39,7 @@
             "query": "65.21.252.66",
             "type": "socks5",
             "port": "10806",
-            "response_time": 7.02
-        },
-        {
-            "status": "success",
-            "country": "Finland",
-            "countryCode": "FI",
-            "region": "18",
-            "regionName": "Uusimaa",
-            "city": "Helsinki",
-            "zip": "00121",
-            "lat": 60.1699,
-            "lon": 24.9384,
-            "timezone": "Europe/Helsinki",
-            "isp": "Chsl ONE LTD",
-            "org": "CHSL Helsinki",
-            "as": "AS210546 CHSL ONE LTD",
-            "query": "31.76.42.91",
-            "type": "http",
-            "port": "3128",
-            "response_time": 8.05
-        },
-        {
-            "status": "success",
-            "country": "Finland",
-            "countryCode": "FI",
-            "region": "18",
-            "regionName": "Uusimaa",
-            "city": "Helsinki",
-            "zip": "00100",
-            "lat": 60.1727,
-            "lon": 24.932,
-            "timezone": "Europe/Helsinki",
-            "isp": "Nekobyte International Limited",
-            "org": "Nekobyte International Limited",
-            "as": "AS206134 NEKOBYTE INTERNATIONAL LIMITED",
-            "query": "31.77.134.91",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 10.86
+            "response_time": 8.16
         },
         {
             "status": "success",
@@ -96,7 +58,26 @@
             "query": "85.92.153.31",
             "type": "socks5",
             "port": "1080",
-            "response_time": 13.22
+            "response_time": 8.38
+        },
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Helsinki",
+            "zip": "00221",
+            "lat": 60.1719,
+            "lon": 24.9347,
+            "timezone": "Europe/Helsinki",
+            "isp": "Hetzner Online GmbH",
+            "org": "HETZNER-DC",
+            "as": "AS24940 Hetzner Online GmbH",
+            "query": "46.62.246.93",
+            "type": "socks5",
+            "port": "9050",
+            "response_time": 11.77
         }
     ]
 }
