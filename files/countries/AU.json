@@ -1,7 +1,7 @@
 {
     "countryCode": "AU",
     "country": "Australia",
-    "count": 2,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,26 +20,64 @@
             "query": "13.239.253.213",
             "type": "http",
             "port": "35329",
-            "response_time": 4.17
+            "response_time": 3.78
         },
         {
             "status": "success",
             "country": "Australia",
             "countryCode": "AU",
-            "region": "VIC",
-            "regionName": "Victoria",
-            "city": "Melbourne",
-            "zip": "",
-            "lat": -37.814,
-            "lon": 144.96332,
-            "timezone": "Australia/Melbourne",
-            "isp": "Amazon.com",
-            "org": "AWS EC2 (ap-southeast-4)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.51.5.77",
+            "region": "NSW",
+            "regionName": "New South Wales",
+            "city": "Forest Lodge",
+            "zip": "2037",
+            "lat": -33.8832,
+            "lon": 151.183,
+            "timezone": "Australia/Sydney",
+            "isp": "AAPT Limited",
+            "org": "AAPT Limited",
+            "as": "AS7600 Escape.net",
+            "query": "210.8.69.101",
             "type": "http",
-            "port": "58605",
-            "response_time": 5.13
+            "port": "808",
+            "response_time": 4.08
+        },
+        {
+            "status": "success",
+            "country": "Australia",
+            "countryCode": "AU",
+            "region": "NSW",
+            "regionName": "New South Wales",
+            "city": "Sydney",
+            "zip": "",
+            "lat": -33.86785,
+            "lon": 151.20732,
+            "timezone": "Australia/Sydney",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ap-southeast-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "13.239.253.213",
+            "type": "http",
+            "port": "3862",
+            "response_time": 4.42
+        },
+        {
+            "status": "success",
+            "country": "Australia",
+            "countryCode": "AU",
+            "region": "NSW",
+            "regionName": "New South Wales",
+            "city": "Sydney",
+            "zip": "2560",
+            "lat": -34.0698,
+            "lon": 150.8409,
+            "timezone": "Australia/Sydney",
+            "isp": "iiNet Limited",
+            "org": "iiNet Limited",
+            "as": "AS4739 Internode Pty Ltd",
+            "query": "203.206.235.153",
+            "type": "socks4",
+            "port": "50042",
+            "response_time": 5.93
         }
     ]
 }
