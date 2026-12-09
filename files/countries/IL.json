@@ -1,7 +1,7 @@
 {
     "countryCode": "IL",
     "country": "Israel",
-    "count": 3,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (il-central-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.17.99.116",
+            "query": "51.16.4.39",
             "type": "http",
-            "port": "51247",
-            "response_time": 1.16
+            "port": "18497",
+            "response_time": 1.11
         },
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "51.16.4.39",
             "type": "http",
             "port": "9002",
-            "response_time": 1.81
+            "response_time": 3.89
         },
         {
             "status": "success",
@@ -49,16 +49,35 @@
             "regionName": "Tel Aviv",
             "city": "Tel Aviv",
             "zip": "",
-            "lat": 32.08088,
-            "lon": 34.78057,
+            "lat": 32.0804,
+            "lon": 34.7807,
             "timezone": "Asia/Jerusalem",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (il-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.16.4.39",
+            "isp": "ITC NG ltd",
+            "org": "ITC NG ltd",
+            "as": "AS202940 ITC NG ltd",
+            "query": "147.236.181.86",
             "type": "http",
-            "port": "40674",
-            "response_time": 3.93
+            "port": "50009",
+            "response_time": 6.93
+        },
+        {
+            "status": "success",
+            "country": "Israel",
+            "countryCode": "IL",
+            "region": "M",
+            "regionName": "Central District",
+            "city": "Petah Tikva",
+            "zip": "",
+            "lat": 32.0876,
+            "lon": 34.8739,
+            "timezone": "Asia/Jerusalem",
+            "isp": "Partner Communications",
+            "org": "",
+            "as": "AS12400 Partner Communications Ltd.",
+            "query": "2.54.100.184",
+            "type": "http",
+            "port": "8080",
+            "response_time": 13.11
         }
     ]
 }
