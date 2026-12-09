@@ -1,26 +1,26 @@
 {
     "countryCode": "IT",
     "country": "Italy",
-    "count": 4,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
             "country": "Italy",
             "countryCode": "IT",
-            "region": "82",
-            "regionName": "Sicily",
-            "city": "San Giovanni la Punta",
-            "zip": "95037",
-            "lat": 37.5767,
-            "lon": 15.096,
+            "region": "72",
+            "regionName": "Campania",
+            "city": "Naples",
+            "zip": "80132",
+            "lat": 40.8449,
+            "lon": 14.2716,
             "timezone": "Europe/Rome",
-            "isp": "INTERBUSINESS",
+            "isp": "Vodafone",
             "org": "",
-            "as": "AS3269 Telecom Italia S.p.A.",
-            "query": "79.52.108.2",
-            "type": "http",
-            "port": "8080",
-            "response_time": 2.78
+            "as": "AS30722 Fastweb SpA",
+            "query": "5.95.121.180",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 1.54
         },
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "91.192.25.158",
             "type": "socks4",
             "port": "4145",
-            "response_time": 4.05
+            "response_time": 6.73
         },
         {
             "status": "success",
@@ -47,37 +47,18 @@
             "countryCode": "IT",
             "region": "52",
             "regionName": "Tuscany",
-            "city": "Portiglioni",
-            "zip": "",
-            "lat": 42.8805,
-            "lon": 10.7793,
+            "city": "Vinci",
+            "zip": "50059",
+            "lat": 43.7828,
+            "lon": 10.9204,
             "timezone": "Europe/Rome",
-            "isp": "DIGITAL TELECOMMUNICATION SERVICES 3th",
-            "org": "Digital Telecommunication Services",
-            "as": "AS49605 Digital Telecommunication Services S.r.l.",
-            "query": "185.8.148.81",
+            "isp": "Sirius Technology SRL",
+            "org": "Sirius Technology SRL",
+            "as": "AS60501 Sirius Technology SRL",
+            "query": "149.86.203.217",
             "type": "http",
-            "port": "8085",
-            "response_time": 9.08
-        },
-        {
-            "status": "success",
-            "country": "Italy",
-            "countryCode": "IT",
-            "region": "52",
-            "regionName": "Tuscany",
-            "city": "Siena",
-            "zip": "53100",
-            "lat": 43.3218,
-            "lon": 11.3262,
-            "timezone": "Europe/Rome",
-            "isp": "Consorzio Terrecablate",
-            "org": "",
-            "as": "AS43960 Consorzio Terrecablate",
-            "query": "93.187.26.134",
-            "type": "http",
-            "port": "58080",
-            "response_time": 10.67
+            "port": "8080",
+            "response_time": 10.8
         }
     ]
 }
