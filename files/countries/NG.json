@@ -1,7 +1,7 @@
 {
     "countryCode": "NG",
     "country": "Nigeria",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "196.1.182.130",
             "type": "socks4",
             "port": "1080",
-            "response_time": 3.69
+            "response_time": 0.92
         },
         {
             "status": "success",
@@ -28,18 +28,37 @@
             "countryCode": "NG",
             "region": "LA",
             "regionName": "Lagos",
-            "city": "Mushin",
+            "city": "Lagos",
             "zip": "",
-            "lat": 6.52799,
-            "lon": 3.35411,
+            "lat": 6.5243,
+            "lon": 3.3792,
             "timezone": "Africa/Lagos",
-            "isp": "WIOCC",
-            "org": "",
-            "as": "AS37662 West Indian Ocean Cable Company",
-            "query": "102.134.19.170",
+            "isp": "Space Exploration Technologies Corporation",
+            "org": "SpaceX Services, Inc",
+            "as": "AS14593 Space Exploration Technologies Corporation",
+            "query": "129.222.204.27",
             "type": "http",
-            "port": "8080",
-            "response_time": 10.9
+            "port": "10000",
+            "response_time": 3.77
+        },
+        {
+            "status": "success",
+            "country": "Nigeria",
+            "countryCode": "NG",
+            "region": "LA",
+            "regionName": "Lagos",
+            "city": "Ifako",
+            "zip": "",
+            "lat": 6.64423,
+            "lon": 3.32488,
+            "timezone": "Africa/Lagos",
+            "isp": "IP Express Ltd",
+            "org": "",
+            "as": "AS328451 IP Express Ltd",
+            "query": "102.69.146.59",
+            "type": "socks5",
+            "port": "7080",
+            "response_time": 5.71
         }
     ]
 }
