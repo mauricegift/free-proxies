@@ -1,7 +1,7 @@
 {
     "countryCode": "MY",
     "country": "Malaysia",
-    "count": 4,
+    "count": 6,
     "proxies": [
         {
             "status": "success",
@@ -11,16 +11,35 @@
             "regionName": "Kuala Lumpur",
             "city": "Kuala Lumpur",
             "zip": "50515",
-            "lat": 3.1408,
-            "lon": 101.6852,
+            "lat": 3.1398,
+            "lon": 101.6853,
             "timezone": "Asia/Kuala_Lumpur",
-            "isp": "Alibaba Cloud LLC",
-            "org": "Alibaba Cloud - MY",
-            "as": "AS45102 Alibaba (US) Technology Co., Ltd.",
-            "query": "47.254.213.60",
+            "isp": "E-world Communication SDN BHD",
+            "org": "E-world Communication SDN BHD",
+            "as": "AS134202 E-WORLD COMMUNICATION SDN BHD",
+            "query": "103.58.16.106",
             "type": "socks4",
-            "port": "1081",
-            "response_time": 1.12
+            "port": "4145",
+            "response_time": 0.91
+        },
+        {
+            "status": "success",
+            "country": "Malaysia",
+            "countryCode": "MY",
+            "region": "10",
+            "regionName": "Selangor",
+            "city": "Petaling Jaya",
+            "zip": "47820",
+            "lat": 3.16459,
+            "lon": 101.613,
+            "timezone": "Asia/Kuala_Lumpur",
+            "isp": "E-world Communication SDN BHD",
+            "org": "E-world Communication SDN BHD",
+            "as": "AS134202 E-WORLD COMMUNICATION SDN BHD",
+            "query": "45.117.228.97",
+            "type": "socks4",
+            "port": "4145",
+            "response_time": 0.95
         },
         {
             "status": "success",
@@ -37,9 +56,9 @@
             "org": "Alibaba Cloud - MY",
             "as": "AS45102 Alibaba (US) Technology Co., Ltd.",
             "query": "47.254.213.60",
-            "type": "socks5",
+            "type": "http",
             "port": "1081",
-            "response_time": 1.12
+            "response_time": 1.96
         },
         {
             "status": "success",
@@ -58,26 +77,45 @@
             "query": "43.216.197.62",
             "type": "http",
             "port": "44785",
-            "response_time": 1.99
+            "response_time": 2.4
         },
         {
             "status": "success",
             "country": "Malaysia",
             "countryCode": "MY",
-            "region": "14",
-            "regionName": "Kuala Lumpur",
-            "city": "Kuala Lumpur",
-            "zip": "59100",
-            "lat": 3.11613,
-            "lon": 101.666,
+            "region": "10",
+            "regionName": "Selangor",
+            "city": "Petaling Jaya",
+            "zip": "47800",
+            "lat": 3.1196,
+            "lon": 101.5843,
             "timezone": "Asia/Kuala_Lumpur",
             "isp": "TM TECHNOLOGY SERVICES SDN BHD",
-            "org": "Unifi BIZ",
+            "org": "Adsl Streamyx",
             "as": "AS4788 TM TECHNOLOGY SERVICES SDN. BHD.",
-            "query": "1.32.57.85",
+            "query": "60.54.19.45",
             "type": "socks4",
-            "port": "5678",
-            "response_time": 8.3
+            "port": "1080",
+            "response_time": 2.45
+        },
+        {
+            "status": "success",
+            "country": "Malaysia",
+            "countryCode": "MY",
+            "region": "16",
+            "regionName": "Putrajaya",
+            "city": "Putrajaya",
+            "zip": "62584",
+            "lat": 2.94405,
+            "lon": 101.723,
+            "timezone": "Asia/Kuala_Lumpur",
+            "isp": "Extreme Broadband",
+            "org": "Extreme Broadband",
+            "as": "AS38182 Extreme Broadband - Total Broadband Experience",
+            "query": "113.23.230.90",
+            "type": "http",
+            "port": "8080",
+            "response_time": 3.17
         }
     ]
 }
