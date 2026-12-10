@@ -1,7 +1,7 @@
 {
     "countryCode": "LU",
     "country": "Luxembourg",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "107.189.11.28",
             "type": "http",
             "port": "8443",
-            "response_time": 0.26
+            "response_time": 0.57
+        },
+        {
+            "status": "success",
+            "country": "Luxembourg",
+            "countryCode": "LU",
+            "region": "LU",
+            "regionName": "Luxembourg",
+            "city": "Luxembourg",
+            "zip": "L-7795",
+            "lat": 49.7855,
+            "lon": 6.1001,
+            "timezone": "Europe/Luxembourg",
+            "isp": "FranTech Solutions",
+            "org": "BuyVM",
+            "as": "AS53667 FranTech Solutions",
+            "query": "107.189.11.28",
+            "type": "socks5",
+            "port": "8443",
+            "response_time": 0.57
         }
     ]
 }
