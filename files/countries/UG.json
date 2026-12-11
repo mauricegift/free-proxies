@@ -1,7 +1,7 @@
 {
     "countryCode": "UG",
     "country": "Uganda",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -14,13 +14,32 @@
             "lat": 0.321,
             "lon": 32.5714,
             "timezone": "Africa/Kampala",
-            "isp": "National Information Technology Authority Uganda",
-            "org": "",
-            "as": "AS327724 National Information Technology Authority Uganda",
-            "query": "154.72.202.230",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 5.26
+            "isp": "Uganda Telecom Ltd",
+            "org": "UTL",
+            "as": "AS21491 Uganda Telecom",
+            "query": "196.0.113.10",
+            "type": "socks4",
+            "port": "31651",
+            "response_time": 2.85
+        },
+        {
+            "status": "success",
+            "country": "Uganda",
+            "countryCode": "UG",
+            "region": "C",
+            "regionName": "Central Region",
+            "city": "Kampala",
+            "zip": "",
+            "lat": 0.321,
+            "lon": 32.5714,
+            "timezone": "Africa/Kampala",
+            "isp": "Uganda Telecom Ltd",
+            "org": "UGANDA-TELECOM",
+            "as": "AS21491 Uganda Telecom",
+            "query": "196.0.111.186",
+            "type": "socks4",
+            "port": "46048",
+            "response_time": 4.08
         }
     ]
 }
