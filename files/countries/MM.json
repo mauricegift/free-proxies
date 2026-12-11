@@ -1,8 +1,46 @@
 {
     "countryCode": "MM",
     "country": "Myanmar",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Myanmar",
+            "countryCode": "MM",
+            "region": "06",
+            "regionName": "Yangon",
+            "city": "Yangon",
+            "zip": "11051",
+            "lat": 16.7964,
+            "lon": 96.1667,
+            "timezone": "Asia/Yangon",
+            "isp": "Next Tier Trading Company Limited",
+            "org": "Global Technology Co., Ltd",
+            "as": "AS136975 Global Technology",
+            "query": "154.18.220.190",
+            "type": "socks4",
+            "port": "5678",
+            "response_time": 4.2
+        },
+        {
+            "status": "success",
+            "country": "Myanmar",
+            "countryCode": "MM",
+            "region": "06",
+            "regionName": "Yangon",
+            "city": "Yangon",
+            "zip": "",
+            "lat": 16.7964,
+            "lon": 96.1667,
+            "timezone": "Asia/Yangon",
+            "isp": "Myanma Post & Telecommunication",
+            "org": "",
+            "as": "AS9988 Myanma Posts and Telecommunications",
+            "query": "136.228.160.250",
+            "type": "socks4",
+            "port": "5678",
+            "response_time": 5.94
+        },
         {
             "status": "success",
             "country": "Myanmar",
@@ -17,10 +55,10 @@
             "isp": "Myanma Post & Telecommunication",
             "org": "",
             "as": "AS9988 Myanma Posts and Telecommunications",
-            "query": "203.81.69.126",
+            "query": "203.81.81.226",
             "type": "http",
-            "port": "1248",
-            "response_time": 8.07
+            "port": "8055",
+            "response_time": 10.37
         }
     ]
 }
