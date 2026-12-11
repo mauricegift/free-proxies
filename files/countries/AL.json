@@ -1,7 +1,7 @@
 {
     "countryCode": "AL",
     "country": "Albania",
-    "count": 7,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "80.78.74.66",
             "type": "socks4",
             "port": "65530",
-            "response_time": 1.47
+            "response_time": 0.31
+        },
+        {
+            "status": "success",
+            "country": "Albania",
+            "countryCode": "AL",
+            "region": "11",
+            "regionName": "Tirana",
+            "city": "Tirana",
+            "zip": "",
+            "lat": 41.3253,
+            "lon": 19.8184,
+            "timezone": "Europe/Tirane",
+            "isp": "Vodafone Albania Sh.A.",
+            "org": "Vodafone RESIDENTIAL NAT",
+            "as": "AS21183 Vodafone Albania Sh.A.",
+            "query": "80.78.78.106",
+            "type": "socks4",
+            "port": "65530",
+            "response_time": 0.5
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "79.106.79.154",
             "type": "http",
             "port": "8989",
-            "response_time": 4.16
+            "response_time": 3.76
         },
         {
             "status": "success",
@@ -48,74 +67,17 @@
             "region": "11",
             "regionName": "Tirana",
             "city": "Tirana",
-            "zip": "",
-            "lat": 41.3253,
-            "lon": 19.8184,
+            "zip": "1010",
+            "lat": 41.3275,
+            "lon": 19.8187,
             "timezone": "Europe/Tirane",
-            "isp": "Abissnet PPPoE",
-            "org": "",
-            "as": "AS35047 Abissnet sh.a.",
-            "query": "109.236.45.95",
-            "type": "http",
-            "port": "8989",
-            "response_time": 4.47
-        },
-        {
-            "status": "success",
-            "country": "Albania",
-            "countryCode": "AL",
-            "region": "11",
-            "regionName": "Tirana",
-            "city": "Tirana",
-            "zip": "",
-            "lat": 41.3253,
-            "lon": 19.8184,
-            "timezone": "Europe/Tirane",
-            "isp": "Vodafone Albania Sh.A.",
-            "org": "Enterprise",
-            "as": "AS21183 Vodafone Albania Sh.A.",
-            "query": "80.78.74.56",
-            "type": "socks4",
-            "port": "65530",
-            "response_time": 4.64
-        },
-        {
-            "status": "success",
-            "country": "Albania",
-            "countryCode": "AL",
-            "region": "11",
-            "regionName": "Tirana",
-            "city": "Tirana",
-            "zip": "",
-            "lat": 41.3253,
-            "lon": 19.8184,
-            "timezone": "Europe/Tirane",
-            "isp": "ONE ALBANIA SH.A.",
-            "org": "",
-            "as": "AS42313 ONE ALBANIA SH.A.",
-            "query": "79.106.231.17",
+            "isp": "Artmotion Sh.P.K.",
+            "org": "Artmotion",
+            "as": "AS33983 ARTMOTION SH.P.K.",
+            "query": "37.35.65.190",
             "type": "http",
             "port": "8080",
-            "response_time": 4.72
-        },
-        {
-            "status": "success",
-            "country": "Albania",
-            "countryCode": "AL",
-            "region": "05",
-            "regionName": "Gjirokast\u00ebr County",
-            "city": "Tepelen\u00eb",
-            "zip": "",
-            "lat": 40.2959,
-            "lon": 20.024,
-            "timezone": "Europe/Tirane",
-            "isp": "ONE ALBANIA SH.A.",
-            "org": "",
-            "as": "AS42313 ONE ALBANIA SH.A.",
-            "query": "79.106.108.156",
-            "type": "http",
-            "port": "8079",
-            "response_time": 4.81
+            "response_time": 6.87
         },
         {
             "status": "success",
@@ -134,7 +96,7 @@
             "query": "79.106.33.26",
             "type": "http",
             "port": "8079",
-            "response_time": 4.85
+            "response_time": 7.75
         }
     ]
 }
