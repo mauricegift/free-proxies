@@ -1,7 +1,7 @@
 {
     "countryCode": "NG",
     "country": "Nigeria",
-    "count": 5,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "102.36.231.77",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.96
+            "response_time": 1.18
+        },
+        {
+            "status": "success",
+            "country": "Nigeria",
+            "countryCode": "NG",
+            "region": "LA",
+            "regionName": "Lagos",
+            "city": "Ifako",
+            "zip": "",
+            "lat": 6.64423,
+            "lon": 3.32488,
+            "timezone": "Africa/Lagos",
+            "isp": "IP Express Ltd",
+            "org": "",
+            "as": "AS328451 IP Express Ltd",
+            "query": "102.69.146.59",
+            "type": "socks5",
+            "port": "7080",
+            "response_time": 4.21
         },
         {
             "status": "success",
@@ -33,13 +52,13 @@
             "lat": 6.52438,
             "lon": 3.37921,
             "timezone": "Africa/Lagos",
-            "isp": "VDT COMMUNICATIONS LIMITED",
-            "org": "Customer Emerald Schools Gbagada",
-            "as": "AS37088 VDT COMMUNICATIONS LIMITED",
-            "query": "41.216.169.82",
-            "type": "socks4",
-            "port": "5678",
-            "response_time": 2.0
+            "isp": "MTN NIGERIA Communication limited",
+            "org": "Mtnn Asaba Region",
+            "as": "AS29465 MTN NIGERIA Communication limited",
+            "query": "102.90.0.149",
+            "type": "http",
+            "port": "8080",
+            "response_time": 6.6
         },
         {
             "status": "success",
@@ -58,45 +77,7 @@
             "query": "41.203.83.242",
             "type": "http",
             "port": "8080",
-            "response_time": 2.31
-        },
-        {
-            "status": "success",
-            "country": "Nigeria",
-            "countryCode": "NG",
-            "region": "LA",
-            "regionName": "Lagos",
-            "city": "Lagos",
-            "zip": "",
-            "lat": 6.43031,
-            "lon": 3.41306,
-            "timezone": "Africa/Lagos",
-            "isp": "Glo1 Enterprisez",
-            "org": "",
-            "as": "AS37148 Globacom Limited",
-            "query": "41.203.76.166",
-            "type": "http",
-            "port": "8080",
-            "response_time": 3.43
-        },
-        {
-            "status": "success",
-            "country": "Nigeria",
-            "countryCode": "NG",
-            "region": "LA",
-            "regionName": "Lagos",
-            "city": "Ikeja",
-            "zip": "",
-            "lat": 6.59654,
-            "lon": 3.3491,
-            "timezone": "Africa/Lagos",
-            "isp": "Syscodes Communications",
-            "org": "",
-            "as": "AS328556 SYSCODES COMMUNICATIONS LIMITED",
-            "query": "102.36.133.62",
-            "type": "http",
-            "port": "8080",
-            "response_time": 6.31
+            "response_time": 15.8
         }
     ]
 }
