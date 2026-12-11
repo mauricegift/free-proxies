@@ -1,7 +1,7 @@
 {
     "countryCode": "NI",
     "country": "Nicaragua",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "143.202.254.50",
             "type": "http",
             "port": "999",
-            "response_time": 10.53
+            "response_time": 3.69
+        },
+        {
+            "status": "success",
+            "country": "Nicaragua",
+            "countryCode": "NI",
+            "region": "MN",
+            "regionName": "Managua Department",
+            "city": "Managua",
+            "zip": "",
+            "lat": 12.1346,
+            "lon": -86.2469,
+            "timezone": "America/Managua",
+            "isp": "Ufinet Panama S.A.",
+            "org": "Ufinet Nicaragua, S.A",
+            "as": "AS52468 UFINET PANAMA S.A.",
+            "query": "170.80.16.69",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.95
         }
     ]
 }
