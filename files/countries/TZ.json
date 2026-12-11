@@ -1,7 +1,7 @@
 {
     "countryCode": "TZ",
     "country": "Tanzania",
-    "count": 3,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,10 @@
             "isp": "Computer Sales & Services, single-ip-customers",
             "org": "Computer Sales & Services",
             "as": "AS327792 Computer Sales & Services",
-            "query": "165.16.192.202",
+            "query": "165.16.192.6",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.1
+            "response_time": 0.83
         },
         {
             "status": "success",
@@ -30,16 +30,16 @@
             "regionName": "Dar es Salaam Region",
             "city": "Dar es Salaam",
             "zip": "",
-            "lat": -6.827,
-            "lon": 39.2675,
+            "lat": -6.82349,
+            "lon": 39.2695,
             "timezone": "Africa/Dar_es_Salaam",
-            "isp": "Tanzania Education And Research Network",
-            "org": "Tanzania Education And Research Network",
-            "as": "AS37182 Tanzania Education And Research Network",
-            "query": "41.93.63.66",
-            "type": "http",
-            "port": "8080",
-            "response_time": 5.57
+            "isp": "Computer Sales & Services, single-ip-customers",
+            "org": "Computer Sales & Services",
+            "as": "AS327792 Computer Sales & Services",
+            "query": "165.16.192.86",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 0.86
         },
         {
             "status": "success",
@@ -49,16 +49,35 @@
             "regionName": "Arusha",
             "city": "Arusha",
             "zip": "",
-            "lat": -3.3691,
-            "lon": 36.686,
+            "lat": -3.36806,
+            "lon": 36.696,
             "timezone": "Africa/Dar_es_Salaam",
-            "isp": "Habari Node Ltd",
-            "org": "Habari Clocktower",
+            "isp": "Habari Node PLC Dar TIX",
+            "org": "",
             "as": "AS36909 Habari Node Public Limited",
-            "query": "41.220.131.48",
+            "query": "154.0.157.196",
             "type": "http",
-            "port": "8040",
-            "response_time": 18.11
+            "port": "8080",
+            "response_time": 10.7
+        },
+        {
+            "status": "success",
+            "country": "Tanzania",
+            "countryCode": "TZ",
+            "region": "18",
+            "regionName": "Mwanza",
+            "city": "Mwanza",
+            "zip": "",
+            "lat": -2.51667,
+            "lon": 32.9,
+            "timezone": "Africa/Dar_es_Salaam",
+            "isp": "Habari Node Public Limited",
+            "org": "Habari RockCable",
+            "as": "AS36909 Habari Node Public Limited",
+            "query": "154.0.153.87",
+            "type": "http",
+            "port": "8080",
+            "response_time": 10.92
         }
     ]
 }
