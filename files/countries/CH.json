@@ -1,8 +1,46 @@
 {
     "countryCode": "CH",
     "country": "Switzerland",
-    "count": 3,
+    "count": 4,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Switzerland",
+            "countryCode": "CH",
+            "region": "ZH",
+            "regionName": "Zurich",
+            "city": "Zurich",
+            "zip": "8000",
+            "lat": 47.3643,
+            "lon": 8.5437,
+            "timezone": "Europe/Zurich",
+            "isp": "Zscaler Switzerland GmbH",
+            "org": "Zscaler Zrh1",
+            "as": "AS62044 Zscaler Switzerland GmbH",
+            "query": "147.161.246.37",
+            "type": "http",
+            "port": "11253",
+            "response_time": 0.33
+        },
+        {
+            "status": "success",
+            "country": "Switzerland",
+            "countryCode": "CH",
+            "region": "ZH",
+            "regionName": "Zurich",
+            "city": "Zurich",
+            "zip": "8000",
+            "lat": 47.3643,
+            "lon": 8.5437,
+            "timezone": "Europe/Zurich",
+            "isp": "Zscaler Switzerland GmbH",
+            "org": "ZSCALER, INC.",
+            "as": "AS62044 Zscaler Switzerland GmbH",
+            "query": "165.225.66.43",
+            "type": "http",
+            "port": "80",
+            "response_time": 0.37
+        },
         {
             "status": "success",
             "country": "Switzerland",
@@ -20,26 +58,7 @@
             "query": "165.225.66.41",
             "type": "http",
             "port": "11589",
-            "response_time": 1.38
-        },
-        {
-            "status": "success",
-            "country": "Switzerland",
-            "countryCode": "CH",
-            "region": "VD",
-            "regionName": "Vaud",
-            "city": "Lausanne",
-            "zip": "1001",
-            "lat": 46.5189,
-            "lon": 6.6362,
-            "timezone": "Europe/Zurich",
-            "isp": "Saitis Network, N.Desir",
-            "org": "Ordi Services",
-            "as": "AS6893 Saitis Network, N.Desir",
-            "query": "62.220.129.81",
-            "type": "http",
-            "port": "8080",
-            "response_time": 1.49
+            "response_time": 1.56
         },
         {
             "status": "success",
@@ -48,17 +67,17 @@
             "region": "ZH",
             "regionName": "Zurich",
             "city": "Zurich",
-            "zip": "",
-            "lat": 47.36667,
-            "lon": 8.55,
+            "zip": "8000",
+            "lat": 47.3643,
+            "lon": 8.5437,
             "timezone": "Europe/Zurich",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (eu-central-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.18.22.211",
+            "isp": "Zscaler Switzerland GmbH",
+            "org": "ZSCALER, INC.",
+            "as": "AS62044 Zscaler Switzerland GmbH",
+            "query": "165.225.66.42",
             "type": "http",
-            "port": "42187",
-            "response_time": 5.88
+            "port": "11589",
+            "response_time": 1.63
         }
     ]
 }
