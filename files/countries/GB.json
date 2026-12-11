@@ -1,7 +1,7 @@
 {
     "countryCode": "GB",
     "country": "United Kingdom",
-    "count": 4,
+    "count": 6,
     "proxies": [
         {
             "status": "success",
@@ -19,8 +19,27 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "18.170.45.5",
             "type": "http",
+            "port": "6022",
+            "response_time": 0.78
+        },
+        {
+            "status": "success",
+            "country": "United Kingdom",
+            "countryCode": "GB",
+            "region": "LND",
+            "regionName": "England",
+            "city": "London",
+            "zip": "",
+            "lat": 51.50853,
+            "lon": -0.12574,
+            "timezone": "Europe/London",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (eu-west-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "18.170.45.5",
+            "type": "http",
             "port": "4228",
-            "response_time": 0.51
+            "response_time": 1.01
         },
         {
             "status": "success",
@@ -28,18 +47,18 @@
             "countryCode": "GB",
             "region": "ENG",
             "regionName": "England",
-            "city": "Colchester",
-            "zip": "CO1",
-            "lat": 51.8936,
-            "lon": 0.9154,
+            "city": "Coventry",
+            "zip": "",
+            "lat": 52.4068,
+            "lon": -1.5196,
             "timezone": "Europe/London",
-            "isp": "Iomart Hosting Ltd",
-            "org": "Iomart Hosting Limited",
-            "as": "AS20860 IOMART CLOUD SERVICES LIMITED",
-            "query": "78.129.135.118",
-            "type": "socks5",
+            "isp": "Ilia Baikov",
+            "org": "Baykov Ilya Sergeevich",
+            "as": "AS41745 Ilia Baikov",
+            "query": "138.124.125.198",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 1.85
+            "response_time": 1.1
         },
         {
             "status": "success",
@@ -47,18 +66,37 @@
             "countryCode": "GB",
             "region": "ENG",
             "regionName": "England",
-            "city": "Exeter",
-            "zip": "EX2 7JG",
-            "lat": 50.722,
-            "lon": -3.46496,
+            "city": "London",
+            "zip": "W1B",
+            "lat": 51.5072,
+            "lon": -0.127586,
             "timezone": "Europe/London",
-            "isp": "Eclipse Networking Ltd.",
-            "org": "Aralia Systems Ltd",
-            "as": "AS20860 IOMART CLOUD SERVICES LIMITED",
-            "query": "81.168.83.246",
+            "isp": "FlokiNET ehf",
+            "org": "FlokiNET ehf",
+            "as": "AS200651 FlokiNET ehf",
+            "query": "185.219.128.140",
+            "type": "http",
+            "port": "8888",
+            "response_time": 1.72
+        },
+        {
+            "status": "success",
+            "country": "United Kingdom",
+            "countryCode": "GB",
+            "region": "ENG",
+            "regionName": "England",
+            "city": "Hoddesdon",
+            "zip": "EN11",
+            "lat": 51.7594,
+            "lon": -0.0168,
+            "timezone": "Europe/London",
+            "isp": "MivoCloud SRL",
+            "org": "MivoCloud SRL",
+            "as": "AS39798 MivoCloud SRL",
+            "query": "194.180.158.62",
             "type": "socks5",
             "port": "1080",
-            "response_time": 4.08
+            "response_time": 5.35
         },
         {
             "status": "success",
@@ -77,7 +115,7 @@
             "query": "18.170.45.5",
             "type": "http",
             "port": "21005",
-            "response_time": 7.07
+            "response_time": 7.73
         }
     ]
 }
