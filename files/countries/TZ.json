@@ -1,27 +1,8 @@
 {
     "countryCode": "TZ",
     "country": "Tanzania",
-    "count": 2,
+    "count": 3,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Tanzania",
-            "countryCode": "TZ",
-            "region": "02",
-            "regionName": "Dar es Salaam Region",
-            "city": "Dar es Salaam",
-            "zip": "",
-            "lat": -6.82349,
-            "lon": 39.2695,
-            "timezone": "Africa/Dar_es_Salaam",
-            "isp": "Computer Sales & Services, single-ip-customers",
-            "org": "Computer Sales & Services",
-            "as": "AS327792 Computer Sales & Services",
-            "query": "165.16.192.202",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 1.1
-        },
         {
             "status": "success",
             "country": "Tanzania",
@@ -39,7 +20,45 @@
             "query": "169.255.48.50",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.15
+            "response_time": 1.16
+        },
+        {
+            "status": "success",
+            "country": "Tanzania",
+            "countryCode": "TZ",
+            "region": "02",
+            "regionName": "Dar es Salaam Region",
+            "city": "Dar es Salaam",
+            "zip": "",
+            "lat": -6.82349,
+            "lon": 39.2695,
+            "timezone": "Africa/Dar_es_Salaam",
+            "isp": "Computer Sales & Services, single-ip-customers",
+            "org": "Computer Sales & Services",
+            "as": "AS327792 Computer Sales & Services",
+            "query": "165.16.192.86",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.49
+        },
+        {
+            "status": "success",
+            "country": "Tanzania",
+            "countryCode": "TZ",
+            "region": "01",
+            "regionName": "Arusha",
+            "city": "Arusha",
+            "zip": "",
+            "lat": -3.3691,
+            "lon": 36.686,
+            "timezone": "Africa/Dar_es_Salaam",
+            "isp": "Habari Node Ltd",
+            "org": "Habari ips",
+            "as": "AS36909 Habari Node Public Limited",
+            "query": "41.220.138.55",
+            "type": "http",
+            "port": "8080",
+            "response_time": 13.37
         }
     ]
 }
