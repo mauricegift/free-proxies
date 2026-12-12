@@ -1,27 +1,8 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 3,
+    "count": 4,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Kazakhstan",
-            "countryCode": "KZ",
-            "region": "75",
-            "regionName": "Almaty",
-            "city": "Almaty",
-            "zip": "050000",
-            "lat": 43.238,
-            "lon": 76.8829,
-            "timezone": "Asia/Almaty",
-            "isp": "JSC Kazakhtelecom",
-            "org": "ITSpace",
-            "as": "AS9198 JSC Kazakhtelecom",
-            "query": "95.56.242.36",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 5.05
-        },
         {
             "status": "success",
             "country": "Kazakhstan",
@@ -36,10 +17,29 @@
             "isp": "JSC Transtelecom",
             "org": "Transtelecom Kazakhstan Network",
             "as": "AS41798 JSC Transtelecom",
-            "query": "37.208.45.106",
+            "query": "37.208.45.30",
             "type": "socks5",
             "port": "1080",
-            "response_time": 5.11
+            "response_time": 1.05
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "33",
+            "regionName": "Zhetysu Region",
+            "city": "Taldykorgan",
+            "zip": "",
+            "lat": 45.0142,
+            "lon": 78.3717,
+            "timezone": "Asia/Almaty",
+            "isp": "TOO Kainar-Media",
+            "org": "TOO Kainar-AKB",
+            "as": "AS212999 TOO Kainar-Media",
+            "query": "95.182.107.210",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 3.48
         },
         {
             "status": "success",
@@ -55,10 +55,29 @@
             "isp": "PE Fedinyak Sergey Vyacheslavovich",
             "org": "Fedinyak Sergey Vyacheslavovich",
             "as": "AS203087 Fedinyak Sergey Vyacheslavovich",
-            "query": "109.248.20.109",
+            "query": "109.248.20.105",
             "type": "socks5",
             "port": "1080",
-            "response_time": 9.39
+            "response_time": 8.93
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "75",
+            "regionName": "Almaty",
+            "city": "Almaty",
+            "zip": "050000",
+            "lat": 43.2511,
+            "lon": 76.9447,
+            "timezone": "Asia/Almaty",
+            "isp": "JSC Kazakhtelecom",
+            "org": "JSC Kazakhtelecom",
+            "as": "AS50482 JSC Kazakhtelecom",
+            "query": "212.154.248.46",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 10.08
         }
     ]
 }
