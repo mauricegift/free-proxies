@@ -1,8 +1,27 @@
 {
     "countryCode": "SL",
     "country": "Sierra Leone",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Sierra Leone",
+            "countryCode": "SL",
+            "region": "W",
+            "regionName": "Western Area",
+            "city": "Freetown",
+            "zip": "",
+            "lat": 8.48714,
+            "lon": -13.2356,
+            "timezone": "Africa/Freetown",
+            "isp": "Fiber One (SL) LIMITED",
+            "org": "PPPoE dynamic",
+            "as": "AS328581 Fiber One (SL) LIMITED",
+            "query": "102.207.107.0",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.96
+        },
         {
             "status": "success",
             "country": "Sierra Leone",
@@ -20,7 +39,7 @@
             "query": "102.223.154.177",
             "type": "http",
             "port": "8080",
-            "response_time": 7.3
+            "response_time": 13.14
         }
     ]
 }
