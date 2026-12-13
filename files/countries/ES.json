@@ -1,7 +1,7 @@
 {
     "countryCode": "ES",
     "country": "Spain",
-    "count": 5,
+    "count": 6,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (eu-south-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.94.221.175",
+            "query": "35.43.246.3",
             "type": "http",
-            "port": "26592",
-            "response_time": 0.78
+            "port": "20977",
+            "response_time": 0.65
         },
         {
             "status": "success",
@@ -38,8 +38,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "51.94.221.175",
             "type": "http",
-            "port": "1857",
-            "response_time": 0.94
+            "port": "34547",
+            "response_time": 0.88
         },
         {
             "status": "success",
@@ -57,46 +57,65 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "15.217.107.97",
             "type": "http",
-            "port": "8118",
-            "response_time": 2.4
+            "port": "7014",
+            "response_time": 0.98
         },
         {
             "status": "success",
             "country": "Spain",
             "countryCode": "ES",
-            "region": "AN",
-            "regionName": "Andalusia",
-            "city": "Zahara de los Atunes",
-            "zip": "11393",
-            "lat": 36.134,
-            "lon": -5.8495,
+            "region": "AR",
+            "regionName": "Aragon",
+            "city": "Zaragoza",
+            "zip": "",
+            "lat": 41.65606,
+            "lon": -0.87734,
             "timezone": "Europe/Madrid",
-            "isp": "Nolu Network S.L.",
-            "org": "Nolu Network S.L",
-            "as": "AS206853 NOLU NETWORK S.L.",
-            "query": "185.174.80.7",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (eu-south-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "35.43.85.195",
             "type": "http",
-            "port": "3128",
-            "response_time": 5.98
+            "port": "51611",
+            "response_time": 1.5
         },
         {
             "status": "success",
             "country": "Spain",
             "countryCode": "ES",
-            "region": "MC",
-            "regionName": "Murcia",
-            "city": "San Pedro del Pinatar",
-            "zip": "30740",
-            "lat": 37.8372,
-            "lon": -0.7919,
+            "region": "CT",
+            "regionName": "Catalonia",
+            "city": "Barcelona",
+            "zip": "08030",
+            "lat": 41.4339,
+            "lon": 2.2111,
             "timezone": "Europe/Madrid",
-            "isp": "AVATEL TELECOM, SA",
-            "org": "AVATEL TELECOM, SA",
-            "as": "AS200845 AVATEL TELECOM, SA",
-            "query": "45.136.34.161",
+            "isp": "Adamo Telecom Iberia S.A Catalonia",
+            "org": "Adamo Telecom Iberia S.A.U",
+            "as": "AS35699 Adamo Telecom Iberia S.A.",
+            "query": "91.126.244.112",
             "type": "http",
-            "port": "12350",
-            "response_time": 6.71
+            "port": "8080",
+            "response_time": 5.38
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "CT",
+            "regionName": "Catalonia",
+            "city": "Olot",
+            "zip": "17800",
+            "lat": 42.1852,
+            "lon": 2.4863,
+            "timezone": "Europe/Madrid",
+            "isp": "Connecta 1876 SLU",
+            "org": "1 NEXIATEL",
+            "as": "AS210086 CONNECTA 1876 SLU",
+            "query": "85.117.248.36",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 7.76
         }
     ]
 }
