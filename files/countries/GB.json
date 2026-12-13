@@ -1,7 +1,7 @@
 {
     "countryCode": "GB",
     "country": "United Kingdom",
-    "count": 5,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -19,8 +19,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "18.170.45.5",
             "type": "http",
-            "port": "4228",
-            "response_time": 0.54
+            "port": "6022",
+            "response_time": 0.42
         },
         {
             "status": "success",
@@ -38,46 +38,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "18.170.45.5",
             "type": "http",
-            "port": "6022",
-            "response_time": 0.64
-        },
-        {
-            "status": "success",
-            "country": "United Kingdom",
-            "countryCode": "GB",
-            "region": "LND",
-            "regionName": "England",
-            "city": "London",
-            "zip": "",
-            "lat": 51.50853,
-            "lon": -0.12574,
-            "timezone": "Europe/London",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (eu-west-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "18.175.170.244",
-            "type": "http",
-            "port": "53508",
-            "response_time": 0.74
-        },
-        {
-            "status": "success",
-            "country": "United Kingdom",
-            "countryCode": "GB",
-            "region": "ENG",
-            "regionName": "England",
-            "city": "Exeter",
-            "zip": "EX2 7JG",
-            "lat": 50.722,
-            "lon": -3.46496,
-            "timezone": "Europe/London",
-            "isp": "Eclipse Networking Ltd.",
-            "org": "Aralia Systems Ltd",
-            "as": "AS20860 IOMART CLOUD SERVICES LIMITED",
-            "query": "81.168.83.246",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 3.58
+            "port": "21005",
+            "response_time": 1.01
         },
         {
             "status": "success",
@@ -86,17 +48,17 @@
             "region": "ENG",
             "regionName": "England",
             "city": "London",
-            "zip": "EC1A",
-            "lat": 51.5081,
-            "lon": -0.1278,
+            "zip": "W1B",
+            "lat": 51.5072,
+            "lon": -0.127586,
             "timezone": "Europe/London",
-            "isp": "Akamai Technologies, Inc.",
-            "org": "Akamai Technologies, Inc.",
-            "as": "AS63949 Akamai Connected Cloud",
-            "query": "172.237.97.39",
+            "isp": "FlokiNET ehf",
+            "org": "FlokiNET ehf",
+            "as": "AS200651 FlokiNET ehf",
+            "query": "185.219.128.140",
             "type": "http",
-            "port": "3128",
-            "response_time": 5.05
+            "port": "8888",
+            "response_time": 9.65
         }
     ]
 }
