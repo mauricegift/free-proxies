@@ -1,7 +1,7 @@
 {
     "countryCode": "IE",
     "country": "Ireland",
-    "count": 5,
+    "count": 6,
     "proxies": [
         {
             "status": "success",
@@ -19,7 +19,7 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "108.131.152.118",
             "type": "http",
-            "port": "775",
+            "port": "52719",
             "response_time": 0.61
         },
         {
@@ -39,7 +39,7 @@
             "query": "108.131.152.118",
             "type": "http",
             "port": "8103",
-            "response_time": 0.65
+            "response_time": 0.82
         },
         {
             "status": "success",
@@ -57,8 +57,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "108.131.152.118",
             "type": "http",
-            "port": "52719",
-            "response_time": 0.68
+            "port": "775",
+            "response_time": 1.0
         },
         {
             "status": "success",
@@ -76,8 +76,27 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "108.131.152.118",
             "type": "http",
-            "port": "5050",
-            "response_time": 0.88
+            "port": "43",
+            "response_time": 1.43
+        },
+        {
+            "status": "success",
+            "country": "Ireland",
+            "countryCode": "IE",
+            "region": "L",
+            "regionName": "Leinster",
+            "city": "Dublin",
+            "zip": "D16",
+            "lat": 53.3402,
+            "lon": -6.2712,
+            "timezone": "Europe/Dublin",
+            "isp": "Virgin Media Ireland",
+            "org": "",
+            "as": "AS6830 Liberty Global Europe Holding B.V.",
+            "query": "176.61.36.121",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 10.03
         },
         {
             "status": "success",
@@ -96,7 +115,7 @@
             "query": "185.138.114.111",
             "type": "http",
             "port": "8080",
-            "response_time": 7.7
+            "response_time": 15.41
         }
     ]
 }
