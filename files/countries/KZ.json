@@ -1,7 +1,7 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 3,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,10 @@
             "isp": "JSC Transtelecom",
             "org": "Transtelecom Kazakhstan Network",
             "as": "AS41798 JSC Transtelecom",
-            "query": "37.208.45.106",
+            "query": "37.208.45.30",
             "type": "socks5",
             "port": "1080",
-            "response_time": 4.01
+            "response_time": 1.96
         },
         {
             "status": "success",
@@ -39,7 +39,26 @@
             "query": "93.185.68.82",
             "type": "http",
             "port": "8080",
-            "response_time": 6.86
+            "response_time": 2.17
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "63",
+            "regionName": "East Kazakhstan",
+            "city": "Urzhar",
+            "zip": "",
+            "lat": 46.1994,
+            "lon": 81.0187,
+            "timezone": "Asia/Almaty",
+            "isp": "Obit Telecommunications",
+            "org": "Kasit",
+            "as": "AS43370 OBIT-telecommunications, LLC",
+            "query": "37.221.202.30",
+            "type": "http",
+            "port": "8080",
+            "response_time": 5.1
         },
         {
             "status": "success",
@@ -58,7 +77,26 @@
             "query": "109.248.20.112",
             "type": "socks5",
             "port": "1080",
-            "response_time": 8.3
+            "response_time": 5.48
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "35",
+            "regionName": "Karaganda",
+            "city": "Karaganda",
+            "zip": "100000",
+            "lat": 49.8047,
+            "lon": 73.1094,
+            "timezone": "Asia/Almaty",
+            "isp": "PE Fedinyak Sergey Vyacheslavovich",
+            "org": "Fedinyak Sergey Vyacheslavovich",
+            "as": "AS203087 Fedinyak Sergey Vyacheslavovich",
+            "query": "109.248.20.105",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 9.61
         }
     ]
 }
