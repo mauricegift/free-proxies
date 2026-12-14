@@ -1,8 +1,27 @@
 {
     "countryCode": "TZ",
     "country": "Tanzania",
-    "count": 3,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Tanzania",
+            "countryCode": "TZ",
+            "region": "02",
+            "regionName": "Dar es Salaam Region",
+            "city": "Dar es Salaam",
+            "zip": "",
+            "lat": -6.827,
+            "lon": 39.2675,
+            "timezone": "Africa/Dar_es_Salaam",
+            "isp": "Airtel TZ",
+            "org": "",
+            "as": "AS37133 Airtel Tanzania",
+            "query": "41.75.211.54",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.04
+        },
         {
             "status": "success",
             "country": "Tanzania",
@@ -20,45 +39,7 @@
             "query": "41.93.63.66",
             "type": "http",
             "port": "8080",
-            "response_time": 4.54
-        },
-        {
-            "status": "success",
-            "country": "Tanzania",
-            "countryCode": "TZ",
-            "region": "01",
-            "regionName": "Arusha",
-            "city": "Arusha",
-            "zip": "",
-            "lat": -3.3691,
-            "lon": 36.686,
-            "timezone": "Africa/Dar_es_Salaam",
-            "isp": "Habari Node Ltd",
-            "org": "Habari ips",
-            "as": "AS36909 Habari Node Public Limited",
-            "query": "41.220.138.55",
-            "type": "http",
-            "port": "8080",
-            "response_time": 8.15
-        },
-        {
-            "status": "success",
-            "country": "Tanzania",
-            "countryCode": "TZ",
-            "region": "01",
-            "regionName": "Arusha",
-            "city": "Arusha",
-            "zip": "",
-            "lat": -3.38693,
-            "lon": 36.683,
-            "timezone": "Africa/Dar_es_Salaam",
-            "isp": "Habari Node Public Limited",
-            "org": "Habari RockNetwork",
-            "as": "AS36909 Habari Node Public Limited",
-            "query": "154.0.155.133",
-            "type": "http",
-            "port": "8080",
-            "response_time": 11.66
+            "response_time": 7.52
         }
     ]
 }
