@@ -1,8 +1,46 @@
 {
     "countryCode": "CH",
     "country": "Switzerland",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Switzerland",
+            "countryCode": "CH",
+            "region": "ZH",
+            "regionName": "Zurich",
+            "city": "Zurich",
+            "zip": "8000",
+            "lat": 47.3643,
+            "lon": 8.5437,
+            "timezone": "Europe/Zurich",
+            "isp": "Zscaler Switzerland GmbH",
+            "org": "Zscaler Zrh1",
+            "as": "AS62044 Zscaler Switzerland GmbH",
+            "query": "147.161.246.37",
+            "type": "http",
+            "port": "11038",
+            "response_time": 0.2
+        },
+        {
+            "status": "success",
+            "country": "Switzerland",
+            "countryCode": "CH",
+            "region": "ZH",
+            "regionName": "Zurich",
+            "city": "Zurich",
+            "zip": "8000",
+            "lat": 47.3643,
+            "lon": 8.5437,
+            "timezone": "Europe/Zurich",
+            "isp": "Zscaler Switzerland GmbH",
+            "org": "Zscaler Zrh1",
+            "as": "AS62044 Zscaler Switzerland GmbH",
+            "query": "147.161.246.38",
+            "type": "http",
+            "port": "11118",
+            "response_time": 0.35
+        },
         {
             "status": "success",
             "country": "Switzerland",
@@ -20,7 +58,7 @@
             "query": "185.191.239.248",
             "type": "http",
             "port": "3128",
-            "response_time": 0.35
+            "response_time": 0.78
         }
     ]
 }
