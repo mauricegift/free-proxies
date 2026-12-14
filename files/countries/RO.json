@@ -1,7 +1,7 @@
 {
     "countryCode": "RO",
     "country": "Romania",
-    "count": 2,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,26 +20,64 @@
             "query": "81.12.169.254",
             "type": "socks4",
             "port": "4153",
-            "response_time": 0.36
+            "response_time": 1.62
         },
         {
             "status": "success",
             "country": "Romania",
             "countryCode": "RO",
-            "region": "IF",
-            "regionName": "Ilfov",
-            "city": "Buftea",
-            "zip": "070000",
-            "lat": 44.5584,
-            "lon": 25.9503,
+            "region": "TM",
+            "regionName": "Timi\u0219 County",
+            "city": "Timi\u0219oara",
+            "zip": "300001",
+            "lat": 45.7537,
+            "lon": 21.2257,
             "timezone": "Europe/Bucharest",
-            "isp": "Romtelecom",
+            "isp": "Romtelecom1",
             "org": "",
             "as": "AS9050 Orange Romania S.A.",
-            "query": "92.81.131.68",
+            "query": "109.100.133.66",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 4.55
+        },
+        {
+            "status": "success",
+            "country": "Romania",
+            "countryCode": "RO",
+            "region": "BZ",
+            "regionName": "Buz\u0103u County",
+            "city": "Boldu",
+            "zip": "127070",
+            "lat": 45.3362,
+            "lon": 27.2314,
+            "timezone": "Europe/Bucharest",
+            "isp": "Vodafone RO",
+            "org": "Vodafone Romania S.A.",
+            "as": "AS12302 Vodafone Romania S.A.",
+            "query": "46.97.201.138",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 7.75
+        },
+        {
+            "status": "success",
+            "country": "Romania",
+            "countryCode": "RO",
+            "region": "DJ",
+            "regionName": "Dolj",
+            "city": "Craiova",
+            "zip": "200008",
+            "lat": 44.318,
+            "lon": 23.7967,
+            "timezone": "Europe/Bucharest",
+            "isp": "RCS & RDS",
+            "org": "RCS & RDS Business",
+            "as": "AS8708 RCS & RDS",
+            "query": "86.125.19.21",
             "type": "http",
             "port": "8080",
-            "response_time": 7.49
+            "response_time": 8.22
         }
     ]
 }
