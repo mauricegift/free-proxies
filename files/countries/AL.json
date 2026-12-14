@@ -1,26 +1,45 @@
 {
     "countryCode": "AL",
     "country": "Albania",
-    "count": 5,
+    "count": 7,
     "proxies": [
         {
             "status": "success",
             "country": "Albania",
             "countryCode": "AL",
-            "region": "02",
-            "regionName": "Durr\u00ebs County",
-            "city": "Durr\u00ebs",
+            "region": "03",
+            "regionName": "Elbasan County",
+            "city": "Elbasan",
             "zip": "",
-            "lat": 41.3236,
-            "lon": 19.4547,
+            "lat": 41.1122,
+            "lon": 20.0818,
             "timezone": "Europe/Tirane",
-            "isp": "Lightnet Sh.p.k.",
-            "org": "Lightnet Sh.p.k",
-            "as": "AS212637 LightNet Sh.p.k.",
-            "query": "185.190.90.2",
+            "isp": "ATU",
+            "org": "",
+            "as": "AS198279 Albanian Telecommunications Union SH. P.K.",
+            "query": "37.26.86.206",
             "type": "socks4",
             "port": "4145",
-            "response_time": 0.49
+            "response_time": 0.3
+        },
+        {
+            "status": "success",
+            "country": "Albania",
+            "countryCode": "AL",
+            "region": "11",
+            "regionName": "Tirana",
+            "city": "Tirana",
+            "zip": "",
+            "lat": 41.3253,
+            "lon": 19.8184,
+            "timezone": "Europe/Tirane",
+            "isp": "ONE ALBANIA SH.A.",
+            "org": "",
+            "as": "AS42313 ONE ALBANIA SH.A.",
+            "query": "79.106.33.26",
+            "type": "http",
+            "port": "8079",
+            "response_time": 4.43
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "185.89.156.2",
             "type": "http",
             "port": "44224",
-            "response_time": 4.01
+            "response_time": 6.29
         },
         {
             "status": "success",
@@ -58,26 +77,26 @@
             "query": "79.106.108.147",
             "type": "http",
             "port": "8079",
-            "response_time": 6.71
+            "response_time": 7.79
         },
         {
             "status": "success",
             "country": "Albania",
             "countryCode": "AL",
-            "region": "11",
-            "regionName": "Tirana",
-            "city": "Tirana",
-            "zip": "",
-            "lat": 41.3253,
-            "lon": 19.8184,
+            "region": "07",
+            "regionName": "Kuk\u00ebs County",
+            "city": "Krume",
+            "zip": "8602",
+            "lat": 42.1992,
+            "lon": 20.4105,
             "timezone": "Europe/Tirane",
-            "isp": "Vodafone Albania Sh.A.",
-            "org": "Vodafone Albania Sh.A",
-            "as": "AS21183 Vodafone Albania Sh.A.",
-            "query": "66.186.199.33",
+            "isp": "shqiponjaisp.al LLC",
+            "org": "",
+            "as": "AS206088 shqiponjaisp.al LLC",
+            "query": "185.196.182.29",
             "type": "http",
             "port": "8080",
-            "response_time": 8.39
+            "response_time": 7.91
         },
         {
             "status": "success",
@@ -96,7 +115,26 @@
             "query": "37.26.86.206",
             "type": "http",
             "port": "47464",
-            "response_time": 12.21
+            "response_time": 8.92
+        },
+        {
+            "status": "success",
+            "country": "Albania",
+            "countryCode": "AL",
+            "region": "11",
+            "regionName": "Tirana",
+            "city": "Tirana",
+            "zip": "",
+            "lat": 41.3253,
+            "lon": 19.8184,
+            "timezone": "Europe/Tirane",
+            "isp": "ONE ALBANIA SH.A.",
+            "org": "",
+            "as": "AS42313 ONE ALBANIA SH.A.",
+            "query": "79.106.231.17",
+            "type": "http",
+            "port": "8080",
+            "response_time": 8.95
         }
     ]
 }
