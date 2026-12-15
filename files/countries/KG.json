@@ -1,8 +1,46 @@
 {
     "countryCode": "KG",
     "country": "Kyrgyzstan",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Kyrgyzstan",
+            "countryCode": "KG",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
+            "zip": "",
+            "lat": 42.8696,
+            "lon": 74.5932,
+            "timezone": "Asia/Bishkek",
+            "isp": "AKNET Ltd.",
+            "org": "Aknet105",
+            "as": "AS12764 AKNET Ltd.",
+            "query": "212.112.105.250",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 4.11
+        },
+        {
+            "status": "success",
+            "country": "Kyrgyzstan",
+            "countryCode": "KG",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
+            "zip": "",
+            "lat": 42.8696,
+            "lon": 74.5932,
+            "timezone": "Asia/Bishkek",
+            "isp": "AKNET Ltd.",
+            "org": "AKNET Ltd.",
+            "as": "AS12764 AKNET Ltd.",
+            "query": "213.109.69.84",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 4.2
+        },
         {
             "status": "success",
             "country": "Kyrgyzstan",
@@ -17,10 +55,10 @@
             "isp": "AKNET Ltd.",
             "org": "AkNet",
             "as": "AS12764 AKNET Ltd.",
-            "query": "212.112.113.99",
-            "type": "socks5",
+            "query": "212.112.101.200",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 9.68
+            "response_time": 5.0
         }
     ]
 }
