@@ -1,26 +1,45 @@
 {
     "countryCode": "GE",
     "country": "Georgia",
-    "count": 4,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
             "country": "Georgia",
             "countryCode": "GE",
-            "region": "SZ",
-            "regionName": "Samegrelo and Zemo Svaneti",
-            "city": "Zugdidi",
+            "region": "TB",
+            "regionName": "Tbilisi",
+            "city": "Tbilisi",
             "zip": "",
-            "lat": 42.5127,
-            "lon": 41.8705,
+            "lat": 41.6959,
+            "lon": 44.832,
             "timezone": "Asia/Tbilisi",
-            "isp": "LLC Ordunet",
-            "org": "Ordunet Corporate",
-            "as": "AS203136 LLC Ordunet",
-            "query": "185.143.176.180",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 0.56
+            "isp": "Caucasus Online Ltd.",
+            "org": "Caucasus",
+            "as": "AS20771 Caucasus Online Ltd.",
+            "query": "85.117.56.117",
+            "type": "http",
+            "port": "8080",
+            "response_time": 3.05
+        },
+        {
+            "status": "success",
+            "country": "Georgia",
+            "countryCode": "GE",
+            "region": "TB",
+            "regionName": "Tbilisi",
+            "city": "Tbilisi",
+            "zip": "",
+            "lat": 41.6959,
+            "lon": 44.832,
+            "timezone": "Asia/Tbilisi",
+            "isp": "Caucasus Online Ltd.",
+            "org": "Caucasus",
+            "as": "AS20771 Caucasus Online Ltd.",
+            "query": "85.117.61.120",
+            "type": "http",
+            "port": "8080",
+            "response_time": 3.55
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "185.143.176.162",
             "type": "socks5",
             "port": "1080",
-            "response_time": 2.85
+            "response_time": 3.84
         },
         {
             "status": "success",
@@ -55,10 +74,10 @@
             "isp": "Caucasus Online Ltd.",
             "org": "Caucasus",
             "as": "AS20771 Caucasus Online Ltd.",
-            "query": "85.117.61.74",
+            "query": "85.117.61.112",
             "type": "http",
             "port": "8080",
-            "response_time": 5.16
+            "response_time": 4.88
         },
         {
             "status": "success",
@@ -71,13 +90,13 @@
             "lat": 41.6959,
             "lon": 44.832,
             "timezone": "Asia/Tbilisi",
-            "isp": "JSC \"Silknet\"",
-            "org": "Silknet - 6",
-            "as": "AS35805 JSC \"Silknet\"",
-            "query": "178.134.100.66",
+            "isp": "Airmax LLC",
+            "org": "",
+            "as": "AS208320 AIRMAX LLC",
+            "query": "45.143.108.13",
             "type": "http",
-            "port": "80",
-            "response_time": 13.01
+            "port": "8080",
+            "response_time": 7.79
         }
     ]
 }
