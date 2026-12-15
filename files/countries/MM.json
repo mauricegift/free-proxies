@@ -1,7 +1,7 @@
 {
     "countryCode": "MM",
     "country": "Myanmar",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "154.18.220.190",
             "type": "socks4",
             "port": "5678",
-            "response_time": 1.16
+            "response_time": 2.17
+        },
+        {
+            "status": "success",
+            "country": "Myanmar",
+            "countryCode": "MM",
+            "region": "06",
+            "regionName": "Yangon",
+            "city": "Yangon",
+            "zip": "",
+            "lat": 16.7964,
+            "lon": 96.1667,
+            "timezone": "Asia/Yangon",
+            "isp": "Telecom International Myanmar Company Limited",
+            "org": "",
+            "as": "AS136255 Telecom International Myanmar Co., Ltd",
+            "query": "202.165.94.170",
+            "type": "http",
+            "port": "8082",
+            "response_time": 6.51
         }
     ]
 }
