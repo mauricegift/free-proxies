@@ -1,7 +1,7 @@
 {
     "countryCode": "TZ",
     "country": "Tanzania",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,29 @@
             "isp": "Computer Sales & Services, single-ip-customers",
             "org": "Computer Sales & Services",
             "as": "AS327792 Computer Sales & Services",
-            "query": "165.16.192.202",
+            "query": "165.16.192.65",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.03
+            "response_time": 1.13
+        },
+        {
+            "status": "success",
+            "country": "Tanzania",
+            "countryCode": "TZ",
+            "region": "01",
+            "regionName": "Arusha",
+            "city": "Arusha",
+            "zip": "",
+            "lat": -3.3691,
+            "lon": 36.686,
+            "timezone": "Africa/Dar_es_Salaam",
+            "isp": "Habari Node Ltd",
+            "org": "Habari Bushlink",
+            "as": "AS36909 Habari Node Public Limited",
+            "query": "41.220.135.11",
+            "type": "http",
+            "port": "8080",
+            "response_time": 11.96
         }
     ]
 }
