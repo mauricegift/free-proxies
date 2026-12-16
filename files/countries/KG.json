@@ -1,8 +1,27 @@
 {
     "countryCode": "KG",
     "country": "Kyrgyzstan",
-    "count": 3,
+    "count": 5,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Kyrgyzstan",
+            "countryCode": "KG",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
+            "zip": "",
+            "lat": 42.8696,
+            "lon": 74.5932,
+            "timezone": "Asia/Bishkek",
+            "isp": "AKNET Ltd.",
+            "org": "AkNet",
+            "as": "AS12764 AKNET Ltd.",
+            "query": "212.112.113.99",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 0.9
+        },
         {
             "status": "success",
             "country": "Kyrgyzstan",
@@ -20,7 +39,7 @@
             "query": "212.112.106.79",
             "type": "socks5",
             "port": "1080",
-            "response_time": 3.07
+            "response_time": 2.28
         },
         {
             "status": "success",
@@ -39,7 +58,26 @@
             "query": "92.62.74.75",
             "type": "socks4",
             "port": "1080",
-            "response_time": 3.97
+            "response_time": 3.08
+        },
+        {
+            "status": "success",
+            "country": "Kyrgyzstan",
+            "countryCode": "KG",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
+            "zip": "",
+            "lat": 42.8696,
+            "lon": 74.5932,
+            "timezone": "Asia/Bishkek",
+            "isp": "OJSC Kyrgyztelecom",
+            "org": "",
+            "as": "AS12997 OJSC Kyrgyztelecom",
+            "query": "85.113.24.224",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.55
         },
         {
             "status": "success",
@@ -53,12 +91,12 @@
             "lon": 74.5932,
             "timezone": "Asia/Bishkek",
             "isp": "AKNET Ltd.",
-            "org": "AkNet",
+            "org": "AKNET Ltd.",
             "as": "AS12764 AKNET Ltd.",
-            "query": "212.112.106.210",
-            "type": "socks4",
+            "query": "213.109.69.84",
+            "type": "socks5",
             "port": "1080",
-            "response_time": 4.87
+            "response_time": 6.2
         }
     ]
 }
