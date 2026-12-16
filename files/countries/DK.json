@@ -1,8 +1,27 @@
 {
     "countryCode": "DK",
     "country": "Denmark",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Denmark",
+            "countryCode": "DK",
+            "region": "84",
+            "regionName": "Capital Region",
+            "city": "Copenhagen",
+            "zip": "1510",
+            "lat": 55.674,
+            "lon": 12.5696,
+            "timezone": "Europe/Copenhagen",
+            "isp": "GITC ApS",
+            "org": "GITC ApS",
+            "as": "AS201061 GITC ApS",
+            "query": "192.71.168.184",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.79
+        },
         {
             "status": "success",
             "country": "Denmark",
@@ -20,7 +39,7 @@
             "query": "192.71.168.183",
             "type": "socks5",
             "port": "1080",
-            "response_time": 5.04
+            "response_time": 3.79
         }
     ]
 }
