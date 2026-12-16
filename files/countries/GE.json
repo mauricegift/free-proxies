@@ -1,27 +1,8 @@
 {
     "countryCode": "GE",
     "country": "Georgia",
-    "count": 5,
+    "count": 6,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Georgia",
-            "countryCode": "GE",
-            "region": "TB",
-            "regionName": "Tbilisi",
-            "city": "Tbilisi",
-            "zip": "",
-            "lat": 41.6959,
-            "lon": 44.832,
-            "timezone": "Asia/Tbilisi",
-            "isp": "Airmax LLC",
-            "org": "",
-            "as": "AS208320 AIRMAX LLC",
-            "query": "45.143.108.118",
-            "type": "http",
-            "port": "8080",
-            "response_time": 1.6
-        },
         {
             "status": "success",
             "country": "Georgia",
@@ -39,7 +20,7 @@
             "query": "85.117.56.66",
             "type": "socks4",
             "port": "1080",
-            "response_time": 2.54
+            "response_time": 0.53
         },
         {
             "status": "success",
@@ -58,7 +39,26 @@
             "query": "85.117.56.147",
             "type": "http",
             "port": "8080",
-            "response_time": 4.76
+            "response_time": 0.54
+        },
+        {
+            "status": "success",
+            "country": "Georgia",
+            "countryCode": "GE",
+            "region": "SZ",
+            "regionName": "Samegrelo and Zemo Svaneti",
+            "city": "Zugdidi",
+            "zip": "",
+            "lat": 42.5127,
+            "lon": 41.8705,
+            "timezone": "Asia/Tbilisi",
+            "isp": "LLC Ordunet",
+            "org": "Ordunet Corporate",
+            "as": "AS203136 LLC Ordunet",
+            "query": "185.143.176.162",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.89
         },
         {
             "status": "success",
@@ -74,10 +74,10 @@
             "isp": "Caucasus Online Ltd.",
             "org": "Caucasus",
             "as": "AS20771 Caucasus Online Ltd.",
-            "query": "85.117.61.108",
+            "query": "85.117.61.111",
             "type": "http",
             "port": "8080",
-            "response_time": 7.27
+            "response_time": 5.82
         },
         {
             "status": "success",
@@ -90,13 +90,32 @@
             "lat": 41.6959,
             "lon": 44.832,
             "timezone": "Asia/Tbilisi",
-            "isp": "Multisoft LLC",
-            "org": "Multisoft",
-            "as": "AS209012 MULTISOFT LLC",
-            "query": "2.57.218.131",
+            "isp": "Caucasus Online Ltd.",
+            "org": "Caucasus",
+            "as": "AS20771 Caucasus Online Ltd.",
+            "query": "85.117.63.207",
             "type": "http",
             "port": "8080",
-            "response_time": 8.84
+            "response_time": 6.28
+        },
+        {
+            "status": "success",
+            "country": "Georgia",
+            "countryCode": "GE",
+            "region": "TB",
+            "regionName": "Tbilisi",
+            "city": "Tbilisi",
+            "zip": "",
+            "lat": 41.6959,
+            "lon": 44.832,
+            "timezone": "Asia/Tbilisi",
+            "isp": "Caucasus Online Ltd.",
+            "org": "Caucasus",
+            "as": "AS20771 Caucasus Online Ltd.",
+            "query": "85.117.61.110",
+            "type": "http",
+            "port": "8080",
+            "response_time": 11.78
         }
     ]
 }
