@@ -1,8 +1,27 @@
 {
     "countryCode": "EE",
     "country": "Estonia",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Estonia",
+            "countryCode": "EE",
+            "region": "79",
+            "regionName": "Tartu",
+            "city": "Tartu",
+            "zip": "",
+            "lat": 58.3794,
+            "lon": 26.7322,
+            "timezone": "Europe/Tallinn",
+            "isp": "SkyLive Telecom ldt",
+            "org": "Elevi",
+            "as": "AS202652 Elevi AS",
+            "query": "185.157.111.3",
+            "type": "socks4",
+            "port": "5678",
+            "response_time": 0.46
+        },
         {
             "status": "success",
             "country": "Estonia",
@@ -20,7 +39,26 @@
             "query": "72.10.173.106",
             "type": "http",
             "port": "8118",
-            "response_time": 10.02
+            "response_time": 7.63
+        },
+        {
+            "status": "success",
+            "country": "Estonia",
+            "countryCode": "EE",
+            "region": "37",
+            "regionName": "Harjumaa",
+            "city": "Tallinn",
+            "zip": "13415",
+            "lat": 59.4381,
+            "lon": 24.7369,
+            "timezone": "Europe/Tallinn",
+            "isp": "OC NETWORKS LIMITED",
+            "org": "1Cent Host",
+            "as": "AS209693 OC NETWORKS LIMITED",
+            "query": "64.188.82.126",
+            "type": "socks5",
+            "port": "40000",
+            "response_time": 8.35
         }
     ]
 }
