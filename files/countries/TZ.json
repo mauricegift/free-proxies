@@ -1,7 +1,7 @@
 {
     "countryCode": "TZ",
     "country": "Tanzania",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -11,16 +11,35 @@
             "regionName": "Dar es Salaam Region",
             "city": "Dar es Salaam",
             "zip": "",
-            "lat": -6.82349,
-            "lon": 39.2695,
+            "lat": -6.827,
+            "lon": 39.2675,
             "timezone": "Africa/Dar_es_Salaam",
-            "isp": "Computer Sales & Services, single-ip-customers",
-            "org": "Computer Sales & Services",
-            "as": "AS327792 Computer Sales & Services",
-            "query": "165.16.192.202",
-            "type": "socks4",
+            "isp": "Airtel TZ",
+            "org": "",
+            "as": "AS37133 Airtel Tanzania",
+            "query": "41.75.211.54",
+            "type": "socks5",
             "port": "1080",
-            "response_time": 2.38
+            "response_time": 6.82
+        },
+        {
+            "status": "success",
+            "country": "Tanzania",
+            "countryCode": "TZ",
+            "region": "01",
+            "regionName": "Arusha",
+            "city": "Arusha",
+            "zip": "",
+            "lat": -3.3691,
+            "lon": 36.686,
+            "timezone": "Africa/Dar_es_Salaam",
+            "isp": "Habari Node Ltd",
+            "org": "Habari Bushlink",
+            "as": "AS36909 Habari Node Public Limited",
+            "query": "41.220.135.11",
+            "type": "http",
+            "port": "8080",
+            "response_time": 14.18
         }
     ]
 }
