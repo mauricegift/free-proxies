@@ -1,7 +1,7 @@
 {
     "countryCode": "SK",
     "country": "Slovakia",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -21,6 +21,25 @@
             "type": "socks4",
             "port": "28000",
             "response_time": 0.26
+        },
+        {
+            "status": "success",
+            "country": "Slovakia",
+            "countryCode": "SK",
+            "region": "NI",
+            "regionName": "Nitra Region",
+            "city": "Topo\u013e\u010dany",
+            "zip": "955 01",
+            "lat": 48.5577,
+            "lon": 18.16,
+            "timezone": "Europe/Bratislava",
+            "isp": "Wircom s.r.o.",
+            "org": "Wircom s.r.o",
+            "as": "AS57566 Wircom s.r.o.",
+            "query": "176.101.176.9",
+            "type": "http",
+            "port": "8080",
+            "response_time": 4.25
         }
     ]
 }
