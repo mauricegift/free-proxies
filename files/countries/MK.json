@@ -1,8 +1,27 @@
 {
     "countryCode": "MK",
     "country": "North Macedonia",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "North Macedonia",
+            "countryCode": "MK",
+            "region": "",
+            "regionName": "Grad Skopje",
+            "city": "Skopje",
+            "zip": "1000",
+            "lat": 42.0022,
+            "lon": 21.4199,
+            "timezone": "Europe/Skopje",
+            "isp": "MTNET",
+            "org": "",
+            "as": "AS6821 Makedonski Telekom AD-Skopje",
+            "query": "62.162.215.250",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 5.58
+        },
         {
             "status": "success",
             "country": "North Macedonia",
@@ -17,10 +36,10 @@
             "isp": "Makedonski Telekom AD-Skopje",
             "org": "MTNET",
             "as": "AS6821 Makedonski Telekom AD-Skopje",
-            "query": "62.162.197.140",
+            "query": "62.162.199.120",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.52
+            "response_time": 5.63
         }
     ]
 }
