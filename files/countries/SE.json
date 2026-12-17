@@ -1,26 +1,45 @@
 {
     "countryCode": "SE",
     "country": "Sweden",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "Sweden",
             "countryCode": "SE",
-            "region": "O",
-            "regionName": "V\u00e4stra G\u00f6taland County",
-            "city": "Sk\u00f6vde",
-            "zip": "541 01",
-            "lat": 58.3937,
-            "lon": 13.8463,
+            "region": "AB",
+            "regionName": "Stockholm County",
+            "city": "Stockholm",
+            "zip": "100 04",
+            "lat": 59.3287,
+            "lon": 18.0717,
+            "timezone": "Europe/Stockholm",
+            "isp": "Aeza Group LLC",
+            "org": "Aeza Group LLC",
+            "as": "AS210644 AEZA GROUP LLC",
+            "query": "147.45.72.17",
+            "type": "http",
+            "port": "3128",
+            "response_time": 2.59
+        },
+        {
+            "status": "success",
+            "country": "Sweden",
+            "countryCode": "SE",
+            "region": "M",
+            "regionName": "Sk\u00e5ne County",
+            "city": "Malm\u00f6",
+            "zip": "200 01",
+            "lat": 55.6078,
+            "lon": 12.9982,
             "timezone": "Europe/Stockholm",
             "isp": "Telia Company AB",
-            "org": "Telia Company AB",
+            "org": "Telia Network Services",
             "as": "AS3301 Telia Company AB",
-            "query": "90.226.82.203",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 1.44
+            "query": "81.228.44.187",
+            "type": "socks4",
+            "port": "65530",
+            "response_time": 5.44
         }
     ]
 }
