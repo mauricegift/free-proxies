@@ -1,27 +1,8 @@
 {
     "countryCode": "AL",
     "country": "Albania",
-    "count": 4,
+    "count": 5,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Albania",
-            "countryCode": "AL",
-            "region": "11",
-            "regionName": "Tirana",
-            "city": "Tirana",
-            "zip": "",
-            "lat": 41.3253,
-            "lon": 19.8184,
-            "timezone": "Europe/Tirane",
-            "isp": "Vodafone Albania Sh.A.",
-            "org": "Enterprise",
-            "as": "AS21183 Vodafone Albania Sh.A.",
-            "query": "80.78.74.66",
-            "type": "socks4",
-            "port": "65530",
-            "response_time": 0.27
-        },
         {
             "status": "success",
             "country": "Albania",
@@ -53,12 +34,12 @@
             "lon": 19.8184,
             "timezone": "Europe/Tirane",
             "isp": "Vodafone Albania Sh.A.",
-            "org": "Vodafone Albania Sh.A",
+            "org": "Enterprise",
             "as": "AS21183 Vodafone Albania Sh.A.",
-            "query": "66.186.199.33",
-            "type": "http",
-            "port": "8080",
-            "response_time": 2.66
+            "query": "80.78.74.66",
+            "type": "socks4",
+            "port": "65530",
+            "response_time": 0.49
         },
         {
             "status": "success",
@@ -71,13 +52,51 @@
             "lat": 41.3253,
             "lon": 19.8184,
             "timezone": "Europe/Tirane",
-            "isp": "Abissnet PPPoE",
+            "isp": "Vodafone Albania Sh.A.",
+            "org": "Vodafone RESIDENTIAL NAT",
+            "as": "AS21183 Vodafone Albania Sh.A.",
+            "query": "80.78.78.106",
+            "type": "socks4",
+            "port": "65530",
+            "response_time": 1.33
+        },
+        {
+            "status": "success",
+            "country": "Albania",
+            "countryCode": "AL",
+            "region": "11",
+            "regionName": "Tirana",
+            "city": "Tirana",
+            "zip": "",
+            "lat": 41.3253,
+            "lon": 19.8184,
+            "timezone": "Europe/Tirane",
+            "isp": "DUR-ISP",
             "org": "",
-            "as": "AS35047 Abissnet sh.a.",
-            "query": "109.236.45.95",
+            "as": "AS42313 ONE ALBANIA SH.A.",
+            "query": "79.106.229.115",
             "type": "http",
             "port": "8989",
-            "response_time": 3.23
+            "response_time": 2.66
+        },
+        {
+            "status": "success",
+            "country": "Albania",
+            "countryCode": "AL",
+            "region": "11",
+            "regionName": "Tirana",
+            "city": "Tirana",
+            "zip": "1010",
+            "lat": 41.3275,
+            "lon": 19.8187,
+            "timezone": "Europe/Tirane",
+            "isp": "Artmotion Sh.P.K.",
+            "org": "Artmotion",
+            "as": "AS33983 ARTMOTION SH.P.K.",
+            "query": "84.22.48.28",
+            "type": "http",
+            "port": "8080",
+            "response_time": 6.12
         }
     ]
 }
