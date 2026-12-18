@@ -1,8 +1,27 @@
 {
     "countryCode": "HR",
     "country": "Croatia",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Croatia",
+            "countryCode": "HR",
+            "region": "16",
+            "regionName": "Vukovar-Srijem County",
+            "city": "Vukovar",
+            "zip": "32000",
+            "lat": 45.3516,
+            "lon": 19.0023,
+            "timezone": "Europe/Zagreb",
+            "isp": "Tonet Telekom d.o.o.",
+            "org": "TONET TELEKOM d.o.o",
+            "as": "AS205774 TONET TELEKOM d.o.o.",
+            "query": "91.208.100.71",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.13
+        },
         {
             "status": "success",
             "country": "Croatia",
@@ -20,7 +39,7 @@
             "query": "178.254.186.1",
             "type": "http",
             "port": "6666",
-            "response_time": 4.45
+            "response_time": 5.99
         }
     ]
 }
