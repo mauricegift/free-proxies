@@ -1,46 +1,8 @@
 {
     "countryCode": "PS",
     "country": "Palestine",
-    "count": 9,
+    "count": 5,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Palestine",
-            "countryCode": "PS",
-            "region": "RBH",
-            "regionName": "Ramallah and al-Bireh Governorate",
-            "city": "Ramallah",
-            "zip": "",
-            "lat": 31.9014,
-            "lon": 35.1999,
-            "timezone": "Asia/Hebron",
-            "isp": "Palestine Telecommunications Company",
-            "org": "DSL -PALTEL",
-            "as": "AS12975 PALTEL Autonomous System",
-            "query": "213.6.181.70",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 0.53
-        },
-        {
-            "status": "success",
-            "country": "Palestine",
-            "countryCode": "PS",
-            "region": "GZA",
-            "regionName": "Gaza Governorate",
-            "city": "Gaza",
-            "zip": "",
-            "lat": 31.5019,
-            "lon": 34.4666,
-            "timezone": "Asia/Gaza",
-            "isp": "Palestine Telecommunications Company",
-            "org": "DSL -PALTEL",
-            "as": "AS12975 PALTEL Autonomous System",
-            "query": "213.6.137.110",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 0.78
-        },
         {
             "status": "success",
             "country": "Palestine",
@@ -58,26 +20,7 @@
             "query": "213.6.68.210",
             "type": "socks4",
             "port": "4145",
-            "response_time": 1.3
-        },
-        {
-            "status": "success",
-            "country": "Palestine",
-            "countryCode": "PS",
-            "region": "RBH",
-            "regionName": "Ramallah and al-Bireh Governorate",
-            "city": "Ramallah",
-            "zip": "",
-            "lat": 31.9014,
-            "lon": 35.1999,
-            "timezone": "Asia/Hebron",
-            "isp": "Palestine Telecommunications Company",
-            "org": "PALTEL-FTTH",
-            "as": "AS12975 PALTEL Autonomous System",
-            "query": "103.231.105.158",
-            "type": "socks4",
-            "port": "4145",
-            "response_time": 2.6
+            "response_time": 0.62
         },
         {
             "status": "success",
@@ -96,7 +39,7 @@
             "query": "213.6.193.90",
             "type": "socks5",
             "port": "1080",
-            "response_time": 3.85
+            "response_time": 0.75
         },
         {
             "status": "success",
@@ -110,50 +53,31 @@
             "lon": 35.1999,
             "timezone": "Asia/Hebron",
             "isp": "Palestine Telecommunications Company",
-            "org": "DSL -PALTEL",
+            "org": "PALTEL-FTTH",
             "as": "AS12975 PALTEL Autonomous System",
-            "query": "213.6.241.27",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 3.92
+            "query": "103.231.105.158",
+            "type": "socks4",
+            "port": "4145",
+            "response_time": 3.62
         },
         {
             "status": "success",
             "country": "Palestine",
             "countryCode": "PS",
-            "region": "RBH",
-            "regionName": "Ramallah and al-Bireh Governorate",
-            "city": "Ramallah",
+            "region": "GZA",
+            "regionName": "Gaza Governorate",
+            "city": "Gaza",
             "zip": "",
-            "lat": 31.9014,
-            "lon": 35.1999,
-            "timezone": "Asia/Hebron",
-            "isp": "Palestine Telecommunications Company",
-            "org": "Palestine Telecommunications Company",
+            "lat": 31.5019,
+            "lon": 34.4666,
+            "timezone": "Asia/Gaza",
+            "isp": "Corporate -PALTEL",
+            "org": "",
             "as": "AS12975 PALTEL Autonomous System",
-            "query": "213.6.240.211",
+            "query": "82.213.29.53",
             "type": "http",
             "port": "19000",
-            "response_time": 5.81
-        },
-        {
-            "status": "success",
-            "country": "Palestine",
-            "countryCode": "PS",
-            "region": "RBH",
-            "regionName": "Ramallah and al-Bireh Governorate",
-            "city": "Ramallah",
-            "zip": "",
-            "lat": 31.9014,
-            "lon": 35.1999,
-            "timezone": "Asia/Hebron",
-            "isp": "Palestine Telecommunications Company",
-            "org": "Palestine Telecommunications Company",
-            "as": "AS12975 PALTEL Autonomous System",
-            "query": "213.6.240.211",
-            "type": "http",
-            "port": "18000",
-            "response_time": 6.75
+            "response_time": 4.35
         },
         {
             "status": "success",
@@ -169,10 +93,10 @@
             "isp": "Gemzo information technology Private Joint-Stock company",
             "org": "Gemzo information technology Private Joint-Stock company",
             "as": "AS51336 Gemzo information technology Private Joint-Stock company",
-            "query": "178.214.80.12",
+            "query": "178.214.80.27",
             "type": "http",
-            "port": "1981",
-            "response_time": 8.41
+            "port": "1976",
+            "response_time": 10.89
         }
     ]
 }
