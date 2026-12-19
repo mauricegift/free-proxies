@@ -1,8 +1,27 @@
 {
     "countryCode": "LY",
     "country": "Libya",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Libya",
+            "countryCode": "LY",
+            "region": "TB",
+            "regionName": "Tripoli",
+            "city": "Tripoli",
+            "zip": "",
+            "lat": 32.8874,
+            "lon": 13.1873,
+            "timezone": "Africa/Tripoli",
+            "isp": "Rawafed",
+            "org": "",
+            "as": "AS21003 General Post and Telecommunication Company (GPTC)",
+            "query": "154.73.29.205",
+            "type": "http",
+            "port": "8080",
+            "response_time": 4.08
+        },
         {
             "status": "success",
             "country": "Libya",
@@ -20,7 +39,7 @@
             "query": "102.38.15.44",
             "type": "http",
             "port": "8080",
-            "response_time": 7.56
+            "response_time": 4.7
         }
     ]
 }
