@@ -1,7 +1,7 @@
 {
     "countryCode": "NP",
     "country": "Nepal",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -14,13 +14,32 @@
             "lat": 27.7108,
             "lon": 85.3251,
             "timezone": "Asia/Kathmandu",
-            "isp": "SUBISU C9",
-            "org": "",
+            "isp": "Subisu Cablenet",
+            "org": "SUBISU Retail Pool15",
             "as": "AS4007 Subisu Cablenet (Pvt) Ltd, Baluwatar, Kathmandu, Nepal",
-            "query": "110.34.10.226",
+            "query": "182.93.75.162",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.29
+            "response_time": 2.35
+        },
+        {
+            "status": "success",
+            "country": "Nepal",
+            "countryCode": "NP",
+            "region": "P3",
+            "regionName": "Bagmati Province",
+            "city": "Hetauda",
+            "zip": "",
+            "lat": 27.4368,
+            "lon": 85.0026,
+            "timezone": "Asia/Kathmandu",
+            "isp": "WorldLink Communications",
+            "org": "",
+            "as": "AS17501 WorldLink Communications Pvt Ltd",
+            "query": "124.41.240.171",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 3.33
         },
         {
             "status": "success",
@@ -36,10 +55,10 @@
             "isp": "WorldLink Communications",
             "org": "",
             "as": "AS17501 WorldLink Communications Pvt Ltd",
-            "query": "202.166.196.105",
-            "type": "socks4",
-            "port": "48293",
-            "response_time": 1.29
+            "query": "124.41.204.50",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 4.81
         }
     ]
 }
