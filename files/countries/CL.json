@@ -1,26 +1,45 @@
 {
     "countryCode": "CL",
     "country": "Chile",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "Chile",
             "countryCode": "CL",
-            "region": "LI",
-            "regionName": "O'Higgins Region",
-            "city": "Rancagua",
+            "region": "CO",
+            "regionName": "Coquimbo Region",
+            "city": "Salamanca",
             "zip": "",
-            "lat": -34.1703,
-            "lon": -70.7406,
+            "lat": -31.7795,
+            "lon": -70.9787,
             "timezone": "America/Santiago",
-            "isp": "Grupo Metrowan Telecom SPA",
-            "org": "Grupo Metrowan Telecom SPA",
-            "as": "AS64139 GRUPO METROWAN TELECOM SPA",
-            "query": "207.248.0.193",
+            "isp": "Chile TV Cable S.A.",
+            "org": "Chile TV Cable S.A",
+            "as": "AS270065 CHILE TV CABLE S.A.",
+            "query": "200.114.67.26",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.56
+        },
+        {
+            "status": "success",
+            "country": "Chile",
+            "countryCode": "CL",
+            "region": "BI",
+            "regionName": "Biobio",
+            "city": "Los \u00c1ngeles",
+            "zip": "",
+            "lat": -37.4667,
+            "lon": -72.35,
+            "timezone": "America/Santiago",
+            "isp": "Pacifico Cable SPA.",
+            "org": "Pacifico Cable SPA",
+            "as": "AS27901 Pacifico Cable SPA.",
+            "query": "190.102.247.122",
             "type": "http",
             "port": "999",
-            "response_time": 6.95
+            "response_time": 5.59
         }
     ]
 }
