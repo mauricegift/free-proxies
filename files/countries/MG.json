@@ -1,27 +1,8 @@
 {
     "countryCode": "MG",
     "country": "Madagascar",
-    "count": 3,
+    "count": 4,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Madagascar",
-            "countryCode": "MG",
-            "region": "",
-            "regionName": "Analamanga",
-            "city": "Antananarivo",
-            "zip": "",
-            "lat": -18.9137,
-            "lon": 47.5361,
-            "timezone": "Indian/Antananarivo",
-            "isp": "Telecom Malagasy",
-            "org": "Telma Madagascar",
-            "as": "AS37054 Telecom Malagasy",
-            "query": "102.18.56.109",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 1.52
-        },
         {
             "status": "success",
             "country": "Madagascar",
@@ -36,10 +17,29 @@
             "isp": "Telecom Malagasy",
             "org": "Telecom Malagasy",
             "as": "AS37054 Telecom Malagasy",
-            "query": "102.17.48.219",
+            "query": "102.16.245.37",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.2
+        },
+        {
+            "status": "success",
+            "country": "Madagascar",
+            "countryCode": "MG",
+            "region": "",
+            "regionName": "Vakinankaratra",
+            "city": "Antsirabe",
+            "zip": "",
+            "lat": -19.8659,
+            "lon": 47.0333,
+            "timezone": "Indian/Antananarivo",
+            "isp": "Telecom Malagasy",
+            "org": "Telecom Malagasy",
+            "as": "AS37054 Telecom Malagasy",
+            "query": "102.17.10.186",
             "type": "socks5",
             "port": "1080",
-            "response_time": 2.11
+            "response_time": 1.47
         },
         {
             "status": "success",
@@ -58,7 +58,26 @@
             "query": "102.17.234.216",
             "type": "socks5",
             "port": "1080",
-            "response_time": 2.91
+            "response_time": 3.42
+        },
+        {
+            "status": "success",
+            "country": "Madagascar",
+            "countryCode": "MG",
+            "region": "",
+            "regionName": "Analamanga",
+            "city": "Antananarivo",
+            "zip": "",
+            "lat": -18.8783,
+            "lon": 47.5091,
+            "timezone": "Indian/Antananarivo",
+            "isp": "Telecom Malagasy",
+            "org": "Telma Madagascar",
+            "as": "AS37054 Telecom Malagasy",
+            "query": "102.17.240.152",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.85
         }
     ]
 }
