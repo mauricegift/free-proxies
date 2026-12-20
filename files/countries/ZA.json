@@ -1,7 +1,7 @@
 {
     "countryCode": "ZA",
     "country": "South Africa",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,26 +20,45 @@
             "query": "20.33.10.79",
             "type": "http",
             "port": "80",
-            "response_time": 4.51
+            "response_time": 2.48
         },
         {
             "status": "success",
             "country": "South Africa",
             "countryCode": "ZA",
-            "region": "WC",
-            "regionName": "Western Cape",
-            "city": "Cape Town",
-            "zip": "8000",
-            "lat": -33.914,
-            "lon": 18.4129,
+            "region": "FS",
+            "regionName": "Free State",
+            "city": "Bloemfontein",
+            "zip": "9301",
+            "lat": -29.1252,
+            "lon": 26.163,
             "timezone": "Africa/Johannesburg",
-            "isp": "Interworks Wireless Solutions",
-            "org": "Interworks",
-            "as": "AS327983 Interworks Wireless Solutions",
-            "query": "169.239.208.70",
+            "isp": "Iclix (PTY) Ltd",
+            "org": "Iclix CO",
+            "as": "AS37542 Iclix (PTY) Ltd",
+            "query": "160.226.220.30",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 3.02
+        },
+        {
+            "status": "success",
+            "country": "South Africa",
+            "countryCode": "ZA",
+            "region": "NW",
+            "regionName": "North West",
+            "city": "Lichtenburg",
+            "zip": "2740",
+            "lat": -26.1516,
+            "lon": 26.1707,
+            "timezone": "Africa/Johannesburg",
+            "isp": "HERO TELECOMS (PTY) LTD",
+            "org": "Herotel",
+            "as": "AS328471 HERO TELECOMS (PTY) LTD",
+            "query": "196.216.134.71",
             "type": "http",
-            "port": "8989",
-            "response_time": 4.57
+            "port": "8865",
+            "response_time": 5.6
         }
     ]
 }
