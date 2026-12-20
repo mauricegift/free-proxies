@@ -1,7 +1,7 @@
 {
     "countryCode": "FI",
     "country": "Finland",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -19,8 +19,8 @@
             "as": "AS24940 Hetzner Online GmbH",
             "query": "65.21.252.66",
             "type": "socks5",
-            "port": "10807",
-            "response_time": 3.36
+            "port": "10813",
+            "response_time": 2.7
         },
         {
             "status": "success",
@@ -39,7 +39,26 @@
             "query": "65.21.252.66",
             "type": "socks5",
             "port": "10811",
-            "response_time": 6.49
+            "response_time": 3.29
+        },
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Helsinki",
+            "zip": "00121",
+            "lat": 60.1699,
+            "lon": 24.9384,
+            "timezone": "Europe/Helsinki",
+            "isp": "Chsl ONE LTD",
+            "org": "CHSL Helsinki",
+            "as": "AS210546 CHSL ONE LTD",
+            "query": "31.76.42.91",
+            "type": "http",
+            "port": "3128",
+            "response_time": 7.03
         }
     ]
 }
