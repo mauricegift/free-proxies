@@ -1,7 +1,7 @@
 {
     "countryCode": "SE",
     "country": "Sweden",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -38,8 +38,27 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "56.228.13.15",
             "type": "http",
+            "port": "21190",
+            "response_time": 0.52
+        },
+        {
+            "status": "success",
+            "country": "Sweden",
+            "countryCode": "SE",
+            "region": "AB",
+            "regionName": "Stockholm",
+            "city": "Stockholm",
+            "zip": "",
+            "lat": 59.32938,
+            "lon": 18.06871,
+            "timezone": "Europe/Stockholm",
+            "isp": "Amazon.com",
+            "org": "AWS EC2 (eu-north-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "56.228.13.15",
+            "type": "http",
             "port": "16802",
-            "response_time": 0.59
+            "response_time": 0.77
         }
     ]
 }
