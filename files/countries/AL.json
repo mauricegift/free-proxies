@@ -1,8 +1,27 @@
 {
     "countryCode": "AL",
     "country": "Albania",
-    "count": 2,
+    "count": 4,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Albania",
+            "countryCode": "AL",
+            "region": "11",
+            "regionName": "Tirana",
+            "city": "Tirana",
+            "zip": "",
+            "lat": 41.3253,
+            "lon": 19.8184,
+            "timezone": "Europe/Tirane",
+            "isp": "Vodafone Albania Sh.A.",
+            "org": "Vodafone RESIDENTIAL NAT",
+            "as": "AS21183 Vodafone Albania Sh.A.",
+            "query": "80.78.78.106",
+            "type": "socks4",
+            "port": "65530",
+            "response_time": 1.32
+        },
         {
             "status": "success",
             "country": "Albania",
@@ -17,10 +36,10 @@
             "isp": "DUR-ISP",
             "org": "",
             "as": "AS42313 ONE ALBANIA SH.A.",
-            "query": "79.106.229.115",
+            "query": "79.106.229.118",
             "type": "http",
             "port": "8989",
-            "response_time": 4.63
+            "response_time": 4.32
         },
         {
             "status": "success",
@@ -36,10 +55,29 @@
             "isp": "ONE ALBANIA SH.A.",
             "org": "",
             "as": "AS42313 ONE ALBANIA SH.A.",
-            "query": "79.106.108.147",
+            "query": "79.106.108.156",
             "type": "http",
             "port": "8079",
-            "response_time": 6.65
+            "response_time": 5.26
+        },
+        {
+            "status": "success",
+            "country": "Albania",
+            "countryCode": "AL",
+            "region": "11",
+            "regionName": "Tirana",
+            "city": "Tirana",
+            "zip": "1010",
+            "lat": 41.3275,
+            "lon": 19.8187,
+            "timezone": "Europe/Tirane",
+            "isp": "Artmotion Sh.P.K.",
+            "org": "Artmotion",
+            "as": "AS33983 ARTMOTION SH.P.K.",
+            "query": "84.22.48.150",
+            "type": "http",
+            "port": "8080",
+            "response_time": 6.01
         }
     ]
 }
