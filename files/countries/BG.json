@@ -1,26 +1,45 @@
 {
     "countryCode": "BG",
     "country": "Bulgaria",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "Bulgaria",
             "countryCode": "BG",
-            "region": "03",
-            "regionName": "Varna",
-            "city": "Varna",
-            "zip": "9000",
-            "lat": 43.2186,
-            "lon": 27.9123,
+            "region": "22",
+            "regionName": "Sofia-Capital",
+            "city": "Sofia",
+            "zip": "1000",
+            "lat": 42.7027,
+            "lon": 23.3063,
             "timezone": "Europe/Sofia",
-            "isp": "Varna",
-            "org": "",
-            "as": "AS20665 Varna Net Ltd.",
-            "query": "217.145.94.124",
+            "isp": "Telehouse AD",
+            "org": "Rokada",
+            "as": "AS57344 Telehouse AD",
+            "query": "94.72.158.129",
             "type": "socks4",
-            "port": "1080",
-            "response_time": 0.51
+            "port": "4153",
+            "response_time": 0.39
+        },
+        {
+            "status": "success",
+            "country": "Bulgaria",
+            "countryCode": "BG",
+            "region": "22",
+            "regionName": "Sofia-Capital",
+            "city": "Sofia",
+            "zip": "1000",
+            "lat": 42.6977,
+            "lon": 23.3219,
+            "timezone": "Europe/Sofia",
+            "isp": "A1 Bulgaria EAD",
+            "org": "ESRI BULGARIA Network",
+            "as": "AS8717 A1 Bulgaria EAD",
+            "query": "213.169.33.7",
+            "type": "http",
+            "port": "8001",
+            "response_time": 3.65
         }
     ]
 }
