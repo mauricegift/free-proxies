@@ -1,7 +1,7 @@
 {
     "countryCode": "AL",
     "country": "Albania",
-    "count": 1,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -14,13 +14,51 @@
             "lat": 41.3253,
             "lon": 19.8184,
             "timezone": "Europe/Tirane",
-            "isp": "TEST0629",
+            "isp": "Roland Delia trading as NEWAVE",
+            "org": "neWave",
+            "as": "AS207876 Roland Delia trading as NEWAVE",
+            "query": "192.109.219.92",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.67
+        },
+        {
+            "status": "success",
+            "country": "Albania",
+            "countryCode": "AL",
+            "region": "11",
+            "regionName": "Tirana",
+            "city": "Tirana",
+            "zip": "",
+            "lat": 41.3253,
+            "lon": 19.8184,
+            "timezone": "Europe/Tirane",
+            "isp": "Vodafone Albania Sh.A.",
+            "org": "Vodafone Albania Sh.A",
+            "as": "AS21183 Vodafone Albania Sh.A.",
+            "query": "66.186.199.33",
+            "type": "http",
+            "port": "8080",
+            "response_time": 3.36
+        },
+        {
+            "status": "success",
+            "country": "Albania",
+            "countryCode": "AL",
+            "region": "11",
+            "regionName": "Tirana",
+            "city": "Tirana",
+            "zip": "",
+            "lat": 41.3253,
+            "lon": 19.8184,
+            "timezone": "Europe/Tirane",
+            "isp": "DUR-ISP",
             "org": "",
             "as": "AS42313 ONE ALBANIA SH.A.",
-            "query": "79.106.170.158",
-            "type": "socks4",
-            "port": "4145",
-            "response_time": 1.61
+            "query": "79.106.229.208",
+            "type": "http",
+            "port": "8989",
+            "response_time": 4.74
         }
     ]
 }
