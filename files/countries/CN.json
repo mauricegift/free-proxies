@@ -1,45 +1,26 @@
 {
     "countryCode": "CN",
     "country": "China",
-    "count": 5,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
             "country": "China",
             "countryCode": "CN",
-            "region": "SH",
-            "regionName": "Shanghai",
-            "city": "Shanghai",
-            "zip": "200000",
-            "lat": 31.2304,
-            "lon": 121.474,
+            "region": "BJ",
+            "regionName": "Beijing",
+            "city": "Beijing",
+            "zip": "",
+            "lat": 39.911,
+            "lon": 116.395,
             "timezone": "Asia/Shanghai",
-            "isp": "China Unicom Shanghai Province Network",
+            "isp": "China Unicom Beijing Province Network",
             "org": "",
-            "as": "AS17621 China Unicom Shanghai network",
-            "query": "27.115.33.94",
-            "type": "socks4",
-            "port": "4153",
-            "response_time": 1.73
-        },
-        {
-            "status": "success",
-            "country": "China",
-            "countryCode": "CN",
-            "region": "ZJ",
-            "regionName": "Zhejiang",
-            "city": "Hangzhou",
-            "zip": "310000",
-            "lat": 30.0464,
-            "lon": 119.954,
-            "timezone": "Asia/Shanghai",
-            "isp": "Chinanet",
-            "org": "HZ Wsdwlyxgs",
-            "as": "AS4134 CHINANET BACKBONE",
-            "query": "115.236.37.105",
+            "as": "AS4808 China Unicom Beijing Province Network",
+            "query": "111.192.62.228",
             "type": "http",
-            "port": "2411",
-            "response_time": 1.79
+            "port": "8888",
+            "response_time": 1.46
         },
         {
             "status": "success",
@@ -55,10 +36,10 @@
             "isp": "Hangzhou Alibaba Advertising Co",
             "org": "Aliyun Computing Co., LTD",
             "as": "AS37963 Hangzhou Alibaba Advertising Co.,Ltd.",
-            "query": "39.106.170.168",
+            "query": "123.57.213.24",
             "type": "http",
-            "port": "8080",
-            "response_time": 2.1
+            "port": "3539",
+            "response_time": 1.7
         },
         {
             "status": "success",
@@ -74,10 +55,10 @@
             "isp": "China Unicom Beijing Province Network",
             "org": "",
             "as": "AS4808 China Unicom Beijing Province Network",
-            "query": "123.112.214.167",
+            "query": "111.201.122.100",
             "type": "http",
-            "port": "9000",
-            "response_time": 2.45
+            "port": "8888",
+            "response_time": 2.19
         },
         {
             "status": "success",
@@ -85,18 +66,18 @@
             "countryCode": "CN",
             "region": "SD",
             "regionName": "Shandong",
-            "city": "Qingdao",
-            "zip": "",
-            "lat": 36.061,
-            "lon": 120.3814,
+            "city": "Jinan",
+            "zip": "250000",
+            "lat": 36.6518,
+            "lon": 117.12,
             "timezone": "Asia/Shanghai",
-            "isp": "Hangzhou Alibaba Advertising Co",
-            "org": "Aliyun Computing Co., LTD",
-            "as": "AS37963 Hangzhou Alibaba Advertising Co.,Ltd.",
-            "query": "47.104.109.152",
-            "type": "http",
-            "port": "9443",
-            "response_time": 2.46
+            "isp": "CNC Group CHINA169 Shandong Province Network",
+            "org": "",
+            "as": "AS4837 CHINA UNICOM China169 Backbone",
+            "query": "60.217.64.237",
+            "type": "socks4",
+            "port": "35292",
+            "response_time": 4.18
         }
     ]
 }
