@@ -1,7 +1,7 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "109.248.131.121",
             "type": "socks4",
             "port": "1080",
-            "response_time": 0.72
+            "response_time": 0.74
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "79",
+            "regionName": "Shymkent",
+            "city": "Shymkent",
+            "zip": "",
+            "lat": 42.3069,
+            "lon": 69.6031,
+            "timezone": "Asia/Almaty",
+            "isp": "D-Cloud LLC",
+            "org": "TemirLanNet LLC",
+            "as": "AS202293 TemirLanNet LLC",
+            "query": "91.229.151.118",
+            "type": "http",
+            "port": "8080",
+            "response_time": 6.79
         }
     ]
 }
