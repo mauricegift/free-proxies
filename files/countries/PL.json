@@ -1,7 +1,7 @@
 {
     "countryCode": "PL",
     "country": "Poland",
-    "count": 3,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -17,29 +17,48 @@
             "isp": "LUKASZ KUZMINSKI trading as RADIO",
             "org": "RADIO",
             "as": "AS207221 LUKASZ KUZMINSKI trading as RADIO-NET",
-            "query": "185.238.238.165",
+            "query": "185.238.238.49",
             "type": "http",
             "port": "58080",
-            "response_time": 1.01
+            "response_time": 0.31
         },
         {
             "status": "success",
             "country": "Poland",
             "countryCode": "PL",
-            "region": "28",
-            "regionName": "Warmia-Masuria",
-            "city": "Braniewo",
-            "zip": "14-500",
-            "lat": 54.382,
-            "lon": 19.8278,
+            "region": "14",
+            "regionName": "Mazovia",
+            "city": "Warsaw",
+            "zip": "00-695",
+            "lat": 52.2294,
+            "lon": 21.0076,
             "timezone": "Europe/Warsaw",
-            "isp": "wave",
-            "org": "",
-            "as": "AS56373 WAVE FIBER Sp. z.o.o.",
-            "query": "194.49.106.50",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 1.71
+            "isp": "P4 Sp. z o.o.",
+            "org": "P4 Sp. z o.o",
+            "as": "AS9141 P4 Sp. z o.o.",
+            "query": "31.179.154.43",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 0.57
+        },
+        {
+            "status": "success",
+            "country": "Poland",
+            "countryCode": "PL",
+            "region": "02",
+            "regionName": "Lower Silesia",
+            "city": "Ko\u0144czyce",
+            "zip": "55-216",
+            "lat": 50.8732,
+            "lon": 17.1145,
+            "timezone": "Europe/Warsaw",
+            "isp": "LUKASZ KUZMINSKI trading as RADIO",
+            "org": "RADIO",
+            "as": "AS207221 LUKASZ KUZMINSKI trading as RADIO-NET",
+            "query": "185.238.238.169",
+            "type": "http",
+            "port": "58080",
+            "response_time": 1.37
         },
         {
             "status": "success",
@@ -55,10 +74,10 @@
             "isp": "Netservice",
             "org": "",
             "as": "AS201637 Tomasz Naruszewicz",
-            "query": "185.140.103.22",
+            "query": "185.140.103.1",
             "type": "http",
             "port": "8080",
-            "response_time": 4.41
+            "response_time": 6.15
         }
     ]
 }
