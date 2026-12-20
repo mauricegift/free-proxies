@@ -1,26 +1,45 @@
 {
     "countryCode": "BG",
     "country": "Bulgaria",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "Bulgaria",
             "countryCode": "BG",
-            "region": "21",
-            "regionName": "Smolyan",
-            "city": "Devin",
-            "zip": "4800",
-            "lat": 41.7333,
-            "lon": 24.4,
+            "region": "01",
+            "regionName": "Blagoevgrad",
+            "city": "Razlog",
+            "zip": "2760",
+            "lat": 41.8913,
+            "lon": 23.4806,
             "timezone": "Europe/Sofia",
-            "isp": "Sarnica-Net LTD",
-            "org": "Sarnica-Net LTD",
-            "as": "AS48584 Sarnica-Net LTD",
-            "query": "78.128.124.108",
+            "isp": "VIM TV Ltd",
+            "org": "VIM TV Ltd",
+            "as": "AS199702 VIM TV LTD",
+            "query": "213.149.154.213",
             "type": "socks4",
             "port": "5678",
-            "response_time": 0.33
+            "response_time": 0.51
+        },
+        {
+            "status": "success",
+            "country": "Bulgaria",
+            "countryCode": "BG",
+            "region": "22",
+            "regionName": "Sofia-Capital",
+            "city": "Sofia",
+            "zip": "1000",
+            "lat": 42.6977,
+            "lon": 23.3219,
+            "timezone": "Europe/Sofia",
+            "isp": "A1 Bulgaria EAD",
+            "org": "ESRI BULGARIA Network",
+            "as": "AS8717 A1 Bulgaria EAD",
+            "query": "213.169.33.10",
+            "type": "http",
+            "port": "8001",
+            "response_time": 4.19
         }
     ]
 }
