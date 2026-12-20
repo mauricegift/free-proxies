@@ -1,26 +1,26 @@
 {
     "countryCode": "PL",
     "country": "Poland",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
             "country": "Poland",
             "countryCode": "PL",
-            "region": "30",
-            "regionName": "Greater Poland",
-            "city": "Leszno",
-            "zip": "64-100",
-            "lat": 51.8466,
-            "lon": 16.5759,
+            "region": "02",
+            "regionName": "Lower Silesia",
+            "city": "Ko\u0144czyce",
+            "zip": "55-216",
+            "lat": 50.8732,
+            "lon": 17.1145,
             "timezone": "Europe/Warsaw",
-            "isp": "T-Mobile Polska S.A.",
-            "org": "Eranet",
-            "as": "AS12912 T-Mobile Polska S.A.",
-            "query": "178.183.91.132",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 0.92
+            "isp": "LUKASZ KUZMINSKI trading as RADIO",
+            "org": "RADIO",
+            "as": "AS207221 LUKASZ KUZMINSKI trading as RADIO-NET",
+            "query": "185.238.238.113",
+            "type": "http",
+            "port": "58080",
+            "response_time": 0.31
         },
         {
             "status": "success",
@@ -39,7 +39,26 @@
             "query": "185.238.238.169",
             "type": "http",
             "port": "58080",
-            "response_time": 3.65
+            "response_time": 0.93
+        },
+        {
+            "status": "success",
+            "country": "Poland",
+            "countryCode": "PL",
+            "region": "14",
+            "regionName": "Mazovia",
+            "city": "Warsaw",
+            "zip": "00-695",
+            "lat": 52.2294,
+            "lon": 21.0076,
+            "timezone": "Europe/Warsaw",
+            "isp": "P4 Sp. z o.o.",
+            "org": "P4 Sp. z o.o",
+            "as": "AS9141 P4 Sp. z o.o.",
+            "query": "31.179.154.43",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 3.69
         }
     ]
 }
