@@ -1,27 +1,8 @@
 {
     "countryCode": "ES",
     "country": "Spain",
-    "count": 3,
+    "count": 5,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Spain",
-            "countryCode": "ES",
-            "region": "VC",
-            "regionName": "Valencia",
-            "city": "l'Alf\u00e0s del Pi",
-            "zip": "03581",
-            "lat": 38.7275,
-            "lon": -0.0672,
-            "timezone": "Europe/Madrid",
-            "isp": "Wikiker",
-            "org": "Wikiker Broadband, S.L.",
-            "as": "AS200845 AVATEL TELECOM, SA",
-            "query": "31.14.207.2",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 0.43
-        },
         {
             "status": "success",
             "country": "Spain",
@@ -39,7 +20,7 @@
             "query": "35.43.246.3",
             "type": "http",
             "port": "55887",
-            "response_time": 0.77
+            "response_time": 0.72
         },
         {
             "status": "success",
@@ -57,8 +38,65 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "35.43.85.195",
             "type": "http",
-            "port": "48173",
-            "response_time": 0.8
+            "port": "30757",
+            "response_time": 0.99
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "AR",
+            "regionName": "Aragon",
+            "city": "Zaragoza",
+            "zip": "",
+            "lat": 41.65606,
+            "lon": -0.87734,
+            "timezone": "Europe/Madrid",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (eu-south-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "35.43.246.3",
+            "type": "http",
+            "port": "32288",
+            "response_time": 1.06
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "MD",
+            "regionName": "Madrid",
+            "city": "Madrid",
+            "zip": "28023",
+            "lat": 40.4543,
+            "lon": -3.7857,
+            "timezone": "Europe/Madrid",
+            "isp": "Telefonica de Espana SAU",
+            "org": "RIMA (Red IP Multi Acceso)",
+            "as": "AS3352 TELEFONICA DE ESPANA S.A.U.",
+            "query": "83.56.15.57",
+            "type": "socks4",
+            "port": "5678",
+            "response_time": 3.42
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "AN",
+            "regionName": "Andalusia",
+            "city": "Conil de la Frontera",
+            "zip": "11140",
+            "lat": 36.2772,
+            "lon": -6.0885,
+            "timezone": "Europe/Madrid",
+            "isp": "UNI2-ABI",
+            "org": "",
+            "as": "AS12479 Orange Espagne SA",
+            "query": "90.161.220.67",
+            "type": "http",
+            "port": "3128",
+            "response_time": 4.51
         }
     ]
 }
