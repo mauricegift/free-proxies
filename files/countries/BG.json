@@ -1,45 +1,26 @@
 {
     "countryCode": "BG",
     "country": "Bulgaria",
-    "count": 2,
+    "count": 1,
     "proxies": [
         {
             "status": "success",
             "country": "Bulgaria",
             "countryCode": "BG",
-            "region": "22",
-            "regionName": "Sofia-Capital",
-            "city": "Sofia",
-            "zip": "1000",
-            "lat": 42.6977,
-            "lon": 23.3219,
+            "region": "03",
+            "regionName": "Varna",
+            "city": "Varna",
+            "zip": "9000",
+            "lat": 43.2186,
+            "lon": 27.9123,
             "timezone": "Europe/Sofia",
-            "isp": "Netbox LTD",
-            "org": "NETBOX Mododex",
-            "as": "AS61071 NETBOX LTD",
-            "query": "88.213.214.254",
+            "isp": "Varna",
+            "org": "",
+            "as": "AS20665 Varna Net Ltd.",
+            "query": "217.145.94.124",
             "type": "socks4",
-            "port": "4145",
-            "response_time": 0.31
-        },
-        {
-            "status": "success",
-            "country": "Bulgaria",
-            "countryCode": "BG",
-            "region": "27",
-            "regionName": "Shumen",
-            "city": "Mengishevo",
-            "zip": "9885",
-            "lat": 43.0333,
-            "lon": 26.6333,
-            "timezone": "Europe/Sofia",
-            "isp": "Rutil Ltd.",
-            "org": "Rutil Ltd",
-            "as": "AS21249 Rutil Ltd.",
-            "query": "79.110.118.15",
-            "type": "http",
-            "port": "8085",
-            "response_time": 2.58
+            "port": "1080",
+            "response_time": 0.51
         }
     ]
 }
