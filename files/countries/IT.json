@@ -1,26 +1,45 @@
 {
     "countryCode": "IT",
     "country": "Italy",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "Italy",
             "countryCode": "IT",
-            "region": "25",
-            "regionName": "Lombardy",
-            "city": "Milan",
-            "zip": "20100",
-            "lat": 45.4722,
-            "lon": 9.1922,
+            "region": "62",
+            "regionName": "Lazio",
+            "city": "Pomezia",
+            "zip": "00071",
+            "lat": 41.6693,
+            "lon": 12.5012,
             "timezone": "Europe/Rome",
-            "isp": "HAL Service SpA",
-            "org": "Wiset srl",
-            "as": "AS44092 HAL Service SpA",
-            "query": "85.208.200.185",
+            "isp": "Ehinet Srl",
+            "org": "Ehinet Srl",
+            "as": "AS43989 Ehinet Srl",
+            "query": "79.98.46.212",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.52
+        },
+        {
+            "status": "success",
+            "country": "Italy",
+            "countryCode": "IT",
+            "region": "52",
+            "regionName": "Tuscany",
+            "city": "Portiglioni",
+            "zip": "",
+            "lat": 42.8805,
+            "lon": 10.7793,
+            "timezone": "Europe/Rome",
+            "isp": "DIGITAL TELECOMMUNICATION SERVICES 3th",
+            "org": "Digital Telecommunication Services",
+            "as": "AS49605 Digital Telecommunication Services S.r.l.",
+            "query": "185.8.148.81",
             "type": "http",
-            "port": "8081",
-            "response_time": 4.94
+            "port": "8085",
+            "response_time": 5.48
         }
     ]
 }
