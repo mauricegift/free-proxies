@@ -1,7 +1,7 @@
 {
     "countryCode": "HK",
     "country": "Hong Kong",
-    "count": 9,
+    "count": 13,
     "proxies": [
         {
             "status": "success",
@@ -19,8 +19,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "43.198.78.37",
             "type": "http",
-            "port": "11111",
-            "response_time": 2.2
+            "port": "1090",
+            "response_time": 2.32
         },
         {
             "status": "success",
@@ -38,8 +38,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "43.198.78.37",
             "type": "http",
-            "port": "33334",
-            "response_time": 2.29
+            "port": "21225",
+            "response_time": 2.36
         },
         {
             "status": "success",
@@ -76,8 +76,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "43.198.78.37",
             "type": "http",
-            "port": "1090",
-            "response_time": 2.54
+            "port": "1231",
+            "response_time": 2.43
         },
         {
             "status": "success",
@@ -96,26 +96,64 @@
             "query": "43.198.78.37",
             "type": "http",
             "port": "52879",
-            "response_time": 2.94
+            "response_time": 3.03
         },
         {
             "status": "success",
             "country": "Hong Kong",
             "countryCode": "HK",
-            "region": "HCW",
-            "regionName": "Central and Western",
-            "city": "Central",
+            "region": "KYT",
+            "regionName": "Yau Tsim Mong District",
+            "city": "Mong Kok",
             "zip": "96521",
-            "lat": 22.2855,
-            "lon": 114.154,
+            "lat": 22.316,
+            "lon": 114.172,
             "timezone": "Asia/Hong_Kong",
             "isp": "cognetcloud INC",
-            "org": "I LAYER LIMITED",
-            "as": "AS401696 cognetcloud INC",
-            "query": "103.106.191.252",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 3.41
+            "org": "Vapeline Technology(hk)., limited",
+            "as": "AS401701 cognetcloud INC",
+            "query": "85.137.245.60",
+            "type": "http",
+            "port": "8888",
+            "response_time": 3.06
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "KKT",
+            "regionName": "Kwun Tong District",
+            "city": "Kwun Tong",
+            "zip": "",
+            "lat": 22.3129,
+            "lon": 114.223,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "HKBN Enterprise Solutions HK Limited",
+            "org": "Superhub Ltd",
+            "as": "AS136501 HKBN Enterprise Solutions HK Limited",
+            "query": "202.60.229.210",
+            "type": "socks4",
+            "port": "1088",
+            "response_time": 3.28
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "",
+            "regionName": "Central and Western District",
+            "city": "Hong Kong",
+            "zip": "",
+            "lat": 22.27832,
+            "lon": 114.17469,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-east-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "43.198.78.37",
+            "type": "http",
+            "port": "13880",
+            "response_time": 3.53
         },
         {
             "status": "success",
@@ -133,27 +171,27 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "18.163.182.106",
             "type": "http",
-            "port": "38672",
-            "response_time": 7.97
+            "port": "56398",
+            "response_time": 3.97
         },
         {
             "status": "success",
             "country": "Hong Kong",
             "countryCode": "HK",
             "region": "",
-            "regionName": "Central and Western District",
+            "regionName": "Kowloon",
             "city": "Hong Kong",
-            "zip": "",
-            "lat": 22.27832,
-            "lon": 114.17469,
+            "zip": "999077",
+            "lat": 22.3193,
+            "lon": 114.169,
             "timezone": "Asia/Hong_Kong",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (ap-east-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "18.163.182.106",
+            "isp": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+            "org": "Ucloud Information Technology (hk) Limited",
+            "as": "AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+            "query": "165.154.7.156",
             "type": "http",
-            "port": "56443",
-            "response_time": 8.3
+            "port": "8888",
+            "response_time": 4.08
         },
         {
             "status": "success",
@@ -171,8 +209,46 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "18.166.56.240",
             "type": "http",
-            "port": "1698",
-            "response_time": 8.59
+            "port": "6048",
+            "response_time": 6.44
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "NKT",
+            "regionName": "Kwai Tsing District",
+            "city": "Kwai Chung",
+            "zip": "",
+            "lat": 22.374,
+            "lon": 114.1369,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "cognetcloud INC",
+            "org": "HONGKONG CLOUD NETWORK TECHNOLOGY CO., LIMITED",
+            "as": "AS401696 cognetcloud INC",
+            "query": "149.88.72.174",
+            "type": "socks5",
+            "port": "5555",
+            "response_time": 7.92
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "",
+            "regionName": "Central and Western District",
+            "city": "Hong Kong",
+            "zip": "",
+            "lat": 22.27832,
+            "lon": 114.17469,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ap-east-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "18.163.182.106",
+            "type": "http",
+            "port": "9586",
+            "response_time": 7.98
         }
     ]
 }
