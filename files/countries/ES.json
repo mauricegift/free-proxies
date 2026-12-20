@@ -1,8 +1,27 @@
 {
     "countryCode": "ES",
     "country": "Spain",
-    "count": 6,
+    "count": 5,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "AR",
+            "regionName": "Aragon",
+            "city": "Zaragoza",
+            "zip": "",
+            "lat": 41.65606,
+            "lon": -0.87734,
+            "timezone": "Europe/Madrid",
+            "isp": "Amazon.com",
+            "org": "AWS EC2 (eu-south-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "15.217.107.97",
+            "type": "http",
+            "port": "8118",
+            "response_time": 1.02
+        },
         {
             "status": "success",
             "country": "Spain",
@@ -20,45 +39,7 @@
             "query": "35.43.85.195",
             "type": "http",
             "port": "23478",
-            "response_time": 0.55
-        },
-        {
-            "status": "success",
-            "country": "Spain",
-            "countryCode": "ES",
-            "region": "AR",
-            "regionName": "Aragon",
-            "city": "Zaragoza",
-            "zip": "",
-            "lat": 41.65606,
-            "lon": -0.87734,
-            "timezone": "Europe/Madrid",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (eu-south-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.94.221.175",
-            "type": "http",
-            "port": "14410",
-            "response_time": 0.63
-        },
-        {
-            "status": "success",
-            "country": "Spain",
-            "countryCode": "ES",
-            "region": "AR",
-            "regionName": "Aragon",
-            "city": "Zaragoza",
-            "zip": "",
-            "lat": 41.65606,
-            "lon": -0.87734,
-            "timezone": "Europe/Madrid",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (eu-south-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.43.246.3",
-            "type": "http",
-            "port": "31071",
-            "response_time": 0.68
+            "response_time": 1.03
         },
         {
             "status": "success",
@@ -77,26 +58,26 @@
             "query": "35.43.85.195",
             "type": "http",
             "port": "48173",
-            "response_time": 1.19
+            "response_time": 1.45
         },
         {
             "status": "success",
             "country": "Spain",
             "countryCode": "ES",
-            "region": "MD",
-            "regionName": "Madrid",
-            "city": "Madrid",
-            "zip": "28023",
-            "lat": 40.4543,
-            "lon": -3.7857,
+            "region": "AN",
+            "regionName": "Andalusia",
+            "city": "Zahara de los Atunes",
+            "zip": "11393",
+            "lat": 36.134,
+            "lon": -5.8495,
             "timezone": "Europe/Madrid",
-            "isp": "Telefonica de Espana SAU",
-            "org": "RIMA (Red IP Multi Acceso)",
-            "as": "AS3352 TELEFONICA DE ESPANA S.A.U.",
-            "query": "83.56.15.57",
-            "type": "socks4",
-            "port": "5678",
-            "response_time": 1.64
+            "isp": "Nolu Network S.L.",
+            "org": "Nolu Network S.L",
+            "as": "AS206853 NOLU NETWORK S.L.",
+            "query": "185.174.80.7",
+            "type": "http",
+            "port": "3128",
+            "response_time": 1.94
         },
         {
             "status": "success",
@@ -109,13 +90,13 @@
             "lat": 41.65606,
             "lon": -0.87734,
             "timezone": "Europe/Madrid",
-            "isp": "Amazon.com",
+            "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (eu-south-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "15.217.107.97",
+            "query": "35.43.246.3",
             "type": "http",
-            "port": "8118",
-            "response_time": 1.76
+            "port": "15254",
+            "response_time": 2.05
         }
     ]
 }
