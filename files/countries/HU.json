@@ -1,8 +1,27 @@
 {
     "countryCode": "HU",
     "country": "Hungary",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Hungary",
+            "countryCode": "HU",
+            "region": "BK",
+            "regionName": "B\u00e1cs-Kiskun",
+            "city": "Baja",
+            "zip": "6500",
+            "lat": 46.1791,
+            "lon": 18.9474,
+            "timezone": "Europe/Budapest",
+            "isp": "V-T KOM Ipari",
+            "org": "Comunique Telecommunications Ltd.",
+            "as": "AS47169 Pro-M Zrt.",
+            "query": "185.47.162.118",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 0.24
+        },
         {
             "status": "success",
             "country": "Hungary",
@@ -20,7 +39,7 @@
             "query": "94.21.0.246",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.43
+            "response_time": 0.44
         }
     ]
 }
