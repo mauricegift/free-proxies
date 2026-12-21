@@ -1,8 +1,46 @@
 {
     "countryCode": "IT",
     "country": "Italy",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Italy",
+            "countryCode": "IT",
+            "region": "72",
+            "regionName": "Campania",
+            "city": "Naples",
+            "zip": "80132",
+            "lat": 40.8449,
+            "lon": 14.2716,
+            "timezone": "Europe/Rome",
+            "isp": "Vodafone",
+            "org": "",
+            "as": "AS30722 Fastweb SpA",
+            "query": "5.95.121.180",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 0.5
+        },
+        {
+            "status": "success",
+            "country": "Italy",
+            "countryCode": "IT",
+            "region": "62",
+            "regionName": "Lazio",
+            "city": "Pomezia",
+            "zip": "00071",
+            "lat": 41.6693,
+            "lon": 12.5012,
+            "timezone": "Europe/Rome",
+            "isp": "Ehinet Srl",
+            "org": "Ehinet Srl",
+            "as": "AS43989 Ehinet Srl",
+            "query": "79.98.46.212",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.42
+        },
         {
             "status": "success",
             "country": "Italy",
@@ -17,10 +55,10 @@
             "isp": "Playnet S.R.L.",
             "org": "Calosi",
             "as": "AS13284 Playnet S.R.L.",
-            "query": "178.237.2.123",
+            "query": "178.237.2.126",
             "type": "socks5",
             "port": "1080",
-            "response_time": 0.27
+            "response_time": 3.29
         }
     ]
 }
