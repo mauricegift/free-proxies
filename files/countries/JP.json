@@ -1,8 +1,27 @@
 {
     "countryCode": "JP",
     "country": "Japan",
-    "count": 4,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Japan",
+            "countryCode": "JP",
+            "region": "13",
+            "regionName": "Tokyo",
+            "city": "Tokyo",
+            "zip": "",
+            "lat": 35.6895,
+            "lon": 139.69171,
+            "timezone": "Asia/Tokyo",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-northeast-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "43.207.113.167",
+            "type": "http",
+            "port": "33767",
+            "response_time": 2.65
+        },
         {
             "status": "success",
             "country": "Japan",
@@ -20,7 +39,7 @@
             "query": "101.36.104.46",
             "type": "socks5",
             "port": "10808",
-            "response_time": 2.26
+            "response_time": 3.16
         },
         {
             "status": "success",
@@ -39,45 +58,7 @@
             "query": "43.153.182.11",
             "type": "http",
             "port": "7777",
-            "response_time": 3.22
-        },
-        {
-            "status": "success",
-            "country": "Japan",
-            "countryCode": "JP",
-            "region": "13",
-            "regionName": "Tokyo",
-            "city": "Tokyo",
-            "zip": "",
-            "lat": 35.6895,
-            "lon": 139.69171,
-            "timezone": "Asia/Tokyo",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (ap-northeast-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "43.207.113.167",
-            "type": "http",
-            "port": "33767",
-            "response_time": 3.81
-        },
-        {
-            "status": "success",
-            "country": "Japan",
-            "countryCode": "JP",
-            "region": "13",
-            "regionName": "Tokyo",
-            "city": "Shinjuku",
-            "zip": "160-0021",
-            "lat": 35.6918,
-            "lon": 139.7002,
-            "timezone": "Asia/Tokyo",
-            "isp": "InfoSphere",
-            "org": "NTTPC Communications, Inc",
-            "as": "AS2514 NTT PC Communications, Inc.",
-            "query": "116.80.96.95",
-            "type": "http",
-            "port": "3172",
-            "response_time": 4.37
+            "response_time": 3.23
         }
     ]
 }
