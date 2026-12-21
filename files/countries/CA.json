@@ -1,7 +1,7 @@
 {
     "countryCode": "CA",
     "country": "Canada",
-    "count": 7,
+    "count": 8,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "15.223.187.219",
             "type": "http",
             "port": "25816",
-            "response_time": 1.04
+            "response_time": 1.27
         },
         {
             "status": "success",
@@ -39,25 +39,6 @@
             "query": "15.223.187.219",
             "type": "http",
             "port": "9142",
-            "response_time": 1.14
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "AB",
-            "regionName": "Alberta",
-            "city": "Calgary",
-            "zip": "",
-            "lat": 51.05011,
-            "lon": -114.08529,
-            "timezone": "America/Edmonton",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (ca-west-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.174.124.173",
-            "type": "http",
-            "port": "13408",
             "response_time": 1.29
         },
         {
@@ -76,27 +57,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "16.174.124.173",
             "type": "http",
-            "port": "20109",
-            "response_time": 1.51
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "QC",
-            "regionName": "Quebec",
-            "city": "Montreal",
-            "zip": "",
-            "lat": 45.50884,
-            "lon": -73.58781,
-            "timezone": "America/Toronto",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (ca-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.183.78.223",
-            "type": "http",
-            "port": "51903",
-            "response_time": 1.56
+            "port": "11290",
+            "response_time": 1.68
         },
         {
             "status": "success",
@@ -115,7 +77,7 @@
             "query": "56.112.93.245",
             "type": "http",
             "port": "947",
-            "response_time": 1.62
+            "response_time": 2.14
         },
         {
             "status": "success",
@@ -134,7 +96,64 @@
             "query": "3.96.141.200",
             "type": "http",
             "port": "44939",
-            "response_time": 9.36
+            "response_time": 2.18
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "AB",
+            "regionName": "Alberta",
+            "city": "Calgary",
+            "zip": "",
+            "lat": 51.05011,
+            "lon": -114.08529,
+            "timezone": "America/Edmonton",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ca-west-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "16.174.124.173",
+            "type": "http",
+            "port": "20109",
+            "response_time": 2.4
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "QC",
+            "regionName": "Quebec",
+            "city": "Montreal",
+            "zip": "",
+            "lat": 45.50884,
+            "lon": -73.58781,
+            "timezone": "America/Toronto",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ca-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "35.183.78.223",
+            "type": "http",
+            "port": "51903",
+            "response_time": 3.03
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "AB",
+            "regionName": "Alberta",
+            "city": "Calgary",
+            "zip": "",
+            "lat": 51.05011,
+            "lon": -114.08529,
+            "timezone": "America/Edmonton",
+            "isp": "Amazon.com",
+            "org": "AWS EC2 (ca-west-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "56.112.92.32",
+            "type": "http",
+            "port": "40066",
+            "response_time": 7.95
         }
     ]
 }
