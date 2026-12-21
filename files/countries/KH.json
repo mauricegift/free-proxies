@@ -1,8 +1,27 @@
 {
     "countryCode": "KH",
     "country": "Cambodia",
-    "count": 6,
+    "count": 5,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Cambodia",
+            "countryCode": "KH",
+            "region": "12",
+            "regionName": "Phnom Penh",
+            "city": "Phnom Penh",
+            "zip": "",
+            "lat": 11.5346,
+            "lon": 104.916,
+            "timezone": "Asia/Phnom_Penh",
+            "isp": "WiCAM Corporation Ltd",
+            "org": "WiCAM Corporation Ltd.",
+            "as": "AS24492 WiCAM Corporation Ltd.",
+            "query": "103.17.215.9",
+            "type": "socks5",
+            "port": "20021",
+            "response_time": 1.53
+        },
         {
             "status": "success",
             "country": "Cambodia",
@@ -20,7 +39,7 @@
             "query": "202.62.41.228",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.28
+            "response_time": 1.93
         },
         {
             "status": "success",
@@ -33,32 +52,13 @@
             "lat": 11.5583,
             "lon": 104.9121,
             "timezone": "Asia/Phnom_Penh",
-            "isp": "VIETTEL (CAMBODIA) PTE., LTD",
-            "org": "Viettel (cambodia) Pte., Ltd.",
-            "as": "AS38623 ISP/IXP IN CAMBODIA WITH THE BEST VERVICE IN THERE.",
-            "query": "36.37.244.41",
-            "type": "socks4",
-            "port": "5678",
-            "response_time": 1.53
-        },
-        {
-            "status": "success",
-            "country": "Cambodia",
-            "countryCode": "KH",
-            "region": "12",
-            "regionName": "Phnom Penh",
-            "city": "Phnom Penh",
-            "zip": "",
-            "lat": 11.5583,
-            "lon": 104.9121,
-            "timezone": "Asia/Phnom_Penh",
-            "isp": "VIETTEL (CAMBODIA) PTE., LTD",
-            "org": "Viettel (cambodia) Pte., Ltd.",
-            "as": "AS38623 ISP/IXP IN CAMBODIA WITH THE BEST VERVICE IN THERE.",
-            "query": "36.37.203.215",
-            "type": "socks4",
-            "port": "4153",
-            "response_time": 1.54
+            "isp": "ONLINE",
+            "org": "",
+            "as": "AS23673 Cogetel Online, Cambodia, ISP",
+            "query": "203.189.152.79",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.46
         },
         {
             "status": "success",
@@ -74,10 +74,10 @@
             "isp": "COGETEL Co., Ltd",
             "org": "Cogetel Ltd",
             "as": "AS23673 Cogetel Online, Cambodia, ISP",
-            "query": "124.248.177.44",
-            "type": "socks5",
+            "query": "124.248.164.36",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 2.84
+            "response_time": 4.3
         },
         {
             "status": "success",
@@ -90,32 +90,13 @@
             "lat": 11.5583,
             "lon": 104.9121,
             "timezone": "Asia/Phnom_Penh",
-            "isp": "VIETTEL (CAMBODIA) PTE., LTD",
-            "org": "Viettel (cambodia) Pte., Ltd.",
-            "as": "AS38623 ISP/IXP IN CAMBODIA WITH THE BEST VERVICE IN THERE.",
-            "query": "111.118.149.40",
+            "isp": "MekongNet",
+            "org": "",
+            "as": "AS38235 ANGKOR DATA COMMUNICATION",
+            "query": "116.212.151.190",
             "type": "http",
             "port": "8080",
-            "response_time": 5.72
-        },
-        {
-            "status": "success",
-            "country": "Cambodia",
-            "countryCode": "KH",
-            "region": "12",
-            "regionName": "Phnom Penh",
-            "city": "Phnom Penh",
-            "zip": "",
-            "lat": 11.5583,
-            "lon": 104.9121,
-            "timezone": "Asia/Phnom_Penh",
-            "isp": "VIETTEL (CAMBODIA) PTE., LTD",
-            "org": "Viettel (cambodia) Pte., Ltd.",
-            "as": "AS38623 ISP/IXP IN CAMBODIA WITH THE BEST VERVICE IN THERE.",
-            "query": "175.100.103.170",
-            "type": "http",
-            "port": "1256",
-            "response_time": 6.46
+            "response_time": 8.45
         }
     ]
 }
