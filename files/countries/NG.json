@@ -1,8 +1,27 @@
 {
     "countryCode": "NG",
     "country": "Nigeria",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Nigeria",
+            "countryCode": "NG",
+            "region": "LA",
+            "regionName": "Lagos",
+            "city": "Lekki",
+            "zip": "",
+            "lat": 6.43457,
+            "lon": 3.49209,
+            "timezone": "Africa/Lagos",
+            "isp": "Information Connectivity Solutions Limited",
+            "org": "",
+            "as": "AS37269 Information Connectivity Solutions Limited",
+            "query": "105.235.201.234",
+            "type": "socks4",
+            "port": "32639",
+            "response_time": 1.24
+        },
         {
             "status": "success",
             "country": "Nigeria",
@@ -11,16 +30,35 @@
             "regionName": "Lagos",
             "city": "Lagos",
             "zip": "",
-            "lat": 6.4474,
-            "lon": 3.3903,
+            "lat": 6.42834,
+            "lon": 3.4406,
             "timezone": "Africa/Lagos",
-            "isp": "Main one Cable Company Nigeria Limited",
+            "isp": "Linkorg Networks LTD",
+            "org": "Linkorg Networks LTD",
+            "as": "AS329460 Linkorg Networks LTD",
+            "query": "102.208.114.108",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.6
+        },
+        {
+            "status": "success",
+            "country": "Nigeria",
+            "countryCode": "NG",
+            "region": "LA",
+            "regionName": "Lagos",
+            "city": "Mushin",
+            "zip": "",
+            "lat": 6.52799,
+            "lon": 3.35411,
+            "timezone": "Africa/Lagos",
+            "isp": "WIOCC",
             "org": "",
-            "as": "AS37282 Main one Cable Company Nigeria Limited",
-            "query": "41.75.84.86",
-            "type": "socks4",
-            "port": "4153",
-            "response_time": 2.04
+            "as": "AS37662 West Indian Ocean Cable Company",
+            "query": "102.134.19.170",
+            "type": "http",
+            "port": "8080",
+            "response_time": 6.28
         }
     ]
 }
