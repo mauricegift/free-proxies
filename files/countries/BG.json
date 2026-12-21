@@ -1,7 +1,7 @@
 {
     "countryCode": "BG",
     "country": "Bulgaria",
-    "count": 4,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,45 @@
             "query": "217.145.94.124",
             "type": "socks4",
             "port": "1080",
-            "response_time": 0.42
+            "response_time": 0.39
+        },
+        {
+            "status": "success",
+            "country": "Bulgaria",
+            "countryCode": "BG",
+            "region": "22",
+            "regionName": "Sofia-Capital",
+            "city": "Sofia",
+            "zip": "1000",
+            "lat": 42.6977,
+            "lon": 23.3219,
+            "timezone": "Europe/Sofia",
+            "isp": "A1 Bulgaria EAD",
+            "org": "ESRI BULGARIA Network",
+            "as": "AS8717 A1 Bulgaria EAD",
+            "query": "213.169.33.7",
+            "type": "http",
+            "port": "8001",
+            "response_time": 2.25
+        },
+        {
+            "status": "success",
+            "country": "Bulgaria",
+            "countryCode": "BG",
+            "region": "15",
+            "regionName": "Pleven",
+            "city": "Levski",
+            "zip": "5900",
+            "lat": 43.3676,
+            "lon": 25.1284,
+            "timezone": "Europe/Sofia",
+            "isp": "5KOM",
+            "org": "",
+            "as": "AS197897 5KOM OOD",
+            "query": "31.211.142.115",
+            "type": "socks5",
+            "port": "8192",
+            "response_time": 2.39
         },
         {
             "status": "success",
@@ -39,45 +77,26 @@
             "query": "213.149.156.87",
             "type": "socks4",
             "port": "5678",
-            "response_time": 1.36
+            "response_time": 2.44
         },
         {
             "status": "success",
             "country": "Bulgaria",
             "countryCode": "BG",
-            "region": "01",
-            "regionName": "Blagoevgrad",
-            "city": "Razlog",
-            "zip": "2760",
-            "lat": 41.8913,
-            "lon": 23.4806,
+            "region": "07",
+            "regionName": "Gabrovo",
+            "city": "Dryanovo",
+            "zip": "5370",
+            "lat": 42.979,
+            "lon": 25.4785,
             "timezone": "Europe/Sofia",
-            "isp": "VIM TV Ltd",
-            "org": "VIM TV Ltd",
-            "as": "AS199702 VIM TV LTD",
-            "query": "213.149.154.213",
-            "type": "socks4",
-            "port": "5678",
-            "response_time": 1.46
-        },
-        {
-            "status": "success",
-            "country": "Bulgaria",
-            "countryCode": "BG",
-            "region": "22",
-            "regionName": "Sofia-Capital",
-            "city": "Sofia",
-            "zip": "1000",
-            "lat": 42.6977,
-            "lon": 23.3219,
-            "timezone": "Europe/Sofia",
-            "isp": "A1 Bulgaria EAD",
-            "org": "ESRI BULGARIA Network",
-            "as": "AS8717 A1 Bulgaria EAD",
-            "query": "213.169.33.3",
+            "isp": "Telnet Limited",
+            "org": "",
+            "as": "AS8866 Vivacom Bulgaria EAD",
+            "query": "88.87.6.135",
             "type": "http",
-            "port": "8001",
-            "response_time": 6.42
+            "port": "3030",
+            "response_time": 3.94
         }
     ]
 }
