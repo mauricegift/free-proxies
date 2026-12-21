@@ -1,27 +1,8 @@
 {
     "countryCode": "GB",
     "country": "United Kingdom",
-    "count": 2,
+    "count": 3,
     "proxies": [
-        {
-            "status": "success",
-            "country": "United Kingdom",
-            "countryCode": "GB",
-            "region": "ENG",
-            "regionName": "England",
-            "city": "London",
-            "zip": "",
-            "lat": 51.5123,
-            "lon": -0.0909,
-            "timezone": "Europe/London",
-            "isp": "Google LLC",
-            "org": "Google Cloud (europe-west2)",
-            "as": "AS396982 Google LLC",
-            "query": "34.105.252.3",
-            "type": "http",
-            "port": "3128",
-            "response_time": 0.21
-        },
         {
             "status": "success",
             "country": "United Kingdom",
@@ -39,7 +20,45 @@
             "query": "18.170.45.5",
             "type": "http",
             "port": "21005",
-            "response_time": 0.4
+            "response_time": 0.39
+        },
+        {
+            "status": "success",
+            "country": "United Kingdom",
+            "countryCode": "GB",
+            "region": "ENG",
+            "regionName": "England",
+            "city": "Purfleet-on-Thames",
+            "zip": "DA8",
+            "lat": 51.487,
+            "lon": 0.1812,
+            "timezone": "Europe/London",
+            "isp": "OVH SAS",
+            "org": "OVH Ltd",
+            "as": "AS16276 OVH SAS",
+            "query": "51.68.199.41",
+            "type": "http",
+            "port": "8118",
+            "response_time": 0.49
+        },
+        {
+            "status": "success",
+            "country": "United Kingdom",
+            "countryCode": "GB",
+            "region": "ENG",
+            "regionName": "England",
+            "city": "London",
+            "zip": "",
+            "lat": 51.5123,
+            "lon": -0.0909,
+            "timezone": "Europe/London",
+            "isp": "Google LLC",
+            "org": "Google Cloud (europe-west2)",
+            "as": "AS396982 Google LLC",
+            "query": "34.105.252.3",
+            "type": "http",
+            "port": "3128",
+            "response_time": 0.82
         }
     ]
 }
