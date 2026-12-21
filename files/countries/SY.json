@@ -1,26 +1,26 @@
 {
     "countryCode": "SY",
     "country": "Syria",
-    "count": 2,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
             "country": "Syria",
             "countryCode": "SY",
-            "region": "ID",
-            "regionName": "Idlib Governorate",
-            "city": "Ad D\u0101n\u0101",
+            "region": "RD",
+            "regionName": "Rif-dimashq",
+            "city": "Douma",
             "zip": "",
-            "lat": 36.2125,
-            "lon": 36.77,
+            "lat": 33.5718,
+            "lon": 36.4027,
             "timezone": "Asia/Damascus",
-            "isp": "High Speed For Internet Services L.L.C",
+            "isp": "ISP-TARASSUL",
             "org": "",
-            "as": "AS216472 High Speed For Internet Services L.L.C",
-            "query": "89.43.132.239",
+            "as": "AS29256 STE PDN Internal AS",
+            "query": "78.155.66.84",
             "type": "http",
             "port": "8080",
-            "response_time": 2.13
+            "response_time": 3.48
         },
         {
             "status": "success",
@@ -36,10 +36,48 @@
             "isp": "High Speed For Internet Services L.L.C",
             "org": "HU Pantel INT",
             "as": "AS216472 High Speed For Internet Services L.L.C",
-            "query": "89.43.133.56",
+            "query": "89.43.133.169",
             "type": "socks5",
             "port": "1080",
-            "response_time": 4.18
+            "response_time": 3.87
+        },
+        {
+            "status": "success",
+            "country": "Syria",
+            "countryCode": "SY",
+            "region": "DY",
+            "regionName": "Deir ez-Zor Governorate",
+            "city": "\u0100lb\u016b Kam\u0101l",
+            "zip": "",
+            "lat": 34.4523,
+            "lon": 40.9185,
+            "timezone": "Asia/Damascus",
+            "isp": "ISP-TARASSUL",
+            "org": "",
+            "as": "AS29256 STE PDN Internal AS",
+            "query": "213.217.34.20",
+            "type": "http",
+            "port": "8080",
+            "response_time": 4.55
+        },
+        {
+            "status": "success",
+            "country": "Syria",
+            "countryCode": "SY",
+            "region": "ID",
+            "regionName": "Idlib Governorate",
+            "city": "\u1e28\u012bsh",
+            "zip": "",
+            "lat": 35.5479,
+            "lon": 36.6436,
+            "timezone": "Asia/Damascus",
+            "isp": "High Speed For Internet Services L.L.C",
+            "org": "HU Pantel INT",
+            "as": "AS216472 High Speed For Internet Services L.L.C",
+            "query": "89.43.133.131",
+            "type": "http",
+            "port": "8080",
+            "response_time": 7.29
         }
     ]
 }
