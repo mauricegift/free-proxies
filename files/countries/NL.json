@@ -1,8 +1,46 @@
 {
     "countryCode": "NL",
     "country": "The Netherlands",
-    "count": 2,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "The Netherlands",
+            "countryCode": "NL",
+            "region": "NH",
+            "regionName": "North Holland",
+            "city": "Amsterdam",
+            "zip": "1012",
+            "lat": 52.3676,
+            "lon": 4.90414,
+            "timezone": "Europe/Amsterdam",
+            "isp": "Aeza Group LLC",
+            "org": "NetCrafters OU",
+            "as": "AS210644 AEZA GROUP LLC",
+            "query": "213.176.113.24",
+            "type": "socks4",
+            "port": "50001",
+            "response_time": 0.12
+        },
+        {
+            "status": "success",
+            "country": "The Netherlands",
+            "countryCode": "NL",
+            "region": "NH",
+            "regionName": "North Holland",
+            "city": "Amsterdam",
+            "zip": "1012",
+            "lat": 52.3676,
+            "lon": 4.90414,
+            "timezone": "Europe/Amsterdam",
+            "isp": "Aeza Group LLC",
+            "org": "NetCrafters OU",
+            "as": "AS210644 AEZA GROUP LLC",
+            "query": "213.176.113.24",
+            "type": "socks5",
+            "port": "50001",
+            "response_time": 0.12
+        },
         {
             "status": "success",
             "country": "The Netherlands",
@@ -20,26 +58,7 @@
             "query": "5.255.97.22",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.67
-        },
-        {
-            "status": "success",
-            "country": "The Netherlands",
-            "countryCode": "NL",
-            "region": "NH",
-            "regionName": "North Holland",
-            "city": "Amsterdam",
-            "zip": "1012",
-            "lat": 52.3676,
-            "lon": 4.90414,
-            "timezone": "Europe/Amsterdam",
-            "isp": "High Speed For Internet Services L.L.C",
-            "org": "CZARNOMORKA PL Sp. z o.o",
-            "as": "AS216472 High Speed For Internet Services L.L.C",
-            "query": "191.44.71.163",
-            "type": "http",
-            "port": "8080",
-            "response_time": 1.75
+            "response_time": 2.91
         }
     ]
 }
