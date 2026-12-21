@@ -1,8 +1,27 @@
 {
     "countryCode": "ZA",
     "country": "South Africa",
-    "count": 4,
+    "count": 5,
     "proxies": [
+        {
+            "status": "success",
+            "country": "South Africa",
+            "countryCode": "ZA",
+            "region": "KZN",
+            "regionName": "KwaZulu-Natal",
+            "city": "Durban",
+            "zip": "4001",
+            "lat": -29.863,
+            "lon": 31.0266,
+            "timezone": "Africa/Johannesburg",
+            "isp": "FIRSTNET TECHNOLOGY SERVICES (PTY) LTD",
+            "org": "",
+            "as": "AS328366 FIRSTNET TECHNOLOGY SERVICES (PTY) LTD",
+            "query": "160.226.159.74",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 0.86
+        },
         {
             "status": "success",
             "country": "South Africa",
@@ -20,7 +39,7 @@
             "query": "13.245.183.150",
             "type": "http",
             "port": "55161",
-            "response_time": 2.42
+            "response_time": 2.27
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "13.245.161.189",
             "type": "http",
             "port": "5712",
-            "response_time": 2.55
+            "response_time": 2.58
         },
         {
             "status": "success",
@@ -48,36 +67,36 @@
             "region": "WC",
             "regionName": "Western Cape",
             "city": "Cape Town",
-            "zip": "",
-            "lat": -33.92584,
-            "lon": 18.42322,
+            "zip": "7945",
+            "lat": -33.9221,
+            "lon": 18.4231,
             "timezone": "Africa/Johannesburg",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (af-south-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "13.245.161.189",
-            "type": "http",
-            "port": "9846",
-            "response_time": 4.17
+            "isp": "Mpu Communications (Pty) Ltd",
+            "org": "Mpucomms Ispclient01",
+            "as": "AS328912 Mpu Communications (Pty) Ltd",
+            "query": "102.220.127.137",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 4.64
         },
         {
             "status": "success",
             "country": "South Africa",
             "countryCode": "ZA",
-            "region": "GP",
-            "regionName": "Gauteng",
-            "city": "Meyerton",
-            "zip": "1961",
-            "lat": -26.5663,
-            "lon": 28.0177,
+            "region": "LP",
+            "regionName": "Limpopo",
+            "city": "Tzaneen",
+            "zip": "0850",
+            "lat": -23.8287,
+            "lon": 30.1672,
             "timezone": "Africa/Johannesburg",
-            "isp": "SkyWire (PTY) LTD",
-            "org": "SkyWire (PTY) LTD",
-            "as": "AS37675 SkyWire (PTY) LTD",
-            "query": "41.78.184.38",
+            "isp": "Letaba Wireless Internet CC",
+            "org": "",
+            "as": "AS328638 Letaba Networks (Pty) Ltd",
+            "query": "160.226.165.228",
             "type": "http",
             "port": "8080",
-            "response_time": 5.14
+            "response_time": 6.56
         }
     ]
 }
