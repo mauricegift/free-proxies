@@ -1,46 +1,8 @@
 {
     "countryCode": "CA",
     "country": "Canada",
-    "count": 9,
+    "count": 6,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "AB",
-            "regionName": "Alberta",
-            "city": "Calgary",
-            "zip": "T2W",
-            "lat": 50.9542,
-            "lon": -114.3614,
-            "timezone": "America/Edmonton",
-            "isp": "Shaw Communications",
-            "org": "Shaw Communications",
-            "as": "AS6327 Shaw Communications",
-            "query": "184.70.113.34",
-            "type": "http",
-            "port": "3128",
-            "response_time": 1.05
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "QC",
-            "regionName": "Quebec",
-            "city": "Montreal",
-            "zip": "",
-            "lat": 45.50884,
-            "lon": -73.58781,
-            "timezone": "America/Toronto",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (ca-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "15.223.187.219",
-            "type": "http",
-            "port": "25816",
-            "response_time": 1.45
-        },
         {
             "status": "success",
             "country": "Canada",
@@ -58,7 +20,7 @@
             "query": "40.177.104.199",
             "type": "http",
             "port": "23330",
-            "response_time": 1.58
+            "response_time": 1.86
         },
         {
             "status": "success",
@@ -77,7 +39,26 @@
             "query": "56.112.93.245",
             "type": "http",
             "port": "947",
-            "response_time": 1.59
+            "response_time": 2.09
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "QC",
+            "regionName": "Quebec",
+            "city": "Montreal",
+            "zip": "",
+            "lat": 45.50884,
+            "lon": -73.58781,
+            "timezone": "America/Toronto",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ca-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "15.223.187.219",
+            "type": "http",
+            "port": "25816",
+            "response_time": 2.72
         },
         {
             "status": "success",
@@ -96,64 +77,7 @@
             "query": "16.174.124.173",
             "type": "http",
             "port": "20109",
-            "response_time": 1.62
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "QC",
-            "regionName": "Quebec",
-            "city": "Montreal",
-            "zip": "",
-            "lat": 45.50884,
-            "lon": -73.58781,
-            "timezone": "America/Toronto",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (ca-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.183.78.223",
-            "type": "http",
-            "port": "51903",
-            "response_time": 1.81
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "ON",
-            "regionName": "Ontario",
-            "city": "Toronto",
-            "zip": "M5A",
-            "lat": 43.709,
-            "lon": -79.4057,
-            "timezone": "America/Toronto",
-            "isp": "Cogent Communications",
-            "org": "77997 Newfoundland and Labrador Inc",
-            "as": "AS218631 EnderHost LLC",
-            "query": "38.188.49.157",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 4.29
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "QC",
-            "regionName": "Quebec",
-            "city": "Montreal",
-            "zip": "",
-            "lat": 45.50884,
-            "lon": -73.58781,
-            "timezone": "America/Toronto",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (ca-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "3.96.141.200",
-            "type": "http",
-            "port": "44939",
-            "response_time": 5.55
+            "response_time": 2.76
         },
         {
             "status": "success",
@@ -172,7 +96,26 @@
             "query": "56.112.93.245",
             "type": "http",
             "port": "17468",
-            "response_time": 5.86
+            "response_time": 6.81
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "ON",
+            "regionName": "Ontario",
+            "city": "Toronto",
+            "zip": "M5A",
+            "lat": 43.709,
+            "lon": -79.4057,
+            "timezone": "America/Toronto",
+            "isp": "Cogent Communications",
+            "org": "77997 Newfoundland and Labrador Inc",
+            "as": "AS218631 EnderHost LLC",
+            "query": "38.188.49.183",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 7.09
         }
     ]
 }
