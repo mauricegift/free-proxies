@@ -1,7 +1,7 @@
 {
     "countryCode": "HK",
     "country": "Hong Kong",
-    "count": 1,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,48 @@
             "isp": "Vapeline Technology",
             "org": "",
             "as": "AS401701 cognetcloud INC",
-            "query": "45.207.219.34",
-            "type": "socks5",
+            "query": "45.207.198.78",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 0.99
+            "response_time": 1.83
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "",
+            "regionName": "Kowloon",
+            "city": "Hong Kong",
+            "zip": "999077",
+            "lat": 22.3193,
+            "lon": 114.169,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+            "org": "Ucloud Information Technology (hk) Limited",
+            "as": "AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+            "query": "123.58.219.171",
+            "type": "socks5",
+            "port": "10808",
+            "response_time": 2.18
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "HCW",
+            "regionName": "Central and Western",
+            "city": "Central",
+            "zip": "96521",
+            "lat": 22.28,
+            "lon": 114.159,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "Vapeline Technology",
+            "org": "",
+            "as": "AS401701 cognetcloud INC",
+            "query": "45.192.98.172",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 5.77
         }
     ]
 }
