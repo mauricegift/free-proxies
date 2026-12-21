@@ -1,8 +1,27 @@
 {
     "countryCode": "PL",
     "country": "Poland",
-    "count": 2,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Poland",
+            "countryCode": "PL",
+            "region": "06",
+            "regionName": "Lublin",
+            "city": "Lublin",
+            "zip": "20-810",
+            "lat": 51.274,
+            "lon": 22.514,
+            "timezone": "Europe/Warsaw",
+            "isp": "VIP AGENCJA REKLAMY sp. z o.o",
+            "org": "VIP",
+            "as": "AS39716 VIP AGENCJA REKLAMY sp. z o.o",
+            "query": "89.186.8.107",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 0.31
+        },
         {
             "status": "success",
             "country": "Poland",
@@ -11,16 +30,16 @@
             "regionName": "Lubusz",
             "city": "Strzelce Kraje\u0144skie",
             "zip": "66-500",
-            "lat": 52.8749,
-            "lon": 15.5288,
+            "lat": 52.8773,
+            "lon": 15.5298,
             "timezone": "Europe/Warsaw",
             "isp": "Provector Sp. z o.o",
             "org": "",
             "as": "AS35745 Provector Sp. z o.o",
-            "query": "37.131.165.19",
+            "query": "37.131.164.124",
             "type": "socks4",
             "port": "59341",
-            "response_time": 2.38
+            "response_time": 0.35
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "77.65.50.118",
             "type": "socks4",
             "port": "34159",
-            "response_time": 2.74
+            "response_time": 1.38
         }
     ]
 }
