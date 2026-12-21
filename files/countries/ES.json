@@ -1,7 +1,7 @@
 {
     "countryCode": "ES",
     "country": "Spain",
-    "count": 4,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (eu-south-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.43.246.3",
+            "query": "51.94.221.175",
             "type": "http",
-            "port": "50321",
-            "response_time": 0.62
+            "port": "6660",
+            "response_time": 0.84
         },
         {
             "status": "success",
@@ -36,48 +36,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (eu-south-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.43.85.195",
+            "query": "51.94.221.175",
             "type": "http",
-            "port": "8282",
-            "response_time": 1.65
-        },
-        {
-            "status": "success",
-            "country": "Spain",
-            "countryCode": "ES",
-            "region": "AN",
-            "regionName": "Andalusia",
-            "city": "Zahara de los Atunes",
-            "zip": "11393",
-            "lat": 36.134,
-            "lon": -5.8495,
-            "timezone": "Europe/Madrid",
-            "isp": "Nolu Network S.L.",
-            "org": "Nolu Network S.L",
-            "as": "AS206853 NOLU NETWORK S.L.",
-            "query": "185.174.80.7",
-            "type": "http",
-            "port": "3128",
-            "response_time": 3.52
-        },
-        {
-            "status": "success",
-            "country": "Spain",
-            "countryCode": "ES",
-            "region": "CN",
-            "regionName": "Canary Islands",
-            "city": "Las Palmas de Gran Canaria",
-            "zip": "35010",
-            "lat": 28.1,
-            "lon": -15.4098,
-            "timezone": "Atlantic/Canary",
-            "isp": "EUSKALTEL",
-            "org": "",
-            "as": "AS15704 XFERA Moviles S.A.",
-            "query": "85.86.236.141",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 4.18
+            "port": "27957",
+            "response_time": 1.1
         }
     ]
 }
