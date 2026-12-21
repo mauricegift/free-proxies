@@ -1,7 +1,7 @@
 {
     "countryCode": "JP",
     "country": "Japan",
-    "count": 4,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "52.195.147.51",
             "type": "http",
             "port": "15056",
-            "response_time": 2.37
+            "response_time": 2.3
         },
         {
             "status": "success",
@@ -38,27 +38,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "13.208.246.143",
             "type": "http",
-            "port": "46020",
-            "response_time": 2.57
-        },
-        {
-            "status": "success",
-            "country": "Japan",
-            "countryCode": "JP",
-            "region": "13",
-            "regionName": "Tokyo",
-            "city": "Shinjuku",
-            "zip": "160-0021",
-            "lat": 35.6918,
-            "lon": 139.7002,
-            "timezone": "Asia/Tokyo",
-            "isp": "InfoSphere",
-            "org": "NTTPC Communications, Inc",
-            "as": "AS2514 NTT PC Communications, Inc.",
-            "query": "116.80.49.78",
-            "type": "http",
-            "port": "6000",
-            "response_time": 4.39
+            "port": "13124",
+            "response_time": 2.89
         },
         {
             "status": "success",
@@ -67,17 +48,17 @@
             "region": "13",
             "regionName": "Tokyo",
             "city": "Tokyo",
-            "zip": "270-1351",
-            "lat": 35.798,
-            "lon": 140.1803,
+            "zip": "",
+            "lat": 35.6895,
+            "lon": 139.69171,
             "timezone": "Asia/Tokyo",
-            "isp": "Oracle Corporation",
-            "org": "Oracle Cloud Infrastructure (ap-tokyo-1)",
-            "as": "AS31898 Oracle Corporation",
-            "query": "140.238.43.53",
-            "type": "socks4",
-            "port": "54322",
-            "response_time": 6.34
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ap-northeast-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "3.112.2.13",
+            "type": "socks5",
+            "port": "10808",
+            "response_time": 7.35
         }
     ]
 }
