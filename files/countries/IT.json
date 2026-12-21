@@ -1,26 +1,45 @@
 {
     "countryCode": "IT",
     "country": "Italy",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "Italy",
             "countryCode": "IT",
-            "region": "23",
-            "regionName": "Aosta Valley",
-            "city": "Aosta",
-            "zip": "11100",
-            "lat": 45.7355,
-            "lon": 7.322,
+            "region": "25",
+            "regionName": "Lombardy",
+            "city": "Zanica",
+            "zip": "24050",
+            "lat": 45.6397,
+            "lon": 9.6893,
             "timezone": "Europe/Rome",
-            "isp": "FASTALP",
+            "isp": "Planetel srl",
             "org": "",
-            "as": "AS51300 Telecomunicazioni digitali Fastalp S.R.L.",
-            "query": "193.135.146.129",
+            "as": "AS47217 Planetel SPA",
+            "query": "46.21.186.252",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 0.15
+        },
+        {
+            "status": "success",
+            "country": "Italy",
+            "countryCode": "IT",
+            "region": "25",
+            "regionName": "Lombardy",
+            "city": "Milan",
+            "zip": "20153",
+            "lat": 45.4722,
+            "lon": 9.1922,
+            "timezone": "Europe/Rome",
+            "isp": "INTRED S.p.A.",
+            "org": "INTRED xDSL L BUSINESS NET B125",
+            "as": "AS31115 INTRED S.p.A.",
+            "query": "5.172.72.52",
             "type": "socks5",
             "port": "1080",
-            "response_time": 0.27
+            "response_time": 3.3
         }
     ]
 }
