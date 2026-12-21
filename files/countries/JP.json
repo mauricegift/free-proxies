@@ -1,7 +1,7 @@
 {
     "countryCode": "JP",
     "country": "Japan",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "101.36.104.239",
             "type": "socks5",
             "port": "10808",
-            "response_time": 1.38
+            "response_time": 2.24
         },
         {
             "status": "success",
@@ -33,13 +33,32 @@
             "lat": 35.6895,
             "lon": 139.69171,
             "timezone": "Asia/Tokyo",
-            "isp": "Amazon.com, Inc.",
+            "isp": "Amazon Technologies Inc.",
             "org": "AWS EC2 (ap-northeast-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "43.207.113.167",
+            "query": "52.195.147.51",
             "type": "http",
-            "port": "33767",
-            "response_time": 3.05
+            "port": "32550",
+            "response_time": 2.9
+        },
+        {
+            "status": "success",
+            "country": "Japan",
+            "countryCode": "JP",
+            "region": "13",
+            "regionName": "Tokyo",
+            "city": "Shinjuku",
+            "zip": "160-0021",
+            "lat": 35.6918,
+            "lon": 139.7002,
+            "timezone": "Asia/Tokyo",
+            "isp": "InfoSphere",
+            "org": "NTTPC Communications, Inc",
+            "as": "AS2514 NTT PC Communications, Inc.",
+            "query": "116.80.49.152",
+            "type": "http",
+            "port": "6000",
+            "response_time": 3.36
         }
     ]
 }
