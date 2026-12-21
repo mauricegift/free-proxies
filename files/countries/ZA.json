@@ -1,46 +1,8 @@
 {
     "countryCode": "ZA",
     "country": "South Africa",
-    "count": 6,
+    "count": 2,
     "proxies": [
-        {
-            "status": "success",
-            "country": "South Africa",
-            "countryCode": "ZA",
-            "region": "WC",
-            "regionName": "Western Cape",
-            "city": "Cape Town",
-            "zip": "7441",
-            "lat": -33.914,
-            "lon": 18.4129,
-            "timezone": "Africa/Johannesburg",
-            "isp": "SEACOM Limited",
-            "org": "Seacom Assignments",
-            "as": "AS37100 SEACOM Limited",
-            "query": "105.27.180.194",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 0.84
-        },
-        {
-            "status": "success",
-            "country": "South Africa",
-            "countryCode": "ZA",
-            "region": "KZN",
-            "regionName": "KwaZulu-Natal",
-            "city": "Durban",
-            "zip": "4001",
-            "lat": -29.863,
-            "lon": 31.0266,
-            "timezone": "Africa/Johannesburg",
-            "isp": "FIRSTNET TECHNOLOGY SERVICES (PTY) LTD",
-            "org": "",
-            "as": "AS328366 FIRSTNET TECHNOLOGY SERVICES (PTY) LTD",
-            "query": "160.226.159.74",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 1.07
-        },
         {
             "status": "success",
             "country": "South Africa",
@@ -55,10 +17,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (af-south-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "13.245.183.150",
+            "query": "13.245.161.189",
             "type": "http",
-            "port": "55161",
-            "response_time": 3.16
+            "port": "9846",
+            "response_time": 3.09
         },
         {
             "status": "success",
@@ -77,45 +39,7 @@
             "query": "160.226.220.30",
             "type": "socks4",
             "port": "1080",
-            "response_time": 4.04
-        },
-        {
-            "status": "success",
-            "country": "South Africa",
-            "countryCode": "ZA",
-            "region": "WC",
-            "regionName": "Western Cape",
-            "city": "Cape Town",
-            "zip": "",
-            "lat": -33.92584,
-            "lon": 18.42322,
-            "timezone": "Africa/Johannesburg",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (af-south-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "13.245.161.189",
-            "type": "http",
-            "port": "9846",
-            "response_time": 5.86
-        },
-        {
-            "status": "success",
-            "country": "South Africa",
-            "countryCode": "ZA",
-            "region": "GP",
-            "regionName": "Gauteng",
-            "city": "Johannesburg",
-            "zip": "2188",
-            "lat": -26.2309,
-            "lon": 28.0583,
-            "timezone": "Africa/Johannesburg",
-            "isp": "Screamer Telecommunications",
-            "org": "Screamer Telecommunications",
-            "as": "AS327688 Screamer Telecommunications",
-            "query": "41.57.35.211",
-            "type": "http",
-            "port": "6060",
-            "response_time": 7.19
+            "response_time": 3.97
         }
     ]
 }
