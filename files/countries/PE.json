@@ -1,26 +1,45 @@
 {
     "countryCode": "PE",
     "country": "Peru",
-    "count": 3,
+    "count": 6,
     "proxies": [
         {
             "status": "success",
             "country": "Peru",
             "countryCode": "PE",
-            "region": "LMA",
-            "regionName": "Lima Province",
-            "city": "Lima",
+            "region": "ANC",
+            "regionName": "Ancash",
+            "city": "Sihuas",
             "zip": "",
-            "lat": -12.046,
-            "lon": -77.0305,
+            "lat": -8.56667,
+            "lon": -77.6167,
             "timezone": "America/Lima",
-            "isp": "Conex TV E.I.R.L",
-            "org": "Conex TV E.I.R.L",
-            "as": "AS273133 CONEX TV E.I.R.L.",
-            "query": "38.19.229.209",
-            "type": "http",
-            "port": "999",
-            "response_time": 2.42
+            "isp": "America Movil Peru S.A.C.",
+            "org": "America Movil Peru S.A.C",
+            "as": "AS12252 America Movil Peru S.A.C.",
+            "query": "200.62.236.154",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.07
+        },
+        {
+            "status": "success",
+            "country": "Peru",
+            "countryCode": "PE",
+            "region": "LMA",
+            "regionName": "Lima",
+            "city": "Lima",
+            "zip": "01",
+            "lat": -12.0466,
+            "lon": -77.043,
+            "timezone": "America/Lima",
+            "isp": "FICOM TELECOMUNICACIONES",
+            "org": "FICOM TELECOMUNICACIONES",
+            "as": "AS266771 MAKRONET CONSULTING TECNOLOGIA E INFORMATICA LIMITADA",
+            "query": "190.93.227.99",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 3.97
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "166.1.24.249",
             "type": "http",
             "port": "999",
-            "response_time": 3.77
+            "response_time": 4.48
         },
         {
             "status": "success",
@@ -58,7 +77,45 @@
             "query": "38.252.217.32",
             "type": "http",
             "port": "999",
-            "response_time": 6.84
+            "response_time": 5.13
+        },
+        {
+            "status": "success",
+            "country": "Peru",
+            "countryCode": "PE",
+            "region": "LMA",
+            "regionName": "Lima Province",
+            "city": "Lima",
+            "zip": "",
+            "lat": -12.046,
+            "lon": -77.0305,
+            "timezone": "America/Lima",
+            "isp": "Level 3 Peru S.A",
+            "org": "Conecto Company Telecom S.A.C",
+            "as": "AS3549 Level 3 Parent, LLC",
+            "query": "190.216.163.198",
+            "type": "http",
+            "port": "999",
+            "response_time": 6.38
+        },
+        {
+            "status": "success",
+            "country": "Peru",
+            "countryCode": "PE",
+            "region": "LMA",
+            "regionName": "Lima Province",
+            "city": "Lima",
+            "zip": "",
+            "lat": -12.046,
+            "lon": -77.0305,
+            "timezone": "America/Lima",
+            "isp": "Conex TV E.I.R.L",
+            "org": "Conex TV E.I.R.L",
+            "as": "AS273133 CONEX TV E.I.R.L.",
+            "query": "38.172.129.23",
+            "type": "http",
+            "port": "8800",
+            "response_time": 6.99
         }
     ]
 }
