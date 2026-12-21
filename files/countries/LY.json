@@ -1,7 +1,7 @@
 {
     "countryCode": "LY",
     "country": "Libya",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -10,17 +10,36 @@
             "region": "TB",
             "regionName": "Tripoli",
             "city": "Tripoli",
-            "zip": "",
+            "zip": "218",
             "lat": 32.8908,
             "lon": 13.1796,
             "timezone": "Africa/Tripoli",
-            "isp": "Aljeel Aljadeed Technology",
-            "org": "",
-            "as": "AS37284 Aljeel Aljadeed For Technology",
-            "query": "165.16.59.65",
+            "isp": "GKA",
+            "org": "Giga Telecommunication and Technology Limited",
+            "as": "AS328539 Giga for Telecommunication and Technology Limited",
+            "query": "102.38.6.151",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.18
+        },
+        {
+            "status": "success",
+            "country": "Libya",
+            "countryCode": "LY",
+            "region": "TB",
+            "regionName": "Tripoli",
+            "city": "Tripoli",
+            "zip": "21821",
+            "lat": 32.8908,
+            "lon": 13.1796,
+            "timezone": "Africa/Tripoli",
+            "isp": "Rawafed",
+            "org": "Ertikaz Co.",
+            "as": "AS21003 General Post and Telecommunication Company (GPTC)",
+            "query": "102.68.131.31",
             "type": "http",
             "port": "8080",
-            "response_time": 2.85
+            "response_time": 3.26
         }
     ]
 }
