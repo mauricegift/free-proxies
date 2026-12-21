@@ -1,7 +1,7 @@
 {
     "countryCode": "ES",
     "country": "Spain",
-    "count": 1,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -19,8 +19,65 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "35.43.85.195",
             "type": "http",
-            "port": "9595",
-            "response_time": 0.86
+            "port": "41582",
+            "response_time": 0.48
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "AR",
+            "regionName": "Aragon",
+            "city": "Zaragoza",
+            "zip": "",
+            "lat": 41.65606,
+            "lon": -0.87734,
+            "timezone": "Europe/Madrid",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (eu-south-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "35.43.246.3",
+            "type": "http",
+            "port": "17420",
+            "response_time": 0.61
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "AR",
+            "regionName": "Aragon",
+            "city": "Zaragoza",
+            "zip": "",
+            "lat": 41.65606,
+            "lon": -0.87734,
+            "timezone": "Europe/Madrid",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (eu-south-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "35.43.246.3",
+            "type": "http",
+            "port": "50321",
+            "response_time": 0.72
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "AN",
+            "regionName": "Andalusia",
+            "city": "Zahara de los Atunes",
+            "zip": "11393",
+            "lat": 36.134,
+            "lon": -5.8495,
+            "timezone": "Europe/Madrid",
+            "isp": "Nolu Network S.L.",
+            "org": "Nolu Network S.L",
+            "as": "AS206853 NOLU NETWORK S.L.",
+            "query": "185.174.80.7",
+            "type": "http",
+            "port": "3128",
+            "response_time": 3.36
         }
     ]
 }
