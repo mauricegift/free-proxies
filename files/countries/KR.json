@@ -1,7 +1,7 @@
 {
     "countryCode": "KR",
     "country": "South Korea",
-    "count": 4,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "183.106.215.208",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.24
+            "response_time": 1.41
         },
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "183.106.215.208",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.24
+            "response_time": 1.41
         },
         {
             "status": "success",
@@ -47,18 +47,18 @@
             "countryCode": "KR",
             "region": "11",
             "regionName": "Seoul",
-            "city": "Dongjak-gu",
-            "zip": "069",
-            "lat": 37.5003,
-            "lon": 126.9565,
+            "city": "Yongsan-gu",
+            "zip": "043",
+            "lat": 37.5332,
+            "lon": 126.9692,
             "timezone": "Asia/Seoul",
-            "isp": "LG POWERCOMM",
-            "org": "Xpeed",
-            "as": "AS17858 LG POWERCOMM",
-            "query": "116.38.109.180",
-            "type": "socks5",
-            "port": "1979",
-            "response_time": 1.55
+            "isp": "Korea Telecom",
+            "org": "Kornet",
+            "as": "AS4766 Korea Telecom",
+            "query": "118.33.124.132",
+            "type": "http",
+            "port": "49997",
+            "response_time": 1.71
         },
         {
             "status": "success",
@@ -74,10 +74,29 @@
             "isp": "Alibaba (US) Technology Co., Ltd.",
             "org": "Alibaba.com LLC",
             "as": "AS45102 Alibaba (US) Technology Co., Ltd.",
-            "query": "43.108.34.208",
-            "type": "socks5",
+            "query": "43.108.108.171",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 1.92
+            "response_time": 5.51
+        },
+        {
+            "status": "success",
+            "country": "South Korea",
+            "countryCode": "KR",
+            "region": "28",
+            "regionName": "Incheon",
+            "city": "Incheon",
+            "zip": "",
+            "lat": 37.45646,
+            "lon": 126.70515,
+            "timezone": "Asia/Seoul",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-northeast-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "54.117.6.131",
+            "type": "http",
+            "port": "21268",
+            "response_time": 6.19
         }
     ]
 }
