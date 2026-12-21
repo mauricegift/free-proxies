@@ -1,7 +1,7 @@
 {
     "countryCode": "MY",
     "country": "Malaysia",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "43.216.197.62",
             "type": "http",
             "port": "26542",
-            "response_time": 1.92
+            "response_time": 1.99
+        },
+        {
+            "status": "success",
+            "country": "Malaysia",
+            "countryCode": "MY",
+            "region": "10",
+            "regionName": "Selangor",
+            "city": "Petaling Jaya",
+            "zip": "47820",
+            "lat": 3.16459,
+            "lon": 101.613,
+            "timezone": "Asia/Kuala_Lumpur",
+            "isp": "E-world Communication SDN BHD",
+            "org": "E-world Communication SDN BHD",
+            "as": "AS134202 E-WORLD COMMUNICATION SDN BHD",
+            "query": "45.117.228.97",
+            "type": "socks4",
+            "port": "4145",
+            "response_time": 4.07
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "219.94.75.2",
             "type": "http",
             "port": "8080",
-            "response_time": 2.53
+            "response_time": 4.15
         }
     ]
 }
