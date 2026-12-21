@@ -1,8 +1,46 @@
 {
     "countryCode": "ES",
     "country": "Spain",
-    "count": 3,
+    "count": 5,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "AN",
+            "regionName": "Andalusia",
+            "city": "Fuengirola",
+            "zip": "29640",
+            "lat": 36.54,
+            "lon": -4.62473,
+            "timezone": "Europe/Madrid",
+            "isp": "AVATEL TELECOM, SA",
+            "org": "AVATEL TELECOM, SA",
+            "as": "AS200845 AVATEL TELECOM, SA",
+            "query": "185.44.232.30",
+            "type": "http",
+            "port": "53281",
+            "response_time": 0.67
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "AR",
+            "regionName": "Aragon",
+            "city": "Zaragoza",
+            "zip": "",
+            "lat": 41.65606,
+            "lon": -0.87734,
+            "timezone": "Europe/Madrid",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (eu-south-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "51.94.221.175",
+            "type": "http",
+            "port": "6660",
+            "response_time": 0.83
+        },
         {
             "status": "success",
             "country": "Spain",
@@ -19,8 +57,27 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "35.43.246.3",
             "type": "http",
-            "port": "40854",
-            "response_time": 0.67
+            "port": "49037",
+            "response_time": 1.19
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "AR",
+            "regionName": "Aragon",
+            "city": "Zaragoza",
+            "zip": "",
+            "lat": 41.65606,
+            "lon": -0.87734,
+            "timezone": "Europe/Madrid",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (eu-south-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "51.94.221.175",
+            "type": "http",
+            "port": "58451",
+            "response_time": 1.19
         },
         {
             "status": "success",
@@ -39,26 +96,7 @@
             "query": "15.217.107.97",
             "type": "http",
             "port": "8118",
-            "response_time": 1.83
-        },
-        {
-            "status": "success",
-            "country": "Spain",
-            "countryCode": "ES",
-            "region": "MD",
-            "regionName": "Madrid",
-            "city": "Madrid",
-            "zip": "28085",
-            "lat": 40.4153,
-            "lon": -3.694,
-            "timezone": "Europe/Madrid",
-            "isp": "Soluciones web on line s.l.",
-            "org": "Profesionalhosting",
-            "as": "AS201446 Soluciones web on line s.l.",
-            "query": "45.13.185.217",
-            "type": "http",
-            "port": "3128",
-            "response_time": 4.93
+            "response_time": 1.29
         }
     ]
 }
