@@ -1,8 +1,27 @@
 {
     "countryCode": "NL",
     "country": "The Netherlands",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "The Netherlands",
+            "countryCode": "NL",
+            "region": "NH",
+            "regionName": "North Holland",
+            "city": "Amsterdam",
+            "zip": "1098",
+            "lat": 52.352,
+            "lon": 4.9392,
+            "timezone": "Europe/Amsterdam",
+            "isp": "DigitalOcean, LLC",
+            "org": "DigitalOcean, LLC",
+            "as": "AS14061 DigitalOcean, LLC",
+            "query": "128.199.37.92",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 0.22
+        },
         {
             "status": "success",
             "country": "The Netherlands",
@@ -14,13 +33,32 @@
             "lat": 52.3716,
             "lon": 4.8883,
             "timezone": "Europe/Amsterdam",
-            "isp": "Servers Tech Fzco",
-            "org": "Servers Tech Fzco",
-            "as": "AS216071 SERVERS TECH FZCO",
-            "query": "144.124.254.61",
+            "isp": "Aeza Group LLC",
+            "org": "Aeza Group LLC",
+            "as": "AS210644 AEZA GROUP LLC",
+            "query": "45.150.33.190",
             "type": "socks5",
-            "port": "1080",
-            "response_time": 5.12
+            "port": "11143",
+            "response_time": 4.04
+        },
+        {
+            "status": "success",
+            "country": "The Netherlands",
+            "countryCode": "NL",
+            "region": "NH",
+            "regionName": "North Holland",
+            "city": "Amsterdam",
+            "zip": "1012",
+            "lat": 52.3716,
+            "lon": 4.8883,
+            "timezone": "Europe/Amsterdam",
+            "isp": "Hostkey B.V.",
+            "org": "Hostkey B.V",
+            "as": "AS57043 HOSTKEY B.V.",
+            "query": "151.244.243.188",
+            "type": "http",
+            "port": "3128",
+            "response_time": 6.61
         }
     ]
 }
