@@ -1,8 +1,46 @@
 {
     "countryCode": "ZA",
     "country": "South Africa",
-    "count": 2,
+    "count": 4,
     "proxies": [
+        {
+            "status": "success",
+            "country": "South Africa",
+            "countryCode": "ZA",
+            "region": "NW",
+            "regionName": "North West",
+            "city": "Brits",
+            "zip": "0250",
+            "lat": -25.6356,
+            "lon": 27.7849,
+            "timezone": "Africa/Johannesburg",
+            "isp": "Info-Gro (PTY) Ltd",
+            "org": "Infogro DSL",
+            "as": "AS37403 Info-Gro (PTY) Ltd",
+            "query": "196.251.222.226",
+            "type": "http",
+            "port": "1080",
+            "response_time": 1.99
+        },
+        {
+            "status": "success",
+            "country": "South Africa",
+            "countryCode": "ZA",
+            "region": "WC",
+            "regionName": "Western Cape",
+            "city": "Cape Town",
+            "zip": "",
+            "lat": -33.92584,
+            "lon": 18.42322,
+            "timezone": "Africa/Johannesburg",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (af-south-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "13.245.183.150",
+            "type": "http",
+            "port": "55161",
+            "response_time": 2.55
+        },
         {
             "status": "success",
             "country": "South Africa",
@@ -20,26 +58,26 @@
             "query": "13.245.161.189",
             "type": "http",
             "port": "9846",
-            "response_time": 3.09
+            "response_time": 2.57
         },
         {
             "status": "success",
             "country": "South Africa",
             "countryCode": "ZA",
-            "region": "FS",
-            "regionName": "Free State",
-            "city": "Bloemfontein",
-            "zip": "9301",
-            "lat": -29.1252,
-            "lon": 26.163,
+            "region": "GP",
+            "regionName": "Gauteng",
+            "city": "Kempton Park",
+            "zip": "1619",
+            "lat": -26.1,
+            "lon": 28.25,
             "timezone": "Africa/Johannesburg",
-            "isp": "Iclix (PTY) Ltd",
-            "org": "Iclix CO",
-            "as": "AS37542 Iclix (PTY) Ltd",
-            "query": "160.226.220.30",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 3.97
+            "isp": "Imagine IPS",
+            "org": "",
+            "as": "AS37157 Benwest Internet Services ta Imagine IPS",
+            "query": "41.78.36.250",
+            "type": "http",
+            "port": "8005",
+            "response_time": 4.85
         }
     ]
 }
