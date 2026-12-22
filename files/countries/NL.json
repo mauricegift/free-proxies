@@ -1,8 +1,46 @@
 {
     "countryCode": "NL",
     "country": "The Netherlands",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "The Netherlands",
+            "countryCode": "NL",
+            "region": "NH",
+            "regionName": "North Holland",
+            "city": "Amsterdam",
+            "zip": "1012",
+            "lat": 52.3716,
+            "lon": 4.8883,
+            "timezone": "Europe/Amsterdam",
+            "isp": "Hostkey B.V.",
+            "org": "Hostkey B.V",
+            "as": "AS57043 HOSTKEY B.V.",
+            "query": "151.244.243.188",
+            "type": "http",
+            "port": "3128",
+            "response_time": 3.69
+        },
+        {
+            "status": "success",
+            "country": "The Netherlands",
+            "countryCode": "NL",
+            "region": "FL",
+            "regionName": "Flevoland",
+            "city": "Dronten",
+            "zip": "8253",
+            "lat": 52.5378,
+            "lon": 5.6966,
+            "timezone": "Europe/Amsterdam",
+            "isp": "The Infrastructure Group B.V.",
+            "org": "TIG",
+            "as": "AS60404 Liteserver",
+            "query": "5.255.97.22",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.78
+        },
         {
             "status": "success",
             "country": "The Netherlands",
@@ -17,10 +55,10 @@
             "isp": "High Speed For Internet Services L.L.C",
             "org": "CZARNOMORKA PL Sp. z o.o",
             "as": "AS216472 High Speed For Internet Services L.L.C",
-            "query": "191.44.71.200",
+            "query": "191.44.71.249",
             "type": "http",
             "port": "8080",
-            "response_time": 3.6
+            "response_time": 5.66
         }
     ]
 }
