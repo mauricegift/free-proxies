@@ -1,8 +1,27 @@
 {
     "countryCode": "BG",
     "country": "Bulgaria",
-    "count": 3,
+    "count": 5,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Bulgaria",
+            "countryCode": "BG",
+            "region": "14",
+            "regionName": "Pernik",
+            "city": "Pernik",
+            "zip": "2300",
+            "lat": 42.5967,
+            "lon": 23.0332,
+            "timezone": "Europe/Sofia",
+            "isp": "BTC Plc",
+            "org": "Bulgarian Telecommunications Company Plc.",
+            "as": "AS8866 Vivacom Bulgaria EAD",
+            "query": "212.5.132.74",
+            "type": "socks4",
+            "port": "5678",
+            "response_time": 0.48
+        },
         {
             "status": "success",
             "country": "Bulgaria",
@@ -17,10 +36,10 @@
             "isp": "A1 Bulgaria EAD",
             "org": "ESRI BULGARIA Network",
             "as": "AS8717 A1 Bulgaria EAD",
-            "query": "213.169.33.12",
+            "query": "213.169.33.10",
             "type": "http",
             "port": "8001",
-            "response_time": 2.03
+            "response_time": 1.0
         },
         {
             "status": "success",
@@ -39,26 +58,45 @@
             "query": "213.169.33.7",
             "type": "http",
             "port": "8001",
-            "response_time": 2.53
+            "response_time": 2.55
         },
         {
             "status": "success",
             "country": "Bulgaria",
             "countryCode": "BG",
-            "region": "01",
-            "regionName": "Blagoevgrad",
-            "city": "Razlog",
-            "zip": "2760",
-            "lat": 41.8913,
-            "lon": 23.4806,
+            "region": "27",
+            "regionName": "Shumen",
+            "city": "Mengishevo",
+            "zip": "9885",
+            "lat": 43.0333,
+            "lon": 26.6333,
             "timezone": "Europe/Sofia",
-            "isp": "VIM TV Ltd",
-            "org": "VIM TV Ltd",
-            "as": "AS199702 VIM TV LTD",
-            "query": "213.149.154.213",
+            "isp": "Rutil Ltd.",
+            "org": "Rutil Ltd",
+            "as": "AS21249 Rutil Ltd.",
+            "query": "79.110.118.15",
             "type": "socks4",
-            "port": "5678",
-            "response_time": 3.45
+            "port": "1080",
+            "response_time": 3.46
+        },
+        {
+            "status": "success",
+            "country": "Bulgaria",
+            "countryCode": "BG",
+            "region": "15",
+            "regionName": "Pleven",
+            "city": "Levski",
+            "zip": "5900",
+            "lat": 43.3676,
+            "lon": 25.1284,
+            "timezone": "Europe/Sofia",
+            "isp": "5KOM",
+            "org": "",
+            "as": "AS197897 5KOM OOD",
+            "query": "31.211.142.115",
+            "type": "socks5",
+            "port": "8192",
+            "response_time": 3.54
         }
     ]
 }
