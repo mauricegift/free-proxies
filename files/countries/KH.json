@@ -1,8 +1,27 @@
 {
     "countryCode": "KH",
     "country": "Cambodia",
-    "count": 5,
+    "count": 4,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Cambodia",
+            "countryCode": "KH",
+            "region": "12",
+            "regionName": "Phnom Penh",
+            "city": "Phnom Penh",
+            "zip": "",
+            "lat": 11.5583,
+            "lon": 104.9121,
+            "timezone": "Asia/Phnom_Penh",
+            "isp": "MekongNet",
+            "org": "",
+            "as": "AS38235 ANGKOR DATA COMMUNICATION",
+            "query": "116.212.149.218",
+            "type": "http",
+            "port": "8080",
+            "response_time": 1.28
+        },
         {
             "status": "success",
             "country": "Cambodia",
@@ -20,7 +39,7 @@
             "query": "49.156.44.116",
             "type": "http",
             "port": "8080",
-            "response_time": 1.52
+            "response_time": 1.98
         },
         {
             "status": "success",
@@ -39,64 +58,26 @@
             "query": "122.252.179.66",
             "type": "socks4",
             "port": "5678",
-            "response_time": 2.41
+            "response_time": 2.12
         },
         {
             "status": "success",
             "country": "Cambodia",
             "countryCode": "KH",
-            "region": "12",
-            "regionName": "Phnom Penh",
-            "city": "Phnom Penh",
+            "region": "8",
+            "regionName": "Kandal",
+            "city": "Phum\u012d K\u00e2ndal",
             "zip": "",
-            "lat": 11.5583,
-            "lon": 104.9121,
+            "lat": 11.5634,
+            "lon": 104.9644,
             "timezone": "Asia/Phnom_Penh",
             "isp": "COGETEL Co., Ltd",
             "org": "Cogetel Ltd",
             "as": "AS23673 Cogetel Online, Cambodia, ISP",
-            "query": "124.248.177.44",
+            "query": "103.206.68.241",
             "type": "socks5",
             "port": "1080",
-            "response_time": 3.2
-        },
-        {
-            "status": "success",
-            "country": "Cambodia",
-            "countryCode": "KH",
-            "region": "12",
-            "regionName": "Phnom Penh",
-            "city": "Phnom Penh",
-            "zip": "",
-            "lat": 11.5583,
-            "lon": 104.9121,
-            "timezone": "Asia/Phnom_Penh",
-            "isp": "COGETEL Co., Ltd",
-            "org": "Cogetel Ltd",
-            "as": "AS23673 Cogetel Online, Cambodia, ISP",
-            "query": "202.62.37.63",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 3.69
-        },
-        {
-            "status": "success",
-            "country": "Cambodia",
-            "countryCode": "KH",
-            "region": "12",
-            "regionName": "Phnom Penh",
-            "city": "Phnom Penh",
-            "zip": "",
-            "lat": 11.5583,
-            "lon": 104.9121,
-            "timezone": "Asia/Phnom_Penh",
-            "isp": "COGETEL Co",
-            "org": "Cogetel Ltd",
-            "as": "AS23673 Cogetel Online, Cambodia, ISP",
-            "query": "110.235.250.77",
-            "type": "http",
-            "port": "8080",
-            "response_time": 4.22
+            "response_time": 4.87
         }
     ]
 }
