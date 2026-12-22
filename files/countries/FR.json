@@ -1,27 +1,8 @@
 {
     "countryCode": "FR",
     "country": "France",
-    "count": 3,
+    "count": 5,
     "proxies": [
-        {
-            "status": "success",
-            "country": "France",
-            "countryCode": "FR",
-            "region": "PAC",
-            "regionName": "Provence-Alpes-C\u00f4te d'Azur",
-            "city": "Cannes",
-            "zip": "06150",
-            "lat": 43.5513,
-            "lon": 7.01275,
-            "timezone": "Europe/Paris",
-            "isp": "Netwo SAS",
-            "org": "Netwo",
-            "as": "AS35077 Netwo SAS",
-            "query": "166.108.136.193",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 0.22
-        },
         {
             "status": "success",
             "country": "France",
@@ -39,7 +20,7 @@
             "query": "37.187.109.70",
             "type": "http",
             "port": "10111",
-            "response_time": 0.43
+            "response_time": 0.19
         },
         {
             "status": "success",
@@ -58,7 +39,64 @@
             "query": "38.242.213.159",
             "type": "socks5",
             "port": "1080",
-            "response_time": 3.15
+            "response_time": 1.76
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Strasbourg",
+            "zip": "67000",
+            "lat": 48.5734,
+            "lon": 7.75211,
+            "timezone": "Europe/Paris",
+            "isp": "OVH SAS",
+            "org": "OVH",
+            "as": "AS16276 OVH SAS",
+            "query": "51.210.247.160",
+            "type": "http",
+            "port": "3128",
+            "response_time": 2.4
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Lauterbourg",
+            "zip": "67630",
+            "lat": 48.9742,
+            "lon": 8.1851,
+            "timezone": "Europe/Paris",
+            "isp": "Contabo GmbH",
+            "org": "Contabo GmbH",
+            "as": "AS51167 Contabo GmbH",
+            "query": "161.97.88.191",
+            "type": "http",
+            "port": "3128",
+            "response_time": 2.42
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Strasbourg",
+            "zip": "67000",
+            "lat": 48.5848,
+            "lon": 7.7419,
+            "timezone": "Europe/Paris",
+            "isp": "Host Europe GmbH",
+            "org": "Host Europe GmbH",
+            "as": "AS21499 Host Europe GmbH",
+            "query": "92.205.186.129",
+            "type": "http",
+            "port": "1080",
+            "response_time": 9.59
         }
     ]
 }
