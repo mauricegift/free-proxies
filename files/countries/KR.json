@@ -1,27 +1,8 @@
 {
     "countryCode": "KR",
     "country": "South Korea",
-    "count": 4,
+    "count": 5,
     "proxies": [
-        {
-            "status": "success",
-            "country": "South Korea",
-            "countryCode": "KR",
-            "region": "41",
-            "regionName": "Gyeonggi-do",
-            "city": "Suwon",
-            "zip": "166",
-            "lat": 37.2506,
-            "lon": 127.0668,
-            "timezone": "Asia/Seoul",
-            "isp": "Korea Telecom",
-            "org": "Sudogwongangnambonbujang",
-            "as": "AS4766 Korea Telecom",
-            "query": "121.169.46.116",
-            "type": "socks5",
-            "port": "1090",
-            "response_time": 1.46
-        },
         {
             "status": "success",
             "country": "South Korea",
@@ -38,8 +19,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "43.202.114.177",
             "type": "http",
-            "port": "15453",
-            "response_time": 2.39
+            "port": "35048",
+            "response_time": 2.58
         },
         {
             "status": "success",
@@ -58,7 +39,26 @@
             "query": "183.106.215.208",
             "type": "socks5",
             "port": "1080",
-            "response_time": 2.62
+            "response_time": 2.95
+        },
+        {
+            "status": "success",
+            "country": "South Korea",
+            "countryCode": "KR",
+            "region": "41",
+            "regionName": "Gyeonggi-do",
+            "city": "Suwon",
+            "zip": "166",
+            "lat": 37.2506,
+            "lon": 127.0668,
+            "timezone": "Asia/Seoul",
+            "isp": "Korea Telecom",
+            "org": "Sudogwongangnambonbujang",
+            "as": "AS4766 Korea Telecom",
+            "query": "121.169.46.116",
+            "type": "socks5",
+            "port": "1090",
+            "response_time": 2.96
         },
         {
             "status": "success",
@@ -76,8 +76,27 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "13.209.65.136",
             "type": "http",
-            "port": "30223",
-            "response_time": 2.64
+            "port": "5555",
+            "response_time": 3.06
+        },
+        {
+            "status": "success",
+            "country": "South Korea",
+            "countryCode": "KR",
+            "region": "28",
+            "regionName": "Incheon",
+            "city": "Incheon",
+            "zip": "",
+            "lat": 37.45646,
+            "lon": 126.70515,
+            "timezone": "Asia/Seoul",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-northeast-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "43.202.114.177",
+            "type": "http",
+            "port": "15453",
+            "response_time": 3.28
         }
     ]
 }
