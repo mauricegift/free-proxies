@@ -1,46 +1,8 @@
 {
     "countryCode": "JP",
     "country": "Japan",
-    "count": 3,
+    "count": 2,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Japan",
-            "countryCode": "JP",
-            "region": "13",
-            "regionName": "Tokyo",
-            "city": "Tokyo",
-            "zip": "",
-            "lat": 35.6895,
-            "lon": 139.69171,
-            "timezone": "Asia/Tokyo",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (ap-northeast-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "52.195.147.51",
-            "type": "http",
-            "port": "15056",
-            "response_time": 2.47
-        },
-        {
-            "status": "success",
-            "country": "Japan",
-            "countryCode": "JP",
-            "region": "13",
-            "regionName": "Tokyo",
-            "city": "Tokyo",
-            "zip": "",
-            "lat": 35.6895,
-            "lon": 139.69171,
-            "timezone": "Asia/Tokyo",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (ap-northeast-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "3.112.2.13",
-            "type": "socks5",
-            "port": "10808",
-            "response_time": 4.67
-        },
         {
             "status": "success",
             "country": "Japan",
@@ -55,10 +17,29 @@
             "isp": "Shenzhen Tencent Computer Systems Company Limited",
             "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
             "as": "AS132203 Tencent Building, Kejizhongyi Avenue",
-            "query": "43.165.133.188",
-            "type": "socks5",
-            "port": "9050",
-            "response_time": 6.04
+            "query": "43.163.219.10",
+            "type": "socks4",
+            "port": "20000",
+            "response_time": 1.48
+        },
+        {
+            "status": "success",
+            "country": "Japan",
+            "countryCode": "JP",
+            "region": "27",
+            "regionName": "\u014csaka",
+            "city": "Osaka",
+            "zip": "",
+            "lat": 34.69374,
+            "lon": 135.50218,
+            "timezone": "Asia/Tokyo",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ap-northeast-3)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "13.208.246.143",
+            "type": "http",
+            "port": "46020",
+            "response_time": 5.03
         }
     ]
 }
