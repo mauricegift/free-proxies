@@ -1,26 +1,45 @@
 {
     "countryCode": "SG",
     "country": "Singapore",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "Singapore",
             "countryCode": "SG",
-            "region": "03",
-            "regionName": "North West",
+            "region": "01",
+            "regionName": "Central Singapore",
             "city": "Singapore",
-            "zip": "858877",
-            "lat": 1.35208,
-            "lon": 103.82,
+            "zip": "757695",
+            "lat": 1.28967,
+            "lon": 103.85007,
             "timezone": "Asia/Singapore",
-            "isp": "Shenzhen Tencent Computer Systems Company Limited",
-            "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
-            "as": "AS132203 Tencent Building, Kejizhongyi Avenue",
-            "query": "43.160.245.155",
-            "type": "socks4",
-            "port": "8080",
-            "response_time": 2.13
+            "isp": "Amazon Technologies Inc",
+            "org": "AWS EC2 (ap-southeast-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "47.129.105.10",
+            "type": "http",
+            "port": "39761",
+            "response_time": 1.98
+        },
+        {
+            "status": "success",
+            "country": "Singapore",
+            "countryCode": "SG",
+            "region": "01",
+            "regionName": "Central Singapore",
+            "city": "Singapore",
+            "zip": "757695",
+            "lat": 1.28967,
+            "lon": 103.85007,
+            "timezone": "Asia/Singapore",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-southeast-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "18.142.95.213",
+            "type": "http",
+            "port": "55277",
+            "response_time": 3.61
         }
     ]
 }
