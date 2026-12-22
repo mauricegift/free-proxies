@@ -1,27 +1,8 @@
 {
     "countryCode": "ES",
     "country": "Spain",
-    "count": 4,
+    "count": 5,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Spain",
-            "countryCode": "ES",
-            "region": "VC",
-            "regionName": "Valencia",
-            "city": "Javea",
-            "zip": "03730",
-            "lat": 38.7764,
-            "lon": -0.0075,
-            "timezone": "Europe/Madrid",
-            "isp": "customers4",
-            "org": "",
-            "as": "AS56697 SUIS BOGA TELECOM SL",
-            "query": "185.130.219.10",
-            "type": "socks4",
-            "port": "4153",
-            "response_time": 0.28
-        },
         {
             "status": "success",
             "country": "Spain",
@@ -39,7 +20,7 @@
             "query": "31.14.207.2",
             "type": "socks4",
             "port": "1080",
-            "response_time": 0.52
+            "response_time": 1.27
         },
         {
             "status": "success",
@@ -55,10 +36,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (eu-south-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.43.85.195",
+            "query": "35.43.246.3",
             "type": "http",
-            "port": "48173",
-            "response_time": 0.95
+            "port": "10949",
+            "response_time": 1.47
         },
         {
             "status": "success",
@@ -76,8 +57,46 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "51.94.221.175",
             "type": "http",
-            "port": "58451",
-            "response_time": 1.3
+            "port": "27957",
+            "response_time": 3.04
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "MD",
+            "regionName": "Madrid",
+            "city": "Madrid",
+            "zip": "28023",
+            "lat": 40.4543,
+            "lon": -3.7857,
+            "timezone": "Europe/Madrid",
+            "isp": "Telefonica de Espana SAU",
+            "org": "RIMA (Red IP Multi Acceso)",
+            "as": "AS3352 TELEFONICA DE ESPANA S.A.U.",
+            "query": "83.56.15.57",
+            "type": "socks4",
+            "port": "5678",
+            "response_time": 3.25
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "MD",
+            "regionName": "Madrid",
+            "city": "Madrid",
+            "zip": "28022",
+            "lat": 40.4505,
+            "lon": -3.5926,
+            "timezone": "Europe/Madrid",
+            "isp": "Citelia s.a.",
+            "org": "Fibercli",
+            "as": "AS206276 Citelia s.a.",
+            "query": "193.38.224.169",
+            "type": "http",
+            "port": "8081",
+            "response_time": 5.19
         }
     ]
 }
