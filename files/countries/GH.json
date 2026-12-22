@@ -1,26 +1,45 @@
 {
     "countryCode": "GH",
     "country": "Ghana",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "Ghana",
             "countryCode": "GH",
-            "region": "UW",
-            "regionName": "Upper West Region",
-            "city": "Jirapa",
+            "region": "AA",
+            "regionName": "Greater Accra Region",
+            "city": "Accra",
             "zip": "",
-            "lat": 10.5369,
-            "lon": -2.70155,
+            "lat": 5.5545,
+            "lon": -0.1902,
             "timezone": "Africa/Accra",
-            "isp": "Scancom Limited",
-            "org": "Scancom[MTNGhana]",
-            "as": "AS30986 Scancom Limited",
-            "query": "41.189.171.186",
+            "isp": "Vodafone Ghana",
+            "org": "Ghana Telecommunications Company Limited",
+            "as": "AS29614 Ghana Telecommunications Company Limited",
+            "query": "41.218.225.250",
+            "type": "http",
+            "port": "3128",
+            "response_time": 3.2
+        },
+        {
+            "status": "success",
+            "country": "Ghana",
+            "countryCode": "GH",
+            "region": "AA",
+            "regionName": "Greater Accra Region",
+            "city": "Accra",
+            "zip": "",
+            "lat": 5.6037,
+            "lon": -0.1869,
+            "timezone": "Africa/Accra",
+            "isp": "Space Exploration Technologies Corporation",
+            "org": "SpaceX Starlink",
+            "as": "AS14593 Space Exploration Technologies Corporation",
+            "query": "143.105.208.94",
             "type": "http",
             "port": "8080",
-            "response_time": 3.51
+            "response_time": 4.79
         }
     ]
 }
