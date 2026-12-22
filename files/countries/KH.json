@@ -1,7 +1,7 @@
 {
     "countryCode": "KH",
     "country": "Cambodia",
-    "count": 4,
+    "count": 6,
     "proxies": [
         {
             "status": "success",
@@ -14,13 +14,32 @@
             "lat": 11.5583,
             "lon": 104.9121,
             "timezone": "Asia/Phnom_Penh",
-            "isp": "ONLINE",
-            "org": "",
-            "as": "AS23673 Cogetel Online, Cambodia, ISP",
-            "query": "203.189.153.170",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 1.37
+            "isp": "VIETTEL (CAMBODIA) PTE., LTD",
+            "org": "Viettel (cambodia) Pte., Ltd.",
+            "as": "AS38623 ISP/IXP IN CAMBODIA WITH THE BEST VERVICE IN THERE.",
+            "query": "36.37.203.215",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 1.31
+        },
+        {
+            "status": "success",
+            "country": "Cambodia",
+            "countryCode": "KH",
+            "region": "12",
+            "regionName": "Phnom Penh",
+            "city": "Phnom Penh",
+            "zip": "",
+            "lat": 11.5583,
+            "lon": 104.9121,
+            "timezone": "Asia/Phnom_Penh",
+            "isp": "WiCAM Corporation Ltd",
+            "org": "WiCAM Corporation Ltd.",
+            "as": "AS24492 WiCAM Corporation Ltd.",
+            "query": "49.156.44.116",
+            "type": "http",
+            "port": "8080",
+            "response_time": 1.65
         },
         {
             "status": "success",
@@ -36,29 +55,10 @@
             "isp": "Phnom Penh Cable TV",
             "org": "Phnom Penh Cable TV",
             "as": "AS38286 PPCTV broadband service is the first cable and DSL internet in Cambodia",
-            "query": "122.252.179.66",
+            "query": "122.252.183.21",
             "type": "socks4",
-            "port": "5678",
-            "response_time": 1.38
-        },
-        {
-            "status": "success",
-            "country": "Cambodia",
-            "countryCode": "KH",
-            "region": "12",
-            "regionName": "Phnom Penh",
-            "city": "Phnom Penh",
-            "zip": "",
-            "lat": 11.5583,
-            "lon": 104.9121,
-            "timezone": "Asia/Phnom_Penh",
-            "isp": "VIETTEL (CAMBODIA) PTE., LTD",
-            "org": "Viettel (cambodia) Pte., Ltd.",
-            "as": "AS38623 ISP/IXP IN CAMBODIA WITH THE BEST VERVICE IN THERE.",
-            "query": "111.118.149.40",
-            "type": "http",
-            "port": "8080",
-            "response_time": 3.51
+            "port": "4153",
+            "response_time": 2.06
         },
         {
             "status": "success",
@@ -77,7 +77,45 @@
             "query": "103.206.68.241",
             "type": "socks5",
             "port": "1080",
-            "response_time": 3.6
+            "response_time": 2.45
+        },
+        {
+            "status": "success",
+            "country": "Cambodia",
+            "countryCode": "KH",
+            "region": "8",
+            "regionName": "Kandal",
+            "city": "Ta Khmau",
+            "zip": "",
+            "lat": 11.4989,
+            "lon": 104.926,
+            "timezone": "Asia/Phnom_Penh",
+            "isp": "COGETEL Co., Ltd",
+            "org": "Cogetel Ltd",
+            "as": "AS23673 Cogetel Online, Cambodia, ISP",
+            "query": "103.197.241.209",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.53
+        },
+        {
+            "status": "success",
+            "country": "Cambodia",
+            "countryCode": "KH",
+            "region": "12",
+            "regionName": "Phnom Penh",
+            "city": "Phnom Penh",
+            "zip": "",
+            "lat": 11.5583,
+            "lon": 104.9121,
+            "timezone": "Asia/Phnom_Penh",
+            "isp": "VIETTEL (CAMBODIA) PTE., LTD",
+            "org": "Viettel (cambodia) Pte., Ltd.",
+            "as": "AS38623 ISP/IXP IN CAMBODIA WITH THE BEST VERVICE IN THERE.",
+            "query": "111.118.149.40",
+            "type": "http",
+            "port": "8080",
+            "response_time": 3.81
         }
     ]
 }
