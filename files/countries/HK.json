@@ -1,7 +1,7 @@
 {
     "countryCode": "HK",
     "country": "Hong Kong",
-    "count": 12,
+    "count": 15,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "103.211.103.170",
             "type": "http",
             "port": "3128",
-            "response_time": 0.09
+            "response_time": 0.1
         },
         {
             "status": "success",
@@ -39,26 +39,26 @@
             "query": "176.111.37.5",
             "type": "http",
             "port": "39811",
-            "response_time": 0.35
+            "response_time": 0.38
         },
         {
             "status": "success",
             "country": "Hong Kong",
             "countryCode": "HK",
-            "region": "",
-            "regionName": "Kowloon",
+            "region": "HCW",
+            "regionName": "Central and Western District",
             "city": "Hong Kong",
-            "zip": "999077",
+            "zip": "",
             "lat": 22.3193,
-            "lon": 114.169,
+            "lon": 114.1693,
             "timezone": "Asia/Hong_Kong",
-            "isp": "cognetcloud INC",
-            "org": "cognetcloud INC",
-            "as": "AS401696 cognetcloud INC",
-            "query": "156.238.237.121",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 1.21
+            "isp": "Google LLC",
+            "org": "Google Cloud (asia-east2)",
+            "as": "AS396982 Google LLC",
+            "query": "34.96.238.40",
+            "type": "http",
+            "port": "8080",
+            "response_time": 1.18
         },
         {
             "status": "success",
@@ -77,7 +77,7 @@
             "query": "43.155.62.157",
             "type": "http",
             "port": "443",
-            "response_time": 2.68
+            "response_time": 1.48
         },
         {
             "status": "success",
@@ -87,16 +87,16 @@
             "regionName": "Yau Tsim Mong District",
             "city": "Mong Kok",
             "zip": "96521",
-            "lat": 22.316,
-            "lon": 114.172,
+            "lat": 22.3205,
+            "lon": 114.168,
             "timezone": "Asia/Hong_Kong",
-            "isp": "cognetcloud INC",
-            "org": "Vapeline Technology(hk)., limited",
-            "as": "AS401701 cognetcloud INC",
-            "query": "85.137.245.60",
+            "isp": "HONG KONG KOWLOON TELECOMMUNICATIONS CO., LIMITED",
+            "org": "HONG KONG KOWLOON TELECOMMUNICATIONS CO., LIMITED",
+            "as": "AS135357 HONG KONG KOWLOON TELECOMMUNICATIONS CO.,LIMITED",
+            "query": "103.27.177.187",
             "type": "http",
-            "port": "8888",
-            "response_time": 3.05
+            "port": "808",
+            "response_time": 2.86
         },
         {
             "status": "success",
@@ -115,7 +115,45 @@
             "query": "43.198.78.37",
             "type": "http",
             "port": "22528",
-            "response_time": 3.24
+            "response_time": 2.89
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "KYT",
+            "regionName": "Yau Tsim Mong District",
+            "city": "Mong Kok",
+            "zip": "96521",
+            "lat": 22.316,
+            "lon": 114.172,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "cognetcloud INC",
+            "org": "Vapeline Technology(hk)., limited",
+            "as": "AS401701 cognetcloud INC",
+            "query": "85.137.245.60",
+            "type": "http",
+            "port": "8888",
+            "response_time": 2.92
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "",
+            "regionName": "Kowloon",
+            "city": "Hong Kong",
+            "zip": "999077",
+            "lat": 22.3193,
+            "lon": 114.169,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "Century Communications - CableHigh Speed Data Division",
+            "org": "Century Communications - CableHigh Speed Data Division",
+            "as": "AS55933 Cloudie Limited",
+            "query": "24.233.0.231",
+            "type": "socks5",
+            "port": "6001",
+            "response_time": 5.01
         },
         {
             "status": "success",
@@ -134,7 +172,26 @@
             "query": "43.198.78.37",
             "type": "http",
             "port": "40350",
-            "response_time": 4.37
+            "response_time": 5.41
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "",
+            "regionName": "Central and Western District",
+            "city": "Hong Kong",
+            "zip": "",
+            "lat": 22.27832,
+            "lon": 114.17469,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ap-east-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "18.166.56.240",
+            "type": "http",
+            "port": "10053",
+            "response_time": 6.23
         },
         {
             "status": "success",
@@ -153,7 +210,45 @@
             "query": "149.88.72.174",
             "type": "socks5",
             "port": "5555",
-            "response_time": 5.35
+            "response_time": 6.51
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "",
+            "regionName": "Kowloon",
+            "city": "Hong Kong",
+            "zip": "999077",
+            "lat": 22.3193,
+            "lon": 114.169,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "Vapeline Technology",
+            "org": "",
+            "as": "AS401701 cognetcloud INC",
+            "query": "45.207.198.78",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 7.33
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "",
+            "regionName": "Kowloon",
+            "city": "Hong Kong",
+            "zip": "999077",
+            "lat": 22.3193,
+            "lon": 114.169,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "Vapeline Technology",
+            "org": "",
+            "as": "AS401701 cognetcloud INC",
+            "query": "45.207.198.253",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 7.64
         },
         {
             "status": "success",
@@ -172,64 +267,26 @@
             "query": "45.207.198.253",
             "type": "socks5",
             "port": "1080",
-            "response_time": 6.07
+            "response_time": 7.64
         },
         {
             "status": "success",
             "country": "Hong Kong",
             "countryCode": "HK",
             "region": "",
-            "regionName": "Kowloon",
+            "regionName": "Central and Western District",
             "city": "Hong Kong",
-            "zip": "999077",
-            "lat": 22.3193,
-            "lon": 114.169,
+            "zip": "",
+            "lat": 22.27832,
+            "lon": 114.17469,
             "timezone": "Asia/Hong_Kong",
-            "isp": "Aceville Pte.ltd",
-            "org": "",
-            "as": "AS132203 Tencent Building, Kejizhongyi Avenue",
-            "query": "43.129.31.69",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ap-east-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "18.166.56.240",
             "type": "http",
-            "port": "9055",
-            "response_time": 6.31
-        },
-        {
-            "status": "success",
-            "country": "Hong Kong",
-            "countryCode": "HK",
-            "region": "",
-            "regionName": "Kowloon",
-            "city": "Hong Kong",
-            "zip": "999077",
-            "lat": 22.3193,
-            "lon": 114.169,
-            "timezone": "Asia/Hong_Kong",
-            "isp": "Vapeline Technology",
-            "org": "",
-            "as": "AS401701 cognetcloud INC",
-            "query": "45.207.198.78",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 7.27
-        },
-        {
-            "status": "success",
-            "country": "Hong Kong",
-            "countryCode": "HK",
-            "region": "",
-            "regionName": "Kowloon",
-            "city": "Hong Kong",
-            "zip": "999077",
-            "lat": 22.3193,
-            "lon": 114.169,
-            "timezone": "Asia/Hong_Kong",
-            "isp": "Vapeline Technology",
-            "org": "",
-            "as": "AS401701 cognetcloud INC",
-            "query": "45.207.198.78",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 7.27
+            "port": "56733",
+            "response_time": 7.96
         }
     ]
 }
