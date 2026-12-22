@@ -1,7 +1,7 @@
 {
     "countryCode": "AL",
     "country": "Albania",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -11,16 +11,35 @@
             "regionName": "Tirana",
             "city": "Tirana",
             "zip": "",
-            "lat": 41.3219,
-            "lon": 19.8227,
+            "lat": 41.3253,
+            "lon": 19.8184,
             "timezone": "Europe/Tirane",
-            "isp": "ATU",
+            "isp": "TEST0629",
             "org": "",
-            "as": "AS198279 Albanian Telecommunications Union SH. P.K.",
-            "query": "185.89.156.2",
+            "as": "AS42313 ONE ALBANIA SH.A.",
+            "query": "79.106.170.158",
+            "type": "socks4",
+            "port": "4145",
+            "response_time": 0.35
+        },
+        {
+            "status": "success",
+            "country": "Albania",
+            "countryCode": "AL",
+            "region": "11",
+            "regionName": "Tirana",
+            "city": "Tirana",
+            "zip": "",
+            "lat": 41.3253,
+            "lon": 19.8184,
+            "timezone": "Europe/Tirane",
+            "isp": "Abissnet PPPoE",
+            "org": "",
+            "as": "AS35047 Abissnet sh.a.",
+            "query": "109.236.45.95",
             "type": "http",
-            "port": "44224",
-            "response_time": 4.89
+            "port": "8989",
+            "response_time": 0.48
         }
     ]
 }
