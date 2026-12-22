@@ -1,26 +1,45 @@
 {
     "countryCode": "ZA",
     "country": "South Africa",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "South Africa",
             "countryCode": "ZA",
-            "region": "MP",
-            "regionName": "Mpumalanga",
-            "city": "Lydenburg",
-            "zip": "1120",
-            "lat": -25.0995,
-            "lon": 30.4494,
+            "region": "NW",
+            "regionName": "North West",
+            "city": "Brits",
+            "zip": "0250",
+            "lat": -25.6356,
+            "lon": 27.7849,
             "timezone": "Africa/Johannesburg",
-            "isp": "HERO TELECOMS (PTY) LTD",
-            "org": "Herotel",
-            "as": "AS328471 HERO TELECOMS (PTY) LTD",
-            "query": "102.66.161.31",
+            "isp": "Info-Gro (PTY) Ltd",
+            "org": "Infogro DSL",
+            "as": "AS37403 Info-Gro (PTY) Ltd",
+            "query": "196.251.211.174",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.04
+        },
+        {
+            "status": "success",
+            "country": "South Africa",
+            "countryCode": "ZA",
+            "region": "NW",
+            "regionName": "North West",
+            "city": "Brits",
+            "zip": "0250",
+            "lat": -25.6356,
+            "lon": 27.7849,
+            "timezone": "Africa/Johannesburg",
+            "isp": "Info-Gro (PTY) Ltd",
+            "org": "Infogro DSL",
+            "as": "AS37403 Info-Gro (PTY) Ltd",
+            "query": "196.251.223.54",
             "type": "http",
-            "port": "8888",
-            "response_time": 5.08
+            "port": "8080",
+            "response_time": 4.86
         }
     ]
 }
