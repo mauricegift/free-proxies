@@ -1,27 +1,8 @@
 {
     "countryCode": "ES",
     "country": "Spain",
-    "count": 2,
+    "count": 3,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Spain",
-            "countryCode": "ES",
-            "region": "AR",
-            "regionName": "Aragon",
-            "city": "Zaragoza",
-            "zip": "",
-            "lat": 41.65606,
-            "lon": -0.87734,
-            "timezone": "Europe/Madrid",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (eu-south-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.94.221.175",
-            "type": "http",
-            "port": "58451",
-            "response_time": 0.75
-        },
         {
             "status": "success",
             "country": "Spain",
@@ -38,8 +19,46 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "35.43.246.3",
             "type": "http",
-            "port": "58975",
-            "response_time": 0.83
+            "port": "26048",
+            "response_time": 0.61
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "AR",
+            "regionName": "Aragon",
+            "city": "Zaragoza",
+            "zip": "",
+            "lat": 41.65606,
+            "lon": -0.87734,
+            "timezone": "Europe/Madrid",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (eu-south-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "51.94.221.175",
+            "type": "http",
+            "port": "25388",
+            "response_time": 0.92
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "MD",
+            "regionName": "Madrid",
+            "city": "Madrid",
+            "zip": "28017",
+            "lat": 40.4235,
+            "lon": -3.6463,
+            "timezone": "Europe/Madrid",
+            "isp": "RIMA (Red IP Multi Acceso)",
+            "org": "",
+            "as": "AS3352 TELEFONICA DE ESPANA S.A.U.",
+            "query": "2.139.41.14",
+            "type": "http",
+            "port": "3128",
+            "response_time": 3.06
         }
     ]
 }
