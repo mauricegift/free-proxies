@@ -1,7 +1,7 @@
 {
     "countryCode": "CA",
     "country": "Canada",
-    "count": 5,
+    "count": 6,
     "proxies": [
         {
             "status": "success",
@@ -19,8 +19,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "15.223.187.219",
             "type": "http",
-            "port": "25816",
-            "response_time": 1.31
+            "port": "23036",
+            "response_time": 1.15
         },
         {
             "status": "success",
@@ -36,10 +36,10 @@
             "isp": "Amazon Technologies Inc.",
             "org": "AWS EC2 (ca-central-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "3.96.141.200",
+            "query": "15.223.187.219",
             "type": "http",
-            "port": "41631",
-            "response_time": 2.13
+            "port": "25816",
+            "response_time": 1.16
         },
         {
             "status": "success",
@@ -58,7 +58,7 @@
             "query": "16.174.124.173",
             "type": "http",
             "port": "20109",
-            "response_time": 2.53
+            "response_time": 1.5
         },
         {
             "status": "success",
@@ -71,13 +71,13 @@
             "lat": 51.05011,
             "lon": -114.08529,
             "timezone": "America/Edmonton",
-            "isp": "Amazon.com",
+            "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (ca-west-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "56.112.93.245",
+            "query": "40.177.104.199",
             "type": "http",
-            "port": "17468",
-            "response_time": 3.87
+            "port": "23330",
+            "response_time": 2.14
         },
         {
             "status": "success",
@@ -93,10 +93,29 @@
             "isp": "Cogent Communications",
             "org": "77997 Newfoundland and Labrador Inc",
             "as": "AS218631 EnderHost LLC",
-            "query": "38.188.49.184",
+            "query": "38.188.49.157",
             "type": "socks5",
             "port": "1080",
-            "response_time": 6.69
+            "response_time": 5.91
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "QC",
+            "regionName": "Quebec",
+            "city": "Montreal",
+            "zip": "",
+            "lat": 45.50884,
+            "lon": -73.58781,
+            "timezone": "America/Toronto",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ca-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "3.96.141.200",
+            "type": "http",
+            "port": "41631",
+            "response_time": 6.64
         }
     ]
 }
