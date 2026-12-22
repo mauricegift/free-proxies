@@ -1,7 +1,7 @@
 {
     "countryCode": "KR",
     "country": "South Korea",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "183.106.215.208",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.9
+            "response_time": 1.22
         },
         {
             "status": "success",
@@ -39,7 +39,26 @@
             "query": "183.106.215.208",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.9
+            "response_time": 1.22
+        },
+        {
+            "status": "success",
+            "country": "South Korea",
+            "countryCode": "KR",
+            "region": "41",
+            "regionName": "Gyeonggi-do",
+            "city": "Suwon",
+            "zip": "166",
+            "lat": 37.2506,
+            "lon": 127.0668,
+            "timezone": "Asia/Seoul",
+            "isp": "Korea Telecom",
+            "org": "Sudogwongangnambonbujang",
+            "as": "AS4766 Korea Telecom",
+            "query": "121.169.46.116",
+            "type": "socks5",
+            "port": "1090",
+            "response_time": 1.24
         }
     ]
 }
