@@ -1,7 +1,7 @@
 {
     "countryCode": "GB",
     "country": "United Kingdom",
-    "count": 2,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -18,9 +18,47 @@
             "org": "Iomart Cloud Services Limited",
             "as": "AS20860 IOMART CLOUD SERVICES LIMITED",
             "query": "81.168.119.85",
-            "type": "socks5",
-            "port": "443",
-            "response_time": 1.28
+            "type": "http",
+            "port": "5443",
+            "response_time": 0.4
+        },
+        {
+            "status": "success",
+            "country": "United Kingdom",
+            "countryCode": "GB",
+            "region": "ENG",
+            "regionName": "England",
+            "city": "London",
+            "zip": "",
+            "lat": 51.5123,
+            "lon": -0.0909,
+            "timezone": "Europe/London",
+            "isp": "Google LLC",
+            "org": "Google Cloud (europe-west2)",
+            "as": "AS396982 Google LLC",
+            "query": "34.105.252.3",
+            "type": "http",
+            "port": "3128",
+            "response_time": 0.99
+        },
+        {
+            "status": "success",
+            "country": "United Kingdom",
+            "countryCode": "GB",
+            "region": "ENG",
+            "regionName": "England",
+            "city": "London",
+            "zip": "EC1A",
+            "lat": 51.5081,
+            "lon": -0.1278,
+            "timezone": "Europe/London",
+            "isp": "OVH SAS",
+            "org": "OVH GmbH",
+            "as": "AS16276 OVH SAS",
+            "query": "51.89.42.14",
+            "type": "http",
+            "port": "3128",
+            "response_time": 3.15
         },
         {
             "status": "success",
@@ -38,8 +76,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "18.170.45.5",
             "type": "http",
-            "port": "21005",
-            "response_time": 1.79
+            "port": "23480",
+            "response_time": 4.78
         }
     ]
 }
