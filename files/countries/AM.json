@@ -1,7 +1,7 @@
 {
     "countryCode": "AM",
     "country": "Armenia",
-    "count": 5,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "81.16.9.222",
             "type": "socks4",
             "port": "3629",
-            "response_time": 1.55
+            "response_time": 0.68
         },
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "185.215.53.241",
             "type": "socks4",
             "port": "3629",
-            "response_time": 3.51
+            "response_time": 1.48
         },
         {
             "status": "success",
@@ -52,51 +52,13 @@
             "lat": 40.1814,
             "lon": 44.5102,
             "timezone": "Asia/Yerevan",
-            "isp": "GNC-Alfa CJSC",
-            "org": "GNC",
+            "isp": "GNC",
+            "org": "Hamynqneri_Miutyun_Sisian",
             "as": "AS49800 GNC-Alfa CJSC",
-            "query": "37.186.66.36",
+            "query": "130.193.123.34",
             "type": "socks4",
-            "port": "3629",
-            "response_time": 3.54
-        },
-        {
-            "status": "success",
-            "country": "Armenia",
-            "countryCode": "AM",
-            "region": "ER",
-            "regionName": "Yerevan",
-            "city": "Yerevan",
-            "zip": "",
-            "lat": 40.1814,
-            "lon": 44.5102,
-            "timezone": "Asia/Yerevan",
-            "isp": "Telecom Armenia CJSC",
-            "org": "Armenia Telephone Company",
-            "as": "AS12297 Telecom Armenia AS",
-            "query": "178.160.199.30",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 4.37
-        },
-        {
-            "status": "success",
-            "country": "Armenia",
-            "countryCode": "AM",
-            "region": "ER",
-            "regionName": "Yerevan",
-            "city": "Yerevan",
-            "zip": "",
-            "lat": 40.1793,
-            "lon": 44.5159,
-            "timezone": "Asia/Yerevan",
-            "isp": "BioNet LLC",
-            "org": "Hnet LLC",
-            "as": "AS42991 BioNet LLC",
-            "query": "91.204.190.140",
-            "type": "http",
-            "port": "81",
-            "response_time": 5.51
+            "port": "5678",
+            "response_time": 3.74
         }
     ]
 }
