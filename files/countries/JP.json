@@ -1,8 +1,27 @@
 {
     "countryCode": "JP",
     "country": "Japan",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Japan",
+            "countryCode": "JP",
+            "region": "13",
+            "regionName": "Tokyo",
+            "city": "Shinjuku",
+            "zip": "160-0021",
+            "lat": 35.6918,
+            "lon": 139.7002,
+            "timezone": "Asia/Tokyo",
+            "isp": "InfoSphere",
+            "org": "NTTPC Communications, Inc",
+            "as": "AS2514 NTT PC Communications, Inc.",
+            "query": "116.80.49.152",
+            "type": "http",
+            "port": "6000",
+            "response_time": 2.45
+        },
         {
             "status": "success",
             "country": "Japan",
@@ -20,7 +39,26 @@
             "query": "13.208.246.143",
             "type": "http",
             "port": "46020",
-            "response_time": 2.7
+            "response_time": 2.72
+        },
+        {
+            "status": "success",
+            "country": "Japan",
+            "countryCode": "JP",
+            "region": "47",
+            "regionName": "Okinawa",
+            "city": "Ishigaki",
+            "zip": "907-0004",
+            "lat": 24.3448,
+            "lon": 124.157,
+            "timezone": "Asia/Tokyo",
+            "isp": "Open Computer Network",
+            "org": "Open Computer Network",
+            "as": "AS4713 NTT DOCOMO BUSINESS,Inc.",
+            "query": "61.118.38.234",
+            "type": "http",
+            "port": "60808",
+            "response_time": 5.58
         }
     ]
 }
