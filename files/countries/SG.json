@@ -1,7 +1,7 @@
 {
     "countryCode": "SG",
     "country": "Singapore",
-    "count": 3,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "18.142.95.213",
             "type": "http",
             "port": "11191",
-            "response_time": 2.41
+            "response_time": 2.22
+        },
+        {
+            "status": "success",
+            "country": "Singapore",
+            "countryCode": "SG",
+            "region": "01",
+            "regionName": "Central Singapore",
+            "city": "Singapore",
+            "zip": "148943",
+            "lat": 1.29229,
+            "lon": 103.808,
+            "timezone": "Asia/Singapore",
+            "isp": "SingNet Pte Ltd",
+            "org": "SingNet Pte Ltd",
+            "as": "AS3758 SingNet",
+            "query": "203.126.132.126",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 4.47
         },
         {
             "status": "success",
@@ -33,13 +52,13 @@
             "lat": 1.35208,
             "lon": 103.82,
             "timezone": "Asia/Singapore",
-            "isp": "Shenzhen Tencent Computer Systems Company Limited",
-            "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
-            "as": "AS132203 Tencent Building, Kejizhongyi Avenue",
-            "query": "43.160.245.155",
-            "type": "socks4",
-            "port": "8080",
-            "response_time": 6.83
+            "isp": "Alibaba Cloud (Singapore) Private Limited",
+            "org": "Alibaba.com Singapore E-Commerce Private Limited",
+            "as": "AS45102 Alibaba (US) Technology Co., Ltd.",
+            "query": "8.219.97.248",
+            "type": "http",
+            "port": "80",
+            "response_time": 7.3
         },
         {
             "status": "success",
@@ -57,8 +76,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "13.215.184.250",
             "type": "http",
-            "port": "40685",
-            "response_time": 8.08
+            "port": "35952",
+            "response_time": 7.55
         }
     ]
 }
