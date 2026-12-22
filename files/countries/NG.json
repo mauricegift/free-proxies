@@ -1,7 +1,7 @@
 {
     "countryCode": "NG",
     "country": "Nigeria",
-    "count": 4,
+    "count": 6,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "197.156.240.66",
             "type": "socks4",
             "port": "5678",
-            "response_time": 1.12
+            "response_time": 1.26
         },
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "102.36.231.77",
             "type": "socks4",
             "port": "1080",
-            "response_time": 2.11
+            "response_time": 1.49
         },
         {
             "status": "success",
@@ -49,16 +49,35 @@
             "regionName": "Lagos",
             "city": "Lagos",
             "zip": "",
-            "lat": 6.43031,
-            "lon": 3.41306,
+            "lat": 6.4474,
+            "lon": 3.3903,
             "timezone": "Africa/Lagos",
-            "isp": "Glo1 Enterprisez",
+            "isp": "Main one Cable Company Nigeria Limited",
             "org": "",
-            "as": "AS37148 Globacom Limited",
-            "query": "41.203.76.166",
+            "as": "AS37282 Main one Cable Company Nigeria Limited",
+            "query": "154.113.170.1",
+            "type": "socks4",
+            "port": "5678",
+            "response_time": 1.89
+        },
+        {
+            "status": "success",
+            "country": "Nigeria",
+            "countryCode": "NG",
+            "region": "FC",
+            "regionName": "FCT",
+            "city": "Abuja",
+            "zip": "",
+            "lat": 9.0403,
+            "lon": 7.49494,
+            "timezone": "Africa/Lagos",
+            "isp": "Dotmac Technologies Limited",
+            "org": "Dotmac",
+            "as": "AS328160 Dotmac Technologies Limited",
+            "query": "102.220.189.201",
             "type": "http",
             "port": "8080",
-            "response_time": 4.61
+            "response_time": 2.13
         },
         {
             "status": "success",
@@ -68,16 +87,35 @@
             "regionName": "Lagos",
             "city": "Lagos",
             "zip": "",
-            "lat": 6.44281,
-            "lon": 3.4296,
+            "lat": 6.52438,
+            "lon": 3.37921,
             "timezone": "Africa/Lagos",
-            "isp": "Vodacom Business Nigeria",
-            "org": "Inq. Digital Nigeria",
-            "as": "AS16284 Inq. Digital Nigeria",
-            "query": "155.93.96.210",
+            "isp": "MTN NIGERIA Communication limited",
+            "org": "Mtnn Asaba Region",
+            "as": "AS29465 MTN NIGERIA Communication limited",
+            "query": "102.90.0.149",
             "type": "http",
             "port": "8080",
-            "response_time": 5.47
+            "response_time": 2.31
+        },
+        {
+            "status": "success",
+            "country": "Nigeria",
+            "countryCode": "NG",
+            "region": "FC",
+            "regionName": "FCT",
+            "city": "Abuja",
+            "zip": "",
+            "lat": 9.0403,
+            "lon": 7.49494,
+            "timezone": "Africa/Lagos",
+            "isp": "Dotmac Technologies Limited",
+            "org": "Dotmac",
+            "as": "AS328160 Dotmac Technologies Limited",
+            "query": "102.220.189.17",
+            "type": "http",
+            "port": "8080",
+            "response_time": 3.36
         }
     ]
 }
