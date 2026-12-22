@@ -1,26 +1,45 @@
 {
     "countryCode": "FR",
     "country": "France",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Strasbourg",
+            "zip": "67000",
+            "lat": 48.602,
+            "lon": 7.78352,
+            "timezone": "Europe/Paris",
+            "isp": "Dauphin Telecom",
+            "org": "Dauphin Telecom",
+            "as": "AS33392 Dauphin Telecom",
+            "query": "170.233.72.43",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.06
+        },
         {
             "status": "success",
             "country": "France",
             "countryCode": "FR",
             "region": "IDF",
             "regionName": "\u00cele-de-France",
-            "city": "V\u00e9lizy-Villacoublay",
-            "zip": "78140",
-            "lat": 48.7855,
-            "lon": 2.1964,
+            "city": "Paris",
+            "zip": "75000",
+            "lat": 48.8575,
+            "lon": 2.35138,
             "timezone": "Europe/Paris",
-            "isp": "Yorkhost SAS",
-            "org": "",
-            "as": "AS199415 YORKHOST SAS",
-            "query": "141.11.103.235",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 7.26
+            "isp": "High Speed For Internet Services L.L.C",
+            "org": "IPbnb LLC",
+            "as": "AS216472 High Speed For Internet Services L.L.C",
+            "query": "191.44.91.59",
+            "type": "http",
+            "port": "8080",
+            "response_time": 4.28
         }
     ]
 }
