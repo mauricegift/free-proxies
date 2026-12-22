@@ -1,7 +1,7 @@
 {
     "countryCode": "HK",
     "country": "Hong Kong",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "43.155.62.157",
             "type": "http",
             "port": "443",
-            "response_time": 6.92
+            "response_time": 3.05
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "NKT",
+            "regionName": "Kwai Tsing District",
+            "city": "Kwai Chung",
+            "zip": "",
+            "lat": 22.374,
+            "lon": 114.1369,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "cognetcloud INC",
+            "org": "HONGKONG CLOUD NETWORK TECHNOLOGY CO., LIMITED",
+            "as": "AS401696 cognetcloud INC",
+            "query": "149.88.72.174",
+            "type": "socks5",
+            "port": "5555",
+            "response_time": 6.68
         }
     ]
 }
