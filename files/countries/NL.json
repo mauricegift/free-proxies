@@ -1,7 +1,7 @@
 {
     "countryCode": "NL",
     "country": "The Netherlands",
-    "count": 3,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,26 +20,26 @@
             "query": "194.87.79.243",
             "type": "socks4",
             "port": "2333",
-            "response_time": 2.06
+            "response_time": 1.06
         },
         {
             "status": "success",
             "country": "The Netherlands",
             "countryCode": "NL",
-            "region": "NH",
-            "regionName": "North Holland",
-            "city": "Haarlem",
-            "zip": "2011",
-            "lat": 52.3803,
-            "lon": 4.6422,
+            "region": "FL",
+            "regionName": "Flevoland",
+            "city": "Dronten",
+            "zip": "8253",
+            "lat": 52.5378,
+            "lon": 5.6966,
             "timezone": "Europe/Amsterdam",
-            "isp": "SOLLUTIUM EU Sp z.o.o.",
-            "org": "",
-            "as": "AS43641 SOLLUTIUM EU Sp z.o.o.",
-            "query": "91.202.5.45",
+            "isp": "The Infrastructure Group B.V.",
+            "org": "TIG",
+            "as": "AS60404 Liteserver",
+            "query": "5.255.97.22",
             "type": "socks5",
             "port": "1080",
-            "response_time": 3.88
+            "response_time": 2.1
         },
         {
             "status": "success",
@@ -52,13 +52,32 @@
             "lat": 52.3676,
             "lon": 4.90414,
             "timezone": "Europe/Amsterdam",
-            "isp": "High Speed For Internet Services L.L.C",
-            "org": "CZARNOMORKA PL Sp. z o.o",
-            "as": "AS216472 High Speed For Internet Services L.L.C",
-            "query": "191.44.71.200",
+            "isp": "SEACOM Limited Networks",
+            "org": "SEACOM Limited",
+            "as": "AS37100 SEACOM Limited",
+            "query": "105.28.176.41",
             "type": "http",
-            "port": "8080",
-            "response_time": 6.65
+            "port": "9812",
+            "response_time": 3.1
+        },
+        {
+            "status": "success",
+            "country": "The Netherlands",
+            "countryCode": "NL",
+            "region": "NH",
+            "regionName": "North Holland",
+            "city": "Amsterdam",
+            "zip": "1012",
+            "lat": 52.3676,
+            "lon": 4.90414,
+            "timezone": "Europe/Amsterdam",
+            "isp": "GLB Bulut Teknolojisi Limited Sirketi",
+            "org": "GLB Bulut Teknolojisi Limited Sirketi",
+            "as": "AS48207 GLB Bulut Teknolojisi Limited Sirketi",
+            "query": "194.87.79.243",
+            "type": "http",
+            "port": "4555",
+            "response_time": 3.41
         }
     ]
 }
