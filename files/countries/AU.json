@@ -1,7 +1,7 @@
 {
     "countryCode": "AU",
     "country": "Australia",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,10 @@
             "isp": "Amazon Technologies Inc.",
             "org": "AWS EC2 (ap-southeast-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "13.239.253.213",
+            "query": "3.26.199.107",
             "type": "http",
-            "port": "2125",
-            "response_time": 3.2
+            "port": "57222",
+            "response_time": 2.65
         },
         {
             "status": "success",
@@ -39,7 +39,26 @@
             "query": "16.51.53.116",
             "type": "http",
             "port": "49428",
-            "response_time": 4.84
+            "response_time": 3.45
+        },
+        {
+            "status": "success",
+            "country": "Australia",
+            "countryCode": "AU",
+            "region": "VIC",
+            "regionName": "Victoria",
+            "city": "Melbourne",
+            "zip": "",
+            "lat": -37.814,
+            "lon": 144.96332,
+            "timezone": "Australia/Melbourne",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-southeast-4)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "16.26.208.68",
+            "type": "http",
+            "port": "57577",
+            "response_time": 5.13
         }
     ]
 }
