@@ -1,7 +1,7 @@
 {
     "countryCode": "NL",
     "country": "The Netherlands",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "191.44.71.200",
             "type": "http",
             "port": "8080",
-            "response_time": 3.26
+            "response_time": 2.64
+        },
+        {
+            "status": "success",
+            "country": "The Netherlands",
+            "countryCode": "NL",
+            "region": "NH",
+            "regionName": "North Holland",
+            "city": "Haarlem",
+            "zip": "2011",
+            "lat": 52.3803,
+            "lon": 4.6422,
+            "timezone": "Europe/Amsterdam",
+            "isp": "SOLLUTIUM EU Sp z.o.o.",
+            "org": "",
+            "as": "AS43641 SOLLUTIUM EU Sp z.o.o.",
+            "query": "91.202.5.45",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.6
         }
     ]
 }
