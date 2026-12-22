@@ -1,7 +1,7 @@
 {
     "countryCode": "IL",
     "country": "Israel",
-    "count": 3,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -19,8 +19,65 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "51.16.4.39",
             "type": "http",
+            "port": "2522",
+            "response_time": 1.36
+        },
+        {
+            "status": "success",
+            "country": "Israel",
+            "countryCode": "IL",
+            "region": "TA",
+            "regionName": "Tel Aviv",
+            "city": "Tel Aviv",
+            "zip": "",
+            "lat": 32.08088,
+            "lon": 34.78057,
+            "timezone": "Asia/Jerusalem",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (il-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "51.85.44.162",
+            "type": "http",
+            "port": "59871",
+            "response_time": 1.53
+        },
+        {
+            "status": "success",
+            "country": "Israel",
+            "countryCode": "IL",
+            "region": "TA",
+            "regionName": "Tel Aviv",
+            "city": "Tel Aviv",
+            "zip": "",
+            "lat": 32.08088,
+            "lon": 34.78057,
+            "timezone": "Asia/Jerusalem",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (il-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "51.16.4.39",
+            "type": "http",
             "port": "22538",
-            "response_time": 1.87
+            "response_time": 1.59
+        },
+        {
+            "status": "success",
+            "country": "Israel",
+            "countryCode": "IL",
+            "region": "",
+            "regionName": "Judea and Samaria Area",
+            "city": "Dolev",
+            "zip": "",
+            "lat": 31.9147,
+            "lon": 35.2068,
+            "timezone": "Asia/Hebron",
+            "isp": "BNET network",
+            "org": "BCI Telecommunication & Advanced Technology Company",
+            "as": "AS47253 BCI Telecommunication & Advanced Technology Company",
+            "query": "93.184.7.73",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.64
         },
         {
             "status": "success",
@@ -36,29 +93,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (il-central-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.17.99.116",
+            "query": "51.85.44.162",
             "type": "http",
-            "port": "9087",
-            "response_time": 8.96
-        },
-        {
-            "status": "success",
-            "country": "Israel",
-            "countryCode": "IL",
-            "region": "TA",
-            "regionName": "Tel Aviv",
-            "city": "Tel Aviv",
-            "zip": "",
-            "lat": 32.08088,
-            "lon": 34.78057,
-            "timezone": "Asia/Jerusalem",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (il-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.17.99.135",
-            "type": "http",
-            "port": "33970",
-            "response_time": 9.28
+            "port": "3128",
+            "response_time": 2.1
         }
     ]
 }
