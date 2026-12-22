@@ -1,26 +1,45 @@
 {
     "countryCode": "EG",
     "country": "Egypt",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
             "country": "Egypt",
             "countryCode": "EG",
-            "region": "GZ",
-            "regionName": "Giza",
-            "city": "Giza",
+            "region": "C",
+            "regionName": "Cairo Governorate",
+            "city": "Al Q\u0101hirah al Jad\u012bdah",
             "zip": "",
-            "lat": 30.0094,
-            "lon": 31.2086,
+            "lat": 29.9966,
+            "lon": 31.4313,
             "timezone": "Africa/Cairo",
-            "isp": "Etisalat Misr",
-            "org": "Nile Online",
+            "isp": "EgyNet Network",
+            "org": "EgyNet",
             "as": "AS36992 ETISALAT MISR",
-            "query": "217.52.247.69",
+            "query": "84.36.141.180",
             "type": "http",
             "port": "1981",
-            "response_time": 0.49
+            "response_time": 0.6
+        },
+        {
+            "status": "success",
+            "country": "Egypt",
+            "countryCode": "EG",
+            "region": "C",
+            "regionName": "Cairo Governorate",
+            "city": "Cairo",
+            "zip": "",
+            "lat": 30.0507,
+            "lon": 31.2489,
+            "timezone": "Africa/Cairo",
+            "isp": "Link Egypt (Link.NET)",
+            "org": "",
+            "as": "AS24863 Link Egypt (Link.NET)",
+            "query": "197.164.101.11",
+            "type": "http",
+            "port": "1976",
+            "response_time": 0.74
         },
         {
             "status": "success",
@@ -38,8 +57,8 @@
             "as": "AS24863 Link Egypt (Link.NET)",
             "query": "197.164.101.10",
             "type": "http",
-            "port": "1981",
-            "response_time": 3.33
+            "port": "1976",
+            "response_time": 1.28
         }
     ]
 }
