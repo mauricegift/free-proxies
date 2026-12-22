@@ -1,8 +1,27 @@
 {
     "countryCode": "IE",
     "country": "Ireland",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Ireland",
+            "countryCode": "IE",
+            "region": "M",
+            "regionName": "Munster",
+            "city": "Limerick",
+            "zip": "V94",
+            "lat": 52.667,
+            "lon": -8.6268,
+            "timezone": "Europe/Dublin",
+            "isp": "Enet Telecommunications Networks Limited",
+            "org": "Nuwave",
+            "as": "AS207044 Enet Telecommunications Networks Limited",
+            "query": "185.138.114.111",
+            "type": "http",
+            "port": "8080",
+            "response_time": 4.15
+        },
         {
             "status": "success",
             "country": "Ireland",
@@ -19,8 +38,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "52.214.92.206",
             "type": "http",
-            "port": "53884",
-            "response_time": 1.66
+            "port": "43371",
+            "response_time": 9.49
         }
     ]
 }
