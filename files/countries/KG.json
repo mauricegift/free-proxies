@@ -1,26 +1,26 @@
 {
     "countryCode": "KG",
     "country": "Kyrgyzstan",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
             "country": "Kyrgyzstan",
             "countryCode": "KG",
-            "region": "GB",
-            "regionName": "Bishkek",
-            "city": "Bishkek",
+            "region": "Y",
+            "regionName": "Issyk-Kul",
+            "city": "Cholpon-Ata",
             "zip": "",
-            "lat": 42.8696,
-            "lon": 74.5932,
+            "lat": 42.6515,
+            "lon": 77.0862,
             "timezone": "Asia/Bishkek",
-            "isp": "AKNET Ltd.",
-            "org": "AkNet",
-            "as": "AS12764 AKNET Ltd.",
-            "query": "212.112.98.248",
-            "type": "socks4",
+            "isp": "OJSC Kyrgyztelecom",
+            "org": "",
+            "as": "AS12997 OJSC Kyrgyztelecom",
+            "query": "85.113.21.118",
+            "type": "socks5",
             "port": "1080",
-            "response_time": 1.18
+            "response_time": 3.0
         },
         {
             "status": "success",
@@ -36,10 +36,29 @@
             "isp": "AKNET Ltd.",
             "org": "AkNet",
             "as": "AS12764 AKNET Ltd.",
-            "query": "212.112.113.67",
+            "query": "212.112.97.70",
             "type": "socks5",
             "port": "1080",
-            "response_time": 3.58
+            "response_time": 4.01
+        },
+        {
+            "status": "success",
+            "country": "Kyrgyzstan",
+            "countryCode": "KG",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
+            "zip": "",
+            "lat": 42.8696,
+            "lon": 74.5932,
+            "timezone": "Asia/Bishkek",
+            "isp": "Mega-Line Ltd.",
+            "org": "Megaline",
+            "as": "AS41750 Mega-Line Ltd.",
+            "query": "77.235.31.24",
+            "type": "http",
+            "port": "8080",
+            "response_time": 4.34
         }
     ]
 }
