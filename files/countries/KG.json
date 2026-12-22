@@ -1,8 +1,27 @@
 {
     "countryCode": "KG",
     "country": "Kyrgyzstan",
-    "count": 4,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Kyrgyzstan",
+            "countryCode": "KG",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
+            "zip": "",
+            "lat": 42.8696,
+            "lon": 74.5932,
+            "timezone": "Asia/Bishkek",
+            "isp": "OJSC Kyrgyztelecom",
+            "org": "",
+            "as": "AS12997 OJSC Kyrgyztelecom",
+            "query": "85.113.24.224",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.4
+        },
         {
             "status": "success",
             "country": "Kyrgyzstan",
@@ -20,7 +39,7 @@
             "query": "212.112.98.248",
             "type": "socks4",
             "port": "1080",
-            "response_time": 0.83
+            "response_time": 2.78
         },
         {
             "status": "success",
@@ -36,48 +55,10 @@
             "isp": "AKNET Ltd.",
             "org": "AkNet",
             "as": "AS12764 AKNET Ltd.",
-            "query": "212.112.113.99",
+            "query": "212.112.113.67",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.19
-        },
-        {
-            "status": "success",
-            "country": "Kyrgyzstan",
-            "countryCode": "KG",
-            "region": "GB",
-            "regionName": "Bishkek",
-            "city": "Bishkek",
-            "zip": "",
-            "lat": 42.8696,
-            "lon": 74.5932,
-            "timezone": "Asia/Bishkek",
-            "isp": "OJSC Kyrgyztelecom",
-            "org": "",
-            "as": "AS12997 OJSC Kyrgyztelecom",
-            "query": "85.113.29.186",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 2.08
-        },
-        {
-            "status": "success",
-            "country": "Kyrgyzstan",
-            "countryCode": "KG",
-            "region": "GB",
-            "regionName": "Bishkek",
-            "city": "Bishkek",
-            "zip": "",
-            "lat": 42.8696,
-            "lon": 74.5932,
-            "timezone": "Asia/Bishkek",
-            "isp": "AKNET Ltd.",
-            "org": "AkNet",
-            "as": "AS12764 AKNET Ltd.",
-            "query": "212.112.106.79",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 2.31
+            "response_time": 3.52
         }
     ]
 }
