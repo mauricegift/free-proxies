@@ -1,8 +1,27 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 4,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "23",
+            "regionName": "Atyrau Oblisi",
+            "city": "Atyrau",
+            "zip": "",
+            "lat": 47.1169,
+            "lon": 51.8853,
+            "timezone": "Asia/Atyrau",
+            "isp": "Jusan Mobile JSC",
+            "org": "Qmobile",
+            "as": "AS35104 QMOBILE JSC",
+            "query": "46.235.83.76",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.11
+        },
         {
             "status": "success",
             "country": "Kazakhstan",
@@ -20,7 +39,7 @@
             "query": "188.0.153.235",
             "type": "socks5",
             "port": "1080",
-            "response_time": 4.01
+            "response_time": 2.23
         },
         {
             "status": "success",
@@ -30,54 +49,16 @@
             "regionName": "Almaty",
             "city": "Almaty",
             "zip": "050000",
-            "lat": 43.238,
-            "lon": 76.8829,
+            "lat": 43.2511,
+            "lon": 76.9447,
             "timezone": "Asia/Almaty",
             "isp": "JSC Kazakhtelecom",
-            "org": "ITSpace",
-            "as": "AS9198 JSC Kazakhtelecom",
-            "query": "95.56.242.36",
+            "org": "JSC Kazakhtelecom",
+            "as": "AS50482 JSC Kazakhtelecom",
+            "query": "212.154.248.46",
             "type": "socks5",
             "port": "1080",
-            "response_time": 4.33
-        },
-        {
-            "status": "success",
-            "country": "Kazakhstan",
-            "countryCode": "KZ",
-            "region": "23",
-            "regionName": "Atyrau Oblisi",
-            "city": "Atyrau",
-            "zip": "060011",
-            "lat": 47.1169,
-            "lon": 51.8853,
-            "timezone": "Asia/Atyrau",
-            "isp": "JSC \"KazTransCom\"",
-            "org": "Kozhan LLP",
-            "as": "AS35104 QMOBILE JSC",
-            "query": "93.185.68.82",
-            "type": "http",
-            "port": "8080",
-            "response_time": 4.5
-        },
-        {
-            "status": "success",
-            "country": "Kazakhstan",
-            "countryCode": "KZ",
-            "region": "79",
-            "regionName": "Shymkent",
-            "city": "Shymkent",
-            "zip": "",
-            "lat": 42.3069,
-            "lon": 69.6031,
-            "timezone": "Asia/Almaty",
-            "isp": "D-Cloud LLC",
-            "org": "TemirLanNet LLC",
-            "as": "AS202293 TemirLanNet LLC",
-            "query": "91.229.151.118",
-            "type": "http",
-            "port": "8080",
-            "response_time": 7.61
+            "response_time": 3.03
         }
     ]
 }
