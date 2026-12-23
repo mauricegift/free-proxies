@@ -1,7 +1,7 @@
 {
     "countryCode": "NL",
     "country": "The Netherlands",
-    "count": 7,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -18,28 +18,28 @@
             "org": "DigitalOcean, LLC",
             "as": "AS14061 DigitalOcean, LLC",
             "query": "128.199.37.92",
-            "type": "socks5",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 0.17
+            "response_time": 0.07
         },
         {
             "status": "success",
             "country": "The Netherlands",
             "countryCode": "NL",
-            "region": "NH",
-            "regionName": "North Holland",
-            "city": "Amsterdam",
-            "zip": "1012",
-            "lat": 52.3667,
-            "lon": 4.89454,
+            "region": "ZH",
+            "regionName": "South Holland",
+            "city": "Rotterdam",
+            "zip": "3012",
+            "lat": 51.9235,
+            "lon": 4.4813,
             "timezone": "Europe/Amsterdam",
-            "isp": "LeaseWeb Netherlands B.V.",
-            "org": "LeaseWeb Netherlands B.V.",
-            "as": "AS60781 LeaseWeb Netherlands B.V.",
-            "query": "85.17.61.12",
-            "type": "socks5",
-            "port": "40000",
-            "response_time": 0.18
+            "isp": "RACKTECH CO., LTD.",
+            "org": "RACKTECH CO., LTD",
+            "as": "AS199884 RACKTECH CO., LTD.",
+            "query": "109.172.80.158",
+            "type": "http",
+            "port": "443",
+            "response_time": 0.44
         },
         {
             "status": "success",
@@ -58,7 +58,7 @@
             "query": "95.211.153.77",
             "type": "http",
             "port": "2346",
-            "response_time": 0.39
+            "response_time": 0.78
         },
         {
             "status": "success",
@@ -68,54 +68,16 @@
             "regionName": "North Holland",
             "city": "Amsterdam",
             "zip": "1012",
-            "lat": 52.3716,
-            "lon": 4.8883,
+            "lat": 52.3676,
+            "lon": 4.90414,
             "timezone": "Europe/Amsterdam",
-            "isp": "Clodo Cloud Service CO. L.L.C",
-            "org": "Clodo Cloud Service CO. L.L.C",
-            "as": "AS216154 CLODO CLOUD SERVICE CO. L.L.C",
-            "query": "45.114.63.131",
-            "type": "socks5",
-            "port": "9100",
-            "response_time": 1.73
-        },
-        {
-            "status": "success",
-            "country": "The Netherlands",
-            "countryCode": "NL",
-            "region": "ZH",
-            "regionName": "South Holland",
-            "city": "Krimpen aan den IJssel",
-            "zip": "2925",
-            "lat": 51.9203,
-            "lon": 4.6179,
-            "timezone": "Europe/Amsterdam",
-            "isp": "KPN B.V.",
-            "org": "",
-            "as": "AS1136 KPN B.V.",
-            "query": "77.163.47.213",
+            "isp": "High Speed For Internet Services L.L.C",
+            "org": "CZARNOMORKA PL Sp. z o.o",
+            "as": "AS216472 High Speed For Internet Services L.L.C",
+            "query": "191.44.71.146",
             "type": "http",
-            "port": "3128",
-            "response_time": 2.73
-        },
-        {
-            "status": "success",
-            "country": "The Netherlands",
-            "countryCode": "NL",
-            "region": "FL",
-            "regionName": "Flevoland",
-            "city": "Dronten",
-            "zip": "8253",
-            "lat": 52.5378,
-            "lon": 5.6966,
-            "timezone": "Europe/Amsterdam",
-            "isp": "The Infrastructure Group B.V.",
-            "org": "TIG",
-            "as": "AS60404 Liteserver",
-            "query": "5.255.109.35",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 3.63
+            "port": "8080",
+            "response_time": 0.93
         },
         {
             "status": "success",
@@ -134,7 +96,7 @@
             "query": "191.44.71.200",
             "type": "http",
             "port": "8080",
-            "response_time": 4.88
+            "response_time": 3.18
         }
     ]
 }
