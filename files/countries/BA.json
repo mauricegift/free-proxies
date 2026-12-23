@@ -1,27 +1,8 @@
 {
     "countryCode": "BA",
     "country": "Bosnia and Herzegovina",
-    "count": 2,
+    "count": 3,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Bosnia and Herzegovina",
-            "countryCode": "BA",
-            "region": "SRP",
-            "regionName": "Republika Srpska",
-            "city": "Gradiska",
-            "zip": "35430",
-            "lat": 45.1477,
-            "lon": 17.2489,
-            "timezone": "Europe/Sarajevo",
-            "isp": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
-            "org": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
-            "as": "AS25144 \"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
-            "query": "45.131.118.43",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 1.42
-        },
         {
             "status": "success",
             "country": "Bosnia and Herzegovina",
@@ -39,7 +20,45 @@
             "query": "185.98.2.236",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.77
+            "response_time": 2.31
+        },
+        {
+            "status": "success",
+            "country": "Bosnia and Herzegovina",
+            "countryCode": "BA",
+            "region": "BIH",
+            "regionName": "Federation of Bosnia and Herzegovina",
+            "city": "Siroki Brijeg",
+            "zip": "",
+            "lat": 43.3885,
+            "lon": 17.5954,
+            "timezone": "Europe/Sarajevo",
+            "isp": "JP HT d.d. Mostar",
+            "org": "Siroki Brijeg",
+            "as": "AS20875 JP HT d.d. Mostar",
+            "query": "185.98.2.220",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.64
+        },
+        {
+            "status": "success",
+            "country": "Bosnia and Herzegovina",
+            "countryCode": "BA",
+            "region": "SRP",
+            "regionName": "Republika Srpska",
+            "city": "Gradiska",
+            "zip": "35430",
+            "lat": 45.1477,
+            "lon": 17.2489,
+            "timezone": "Europe/Sarajevo",
+            "isp": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
+            "org": "\"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
+            "as": "AS25144 \"Telekomunikacije Republike Srpske\" akcionarsko drustvo Banja Luka",
+            "query": "45.131.118.43",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.9
         }
     ]
 }
