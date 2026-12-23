@@ -1,7 +1,7 @@
 {
     "countryCode": "FR",
     "country": "France",
-    "count": 3,
+    "count": 8,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "37.187.109.70",
             "type": "http",
             "port": "10111",
-            "response_time": 1.17
+            "response_time": 0.24
         },
         {
             "status": "success",
@@ -39,7 +39,26 @@
             "query": "38.242.213.159",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.47
+            "response_time": 0.42
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "IDF",
+            "regionName": "\u00cele-de-France",
+            "city": "V\u00e9lizy-Villacoublay",
+            "zip": "78140",
+            "lat": 48.7855,
+            "lon": 2.1964,
+            "timezone": "Europe/Paris",
+            "isp": "GCI Com City Road",
+            "org": "",
+            "as": "AS199415 YORKHOST SAS",
+            "query": "217.145.72.77",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 0.64
         },
         {
             "status": "success",
@@ -52,13 +71,89 @@
             "lat": 48.8575,
             "lon": 2.35138,
             "timezone": "Europe/Paris",
-            "isp": "High Speed For Internet Services L.L.C",
-            "org": "IPbnb LLC",
-            "as": "AS216472 High Speed For Internet Services L.L.C",
-            "query": "191.44.91.59",
+            "isp": "Eurofiber France SAS",
+            "org": "Avelia",
+            "as": "AS200780 Eurofiber France SAS",
+            "query": "95.178.108.189",
+            "type": "socks4",
+            "port": "5678",
+            "response_time": 1.19
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "PDL",
+            "regionName": "Pays de la Loire",
+            "city": "Saint-Hilaire de Talmont",
+            "zip": "85440",
+            "lat": 46.4701,
+            "lon": -1.60332,
+            "timezone": "Europe/Paris",
+            "isp": "Eurofiber France SAS",
+            "org": "Eurofiber France",
+            "as": "AS200780 Eurofiber France SAS",
+            "query": "46.19.105.157",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.19
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "IDF",
+            "regionName": "\u00cele-de-France",
+            "city": "V\u00e9lizy-Villacoublay",
+            "zip": "78140",
+            "lat": 48.7855,
+            "lon": 2.1964,
+            "timezone": "Europe/Paris",
+            "isp": "Yorkhost SAS",
+            "org": "",
+            "as": "AS199415 YORKHOST SAS",
+            "query": "141.11.103.235",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 4.59
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "IDF",
+            "regionName": "\u00cele-de-France",
+            "city": "V\u00e9lizy-Villacoublay",
+            "zip": "78140",
+            "lat": 48.7855,
+            "lon": 2.1964,
+            "timezone": "Europe/Paris",
+            "isp": "Yorkhost SAS",
+            "org": "",
+            "as": "AS199415 YORKHOST SAS",
+            "query": "141.11.103.233",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 4.6
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Lauterbourg",
+            "zip": "67630",
+            "lat": 48.9742,
+            "lon": 8.1851,
+            "timezone": "Europe/Paris",
+            "isp": "Contabo GmbH",
+            "org": "Contabo GmbH",
+            "as": "AS51167 Contabo GmbH",
+            "query": "173.212.234.174",
             "type": "http",
-            "port": "8080",
-            "response_time": 3.46
+            "port": "3128",
+            "response_time": 8.78
         }
     ]
 }
