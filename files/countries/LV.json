@@ -1,7 +1,7 @@
 {
     "countryCode": "LV",
     "country": "Latvia",
-    "count": 4,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -18,9 +18,9 @@
             "org": "Apollo DDD",
             "as": "AS12578 SIA Tet",
             "query": "195.13.182.210",
-            "type": "socks5",
-            "port": "8080",
-            "response_time": 1.05
+            "type": "http",
+            "port": "20612",
+            "response_time": 2.22
         },
         {
             "status": "success",
@@ -29,17 +29,17 @@
             "region": "RIX",
             "regionName": "Riga",
             "city": "Riga",
-            "zip": "LV-1001",
-            "lat": 56.9677,
-            "lon": 24.1056,
+            "zip": "LV-1005",
+            "lat": 56.9891,
+            "lon": 24.1195,
             "timezone": "Europe/Riga",
-            "isp": "SIA Tet",
-            "org": "Apollo DDD",
-            "as": "AS12578 SIA Tet",
-            "query": "195.13.182.210",
+            "isp": "SIA \"BITE Latvija\"",
+            "org": "SIA Latnet",
+            "as": "AS2588 SIA \"BITE Latvija\"",
+            "query": "159.148.146.65",
             "type": "socks4",
-            "port": "443",
-            "response_time": 1.35
+            "port": "5678",
+            "response_time": 2.37
         },
         {
             "status": "success",
@@ -55,10 +55,10 @@
             "isp": "SIA Tet",
             "org": "Apollo DDD",
             "as": "AS12578 SIA Tet",
-            "query": "195.13.182.210",
-            "type": "socks5",
-            "port": "443",
-            "response_time": 1.35
+            "query": "195.13.182.211",
+            "type": "http",
+            "port": "20612",
+            "response_time": 2.88
         },
         {
             "status": "success",
@@ -77,7 +77,26 @@
             "query": "195.13.182.211",
             "type": "socks5",
             "port": "8080",
-            "response_time": 6.75
+            "response_time": 3.91
+        },
+        {
+            "status": "success",
+            "country": "Latvia",
+            "countryCode": "LV",
+            "region": "RIX",
+            "regionName": "Riga",
+            "city": "Riga",
+            "zip": "LV-1001",
+            "lat": 56.9677,
+            "lon": 24.1056,
+            "timezone": "Europe/Riga",
+            "isp": "SIA Tet",
+            "org": "Apollo DDD",
+            "as": "AS12578 SIA Tet",
+            "query": "195.13.182.212",
+            "type": "socks5",
+            "port": "8080",
+            "response_time": 4.99
         }
     ]
 }
