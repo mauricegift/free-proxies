@@ -1,26 +1,45 @@
 {
     "countryCode": "GE",
     "country": "Georgia",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "Georgia",
             "countryCode": "GE",
-            "region": "SZ",
-            "regionName": "Samegrelo and Zemo Svaneti",
-            "city": "Zugdidi",
+            "region": "TB",
+            "regionName": "Tbilisi",
+            "city": "Tbilisi",
             "zip": "",
-            "lat": 42.5127,
-            "lon": 41.8705,
+            "lat": 41.6959,
+            "lon": 44.832,
             "timezone": "Asia/Tbilisi",
-            "isp": "LLC Ordunet",
-            "org": "Ordunet Corporate",
-            "as": "AS203136 LLC Ordunet",
-            "query": "185.143.176.162",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 1.7
+            "isp": "Caucasus Online Ltd.",
+            "org": "Caucasus",
+            "as": "AS20771 Caucasus Online Ltd.",
+            "query": "85.117.62.70",
+            "type": "http",
+            "port": "8080",
+            "response_time": 2.71
+        },
+        {
+            "status": "success",
+            "country": "Georgia",
+            "countryCode": "GE",
+            "region": "TB",
+            "regionName": "Tbilisi",
+            "city": "Tbilisi",
+            "zip": "",
+            "lat": 41.6959,
+            "lon": 44.832,
+            "timezone": "Asia/Tbilisi",
+            "isp": "Caucasus Online Ltd.",
+            "org": "Caucasus",
+            "as": "AS20771 Caucasus Online Ltd.",
+            "query": "85.117.56.147",
+            "type": "http",
+            "port": "8080",
+            "response_time": 4.51
         }
     ]
 }
