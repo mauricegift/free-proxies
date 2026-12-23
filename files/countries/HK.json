@@ -1,7 +1,7 @@
 {
     "countryCode": "HK",
     "country": "Hong Kong",
-    "count": 10,
+    "count": 8,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "103.211.103.170",
             "type": "http",
             "port": "3128",
-            "response_time": 0.1
+            "response_time": 0.28
         },
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "176.111.37.5",
             "type": "http",
             "port": "39811",
-            "response_time": 0.18
+            "response_time": 0.91
         },
         {
             "status": "success",
@@ -58,7 +58,45 @@
             "query": "123.58.219.171",
             "type": "socks5",
             "port": "10808",
-            "response_time": 0.97
+            "response_time": 1.76
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "KKT",
+            "regionName": "Kwun Tong District",
+            "city": "Kwun Tong",
+            "zip": "",
+            "lat": 22.3129,
+            "lon": 114.223,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "HKBN Enterprise Solutions HK Limited",
+            "org": "Superhub Ltd",
+            "as": "AS136501 HKBN Enterprise Solutions HK Limited",
+            "query": "202.60.229.210",
+            "type": "socks4",
+            "port": "1088",
+            "response_time": 2.26
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "KKT",
+            "regionName": "Kwun Tong District",
+            "city": "Kwun Tong",
+            "zip": "",
+            "lat": 22.3129,
+            "lon": 114.223,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "HKBN Enterprise Solutions HK Limited",
+            "org": "Superhub Ltd",
+            "as": "AS136501 HKBN Enterprise Solutions HK Limited",
+            "query": "202.60.229.210",
+            "type": "socks5",
+            "port": "1088",
+            "response_time": 2.26
         },
         {
             "status": "success",
@@ -77,26 +115,7 @@
             "query": "85.137.245.60",
             "type": "http",
             "port": "8888",
-            "response_time": 2.83
-        },
-        {
-            "status": "success",
-            "country": "Hong Kong",
-            "countryCode": "HK",
-            "region": "KYT",
-            "regionName": "Yau Tsim Mong District",
-            "city": "Mong Kok",
-            "zip": "96521",
-            "lat": 22.3205,
-            "lon": 114.168,
-            "timezone": "Asia/Hong_Kong",
-            "isp": "HONG KONG KOWLOON TELECOMMUNICATIONS CO., LIMITED",
-            "org": "HONG KONG KOWLOON TELECOMMUNICATIONS CO., LIMITED",
-            "as": "AS135357 HONG KONG KOWLOON TELECOMMUNICATIONS CO.,LIMITED",
-            "query": "103.27.177.186",
-            "type": "http",
-            "port": "808",
-            "response_time": 4.66
+            "response_time": 3.24
         },
         {
             "status": "success",
@@ -115,83 +134,26 @@
             "query": "43.155.62.157",
             "type": "http",
             "port": "443",
-            "response_time": 4.69
+            "response_time": 3.92
         },
         {
             "status": "success",
             "country": "Hong Kong",
             "countryCode": "HK",
-            "region": "",
-            "regionName": "Central and Western District",
-            "city": "Hong Kong",
+            "region": "NKT",
+            "regionName": "Kwai Tsing District",
+            "city": "Kwai Chung",
             "zip": "",
-            "lat": 22.27832,
-            "lon": 114.17469,
+            "lat": 22.374,
+            "lon": 114.1369,
             "timezone": "Asia/Hong_Kong",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (ap-east-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "43.198.78.37",
-            "type": "http",
-            "port": "41890",
-            "response_time": 6.89
-        },
-        {
-            "status": "success",
-            "country": "Hong Kong",
-            "countryCode": "HK",
-            "region": "",
-            "regionName": "Central and Western District",
-            "city": "Hong Kong",
-            "zip": "",
-            "lat": 22.27832,
-            "lon": 114.17469,
-            "timezone": "Asia/Hong_Kong",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (ap-east-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "43.198.78.37",
-            "type": "http",
-            "port": "10252",
-            "response_time": 8.19
-        },
-        {
-            "status": "success",
-            "country": "Hong Kong",
-            "countryCode": "HK",
-            "region": "",
-            "regionName": "Kowloon",
-            "city": "Hong Kong",
-            "zip": "999077",
-            "lat": 22.3193,
-            "lon": 114.169,
-            "timezone": "Asia/Hong_Kong",
-            "isp": "Vapeline Technology",
-            "org": "",
-            "as": "AS401701 cognetcloud INC",
-            "query": "45.207.198.78",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 8.6
-        },
-        {
-            "status": "success",
-            "country": "Hong Kong",
-            "countryCode": "HK",
-            "region": "",
-            "regionName": "Kowloon",
-            "city": "Hong Kong",
-            "zip": "999077",
-            "lat": 22.3193,
-            "lon": 114.169,
-            "timezone": "Asia/Hong_Kong",
-            "isp": "Vapeline Technology",
-            "org": "",
-            "as": "AS401701 cognetcloud INC",
-            "query": "45.207.198.253",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 8.69
+            "isp": "cognetcloud INC",
+            "org": "HONGKONG CLOUD NETWORK TECHNOLOGY CO., LIMITED",
+            "as": "AS401696 cognetcloud INC",
+            "query": "149.88.72.174",
+            "type": "socks5",
+            "port": "5555",
+            "response_time": 8.8
         }
     ]
 }
