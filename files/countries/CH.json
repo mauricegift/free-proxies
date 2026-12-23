@@ -1,8 +1,46 @@
 {
     "countryCode": "CH",
     "country": "Switzerland",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Switzerland",
+            "countryCode": "CH",
+            "region": "ZH",
+            "regionName": "Zurich",
+            "city": "Zurich",
+            "zip": "8000",
+            "lat": 47.3643,
+            "lon": 8.5437,
+            "timezone": "Europe/Zurich",
+            "isp": "iFog GmbH",
+            "org": "iFog GmbH",
+            "as": "AS34927 iFog GmbH",
+            "query": "193.148.250.155",
+            "type": "http",
+            "port": "8090",
+            "response_time": 0.84
+        },
+        {
+            "status": "success",
+            "country": "Switzerland",
+            "countryCode": "CH",
+            "region": "ZH",
+            "regionName": "Zurich",
+            "city": "Zurich",
+            "zip": "",
+            "lat": 47.36667,
+            "lon": 8.55,
+            "timezone": "Europe/Zurich",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (eu-central-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "16.18.22.211",
+            "type": "http",
+            "port": "7499",
+            "response_time": 2.4
+        },
         {
             "status": "success",
             "country": "Switzerland",
@@ -20,7 +58,7 @@
             "query": "16.18.22.211",
             "type": "http",
             "port": "9674",
-            "response_time": 9.02
+            "response_time": 7.62
         }
     ]
 }
