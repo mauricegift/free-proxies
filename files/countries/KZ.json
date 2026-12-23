@@ -1,8 +1,27 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "71",
+            "regionName": "Astana",
+            "city": "Astana",
+            "zip": "010000",
+            "lat": 51.1876,
+            "lon": 71.4491,
+            "timezone": "Asia/Almaty",
+            "isp": "Teraline Telecom LLP",
+            "org": "Teraline Telecom LLP",
+            "as": "AS201179 Teraline Telecom LLP",
+            "query": "109.248.131.121",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 0.79
+        },
         {
             "status": "success",
             "country": "Kazakhstan",
@@ -20,7 +39,7 @@
             "query": "95.182.107.210",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.92
+            "response_time": 1.84
         }
     ]
 }
