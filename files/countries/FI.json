@@ -1,7 +1,7 @@
 {
     "countryCode": "FI",
     "country": "Finland",
-    "count": 1,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,48 @@
             "isp": "Hetzner Online GmbH",
             "org": "HETZNER-DC",
             "as": "AS24940 Hetzner Online GmbH",
-            "query": "77.42.95.221",
-            "type": "http",
-            "port": "8889",
-            "response_time": 0.83
+            "query": "95.216.117.50",
+            "type": "socks5",
+            "port": "9050",
+            "response_time": 1.37
+        },
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Helsinki",
+            "zip": "00221",
+            "lat": 60.1719,
+            "lon": 24.9347,
+            "timezone": "Europe/Helsinki",
+            "isp": "Hetzner Online GmbH",
+            "org": "Hetzner",
+            "as": "AS24940 Hetzner Online GmbH",
+            "query": "65.21.252.66",
+            "type": "socks5",
+            "port": "10805",
+            "response_time": 2.48
+        },
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Helsinki",
+            "zip": "00221",
+            "lat": 60.1719,
+            "lon": 24.9347,
+            "timezone": "Europe/Helsinki",
+            "isp": "Hetzner Online GmbH",
+            "org": "Hetzner",
+            "as": "AS24940 Hetzner Online GmbH",
+            "query": "65.21.252.66",
+            "type": "socks5",
+            "port": "10814",
+            "response_time": 5.37
         }
     ]
 }
