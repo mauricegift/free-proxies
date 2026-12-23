@@ -1,7 +1,7 @@
 {
     "countryCode": "AU",
     "country": "Australia",
-    "count": 4,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -10,17 +10,17 @@
             "region": "NSW",
             "regionName": "New South Wales",
             "city": "Sydney",
-            "zip": "",
-            "lat": -33.86785,
-            "lon": 151.20732,
+            "zip": "2017",
+            "lat": -33.9062,
+            "lon": 151.2107,
             "timezone": "Australia/Sydney",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (ap-southeast-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "13.239.253.213",
-            "type": "http",
-            "port": "58434",
-            "response_time": 3.32
+            "isp": "Aussie Broadband",
+            "org": "Aussie Broadband Ltd",
+            "as": "AS4764 Aussie Fibre Pty Ltd",
+            "query": "159.196.163.64",
+            "type": "socks5",
+            "port": "80",
+            "response_time": 1.71
         },
         {
             "status": "success",
@@ -36,10 +36,10 @@
             "isp": "Amazon Technologies Inc.",
             "org": "AWS EC2 (ap-southeast-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "13.239.253.213",
+            "query": "3.26.199.107",
             "type": "http",
-            "port": "6364",
-            "response_time": 4.35
+            "port": "18926",
+            "response_time": 2.74
         },
         {
             "status": "success",
@@ -52,32 +52,13 @@
             "lat": -37.814,
             "lon": 144.96332,
             "timezone": "Australia/Melbourne",
-            "isp": "Amazon.com, Inc.",
+            "isp": "Amazon.com",
             "org": "AWS EC2 (ap-southeast-4)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.26.208.68",
+            "query": "16.51.5.77",
             "type": "http",
-            "port": "8479",
-            "response_time": 5.56
-        },
-        {
-            "status": "success",
-            "country": "Australia",
-            "countryCode": "AU",
-            "region": "VIC",
-            "regionName": "Victoria",
-            "city": "Melbourne",
-            "zip": "",
-            "lat": -37.814,
-            "lon": 144.96332,
-            "timezone": "Australia/Melbourne",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (ap-southeast-4)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.26.208.68",
-            "type": "http",
-            "port": "38025",
-            "response_time": 7.28
+            "port": "29168",
+            "response_time": 2.98
         }
     ]
 }
