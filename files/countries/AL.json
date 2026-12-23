@@ -1,7 +1,7 @@
 {
     "countryCode": "AL",
     "country": "Albania",
-    "count": 6,
+    "count": 7,
     "proxies": [
         {
             "status": "success",
@@ -14,13 +14,13 @@
             "lat": 41.3253,
             "lon": 19.8184,
             "timezone": "Europe/Tirane",
-            "isp": "Roland Delia trading as NEWAVE",
-            "org": "Network-Saranda",
-            "as": "AS207876 Roland Delia trading as NEWAVE",
-            "query": "192.109.217.149",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 0.56
+            "isp": "Vodafone Albania Sh.A.",
+            "org": "Vodafone RESIDENTIAL NAT",
+            "as": "AS21183 Vodafone Albania Sh.A.",
+            "query": "80.78.78.106",
+            "type": "socks4",
+            "port": "65530",
+            "response_time": 0.34
         },
         {
             "status": "success",
@@ -33,13 +33,13 @@
             "lat": 41.3253,
             "lon": 19.8184,
             "timezone": "Europe/Tirane",
-            "isp": "DUR-ISP",
+            "isp": "TEST0629",
             "org": "",
             "as": "AS42313 ONE ALBANIA SH.A.",
-            "query": "79.106.229.115",
-            "type": "http",
-            "port": "8989",
-            "response_time": 0.62
+            "query": "79.106.170.158",
+            "type": "socks4",
+            "port": "4145",
+            "response_time": 0.39
         },
         {
             "status": "success",
@@ -58,7 +58,7 @@
             "query": "37.26.86.206",
             "type": "socks4",
             "port": "4145",
-            "response_time": 1.38
+            "response_time": 0.69
         },
         {
             "status": "success",
@@ -71,13 +71,13 @@
             "lat": 41.3253,
             "lon": 19.8184,
             "timezone": "Europe/Tirane",
-            "isp": "DUR-ISP",
-            "org": "",
-            "as": "AS42313 ONE ALBANIA SH.A.",
-            "query": "79.106.229.118",
-            "type": "http",
-            "port": "8989",
-            "response_time": 3.61
+            "isp": "Vodafone Albania Sh.A.",
+            "org": "Vodafone AL class",
+            "as": "AS21183 Vodafone Albania Sh.A.",
+            "query": "46.252.38.247",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 2.42
         },
         {
             "status": "success",
@@ -96,7 +96,7 @@
             "query": "79.106.79.154",
             "type": "http",
             "port": "8989",
-            "response_time": 3.65
+            "response_time": 2.61
         },
         {
             "status": "success",
@@ -109,13 +109,32 @@
             "lat": 41.3253,
             "lon": 19.8184,
             "timezone": "Europe/Tirane",
-            "isp": "Vodafone Albania Sh.A.",
-            "org": "Vodafone Albania Sh.A",
-            "as": "AS21183 Vodafone Albania Sh.A.",
-            "query": "66.186.199.33",
+            "isp": "DUR-ISP",
+            "org": "",
+            "as": "AS42313 ONE ALBANIA SH.A.",
+            "query": "79.106.229.118",
             "type": "http",
-            "port": "8080",
-            "response_time": 5.59
+            "port": "8989",
+            "response_time": 3.2
+        },
+        {
+            "status": "success",
+            "country": "Albania",
+            "countryCode": "AL",
+            "region": "11",
+            "regionName": "Tirana",
+            "city": "Tirana",
+            "zip": "",
+            "lat": 41.3253,
+            "lon": 19.8184,
+            "timezone": "Europe/Tirane",
+            "isp": "Abissnet PPPoE",
+            "org": "",
+            "as": "AS35047 Abissnet sh.a.",
+            "query": "109.236.45.95",
+            "type": "http",
+            "port": "8989",
+            "response_time": 3.51
         }
     ]
 }
