@@ -1,7 +1,7 @@
 {
     "countryCode": "UG",
     "country": "Uganda",
-    "count": 1,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -14,13 +14,51 @@
             "lat": 0.321,
             "lon": 32.5714,
             "timezone": "Africa/Kampala",
-            "isp": "National Information Technology Authority Uganda",
+            "isp": "Uganda Telecom Ltd",
+            "org": "UGANDA-TELECOM",
+            "as": "AS21491 Uganda Telecom",
+            "query": "196.0.111.186",
+            "type": "socks4",
+            "port": "46048",
+            "response_time": 0.88
+        },
+        {
+            "status": "success",
+            "country": "Uganda",
+            "countryCode": "UG",
+            "region": "C",
+            "regionName": "Central Region",
+            "city": "Kampala",
+            "zip": "",
+            "lat": 0.321,
+            "lon": 32.5714,
+            "timezone": "Africa/Kampala",
+            "isp": "Home",
             "org": "",
-            "as": "AS327724 National Information Technology Authority Uganda",
-            "query": "154.72.202.230",
+            "as": "AS328198 Blue Crane Communications (U) Ltd",
+            "query": "160.119.151.50",
             "type": "socks5",
             "port": "1080",
             "response_time": 1.34
+        },
+        {
+            "status": "success",
+            "country": "Uganda",
+            "countryCode": "UG",
+            "region": "C",
+            "regionName": "Central Region",
+            "city": "Kampala",
+            "zip": "",
+            "lat": 0.321,
+            "lon": 32.5714,
+            "timezone": "Africa/Kampala",
+            "isp": "Research and Education Network Uganda",
+            "org": "",
+            "as": "AS327687 Research and Education Network for Uganda",
+            "query": "137.63.233.122",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.45
         }
     ]
 }
