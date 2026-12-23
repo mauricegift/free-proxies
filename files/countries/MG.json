@@ -1,7 +1,7 @@
 {
     "countryCode": "MG",
     "country": "Madagascar",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "102.18.12.102",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.44
+            "response_time": 1.45
+        },
+        {
+            "status": "success",
+            "country": "Madagascar",
+            "countryCode": "MG",
+            "region": "",
+            "regionName": "Vakinankaratra",
+            "city": "Antsirabe",
+            "zip": "",
+            "lat": -19.8659,
+            "lon": 47.0333,
+            "timezone": "Indian/Antananarivo",
+            "isp": "Telecom Malagasy",
+            "org": "Telecom Malagasy",
+            "as": "AS37054 Telecom Malagasy",
+            "query": "102.17.10.186",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.92
         }
     ]
 }
