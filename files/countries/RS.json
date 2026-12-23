@@ -1,7 +1,7 @@
 {
     "countryCode": "RS",
     "country": "Serbia",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "109.245.110.145",
             "type": "socks4",
             "port": "4145",
-            "response_time": 0.56
+            "response_time": 0.36
+        },
+        {
+            "status": "success",
+            "country": "Serbia",
+            "countryCode": "RS",
+            "region": "00",
+            "regionName": "Belgrade",
+            "city": "Belgrade",
+            "zip": "",
+            "lat": 44.8046,
+            "lon": 20.4637,
+            "timezone": "Europe/Belgrade",
+            "isp": "Akademska mreza Republike Srbije - AMRES",
+            "org": "Academic Network of Serbia",
+            "as": "AS13092 Akademska mreza Republike Srbije - AMRES",
+            "query": "147.91.83.83",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.81
         }
     ]
 }
