@@ -1,26 +1,26 @@
 {
     "countryCode": "FR",
     "country": "France",
-    "count": 3,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
             "country": "France",
             "countryCode": "FR",
-            "region": "PAC",
-            "regionName": "Provence-Alpes-C\u00f4te d'Azur",
-            "city": "Cannes",
-            "zip": "06150",
-            "lat": 43.5513,
-            "lon": 7.01275,
+            "region": "ARA",
+            "regionName": "Auvergne-Rh\u00f4ne-Alpes",
+            "city": "Saint-Etienne",
+            "zip": "42100",
+            "lat": 45.4346,
+            "lon": 4.3958,
             "timezone": "Europe/Paris",
-            "isp": "Netwo SAS",
-            "org": "Netwo",
-            "as": "AS35077 Netwo SAS",
-            "query": "166.108.136.193",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 0.2
+            "isp": "Orange",
+            "org": "",
+            "as": "AS3215 Orange S.A.",
+            "query": "90.38.232.85",
+            "type": "http",
+            "port": "8118",
+            "response_time": 0.54
         },
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "38.242.213.159",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.33
+            "response_time": 0.6
         },
         {
             "status": "success",
@@ -58,7 +58,45 @@
             "query": "37.187.109.70",
             "type": "http",
             "port": "10111",
-            "response_time": 1.92
+            "response_time": 1.74
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "IDF",
+            "regionName": "\u00cele-de-France",
+            "city": "Paris",
+            "zip": "75000",
+            "lat": 48.8575,
+            "lon": 2.35138,
+            "timezone": "Europe/Paris",
+            "isp": "High Speed For Internet Services L.L.C",
+            "org": "IPbnb LLC",
+            "as": "AS216472 High Speed For Internet Services L.L.C",
+            "query": "191.44.91.60",
+            "type": "http",
+            "port": "8080",
+            "response_time": 2.0
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Strasbourg",
+            "zip": "67000",
+            "lat": 48.5848,
+            "lon": 7.7419,
+            "timezone": "Europe/Paris",
+            "isp": "Host Europe GmbH",
+            "org": "Host Europe GmbH",
+            "as": "AS21499 Host Europe GmbH",
+            "query": "92.205.186.129",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 9.86
         }
     ]
 }
