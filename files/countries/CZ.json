@@ -1,26 +1,45 @@
 {
     "countryCode": "CZ",
     "country": "Czechia",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
             "country": "Czechia",
             "countryCode": "CZ",
-            "region": "51",
-            "regionName": "Liberec Region",
-            "city": "Jablonec nad Nisou",
-            "zip": "466 01",
-            "lat": 50.7221,
-            "lon": 15.1656,
+            "region": "32",
+            "regionName": "Plze\u0148 Region",
+            "city": "Klatovy",
+            "zip": "339 01",
+            "lat": 49.398,
+            "lon": 13.2893,
             "timezone": "Europe/Prague",
-            "isp": "smerovani Grepnet",
-            "org": "GREPA Networks s.r.o.",
-            "as": "AS44489 STARNET, s.r.o.",
-            "query": "89.239.8.172",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 0.22
+            "isp": "Airweb",
+            "org": "",
+            "as": "AS210712 ISP Alliance a.s.",
+            "query": "185.40.80.143",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 0.18
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "10",
+            "regionName": "Prague",
+            "city": "Prague",
+            "zip": "186 00",
+            "lat": 50.098,
+            "lon": 14.4503,
+            "timezone": "Europe/Prague",
+            "isp": "Telefonica O2 Czech Republic, a.s.",
+            "org": "CZ.CZNET",
+            "as": "AS5610 O2 Czech Republic, a.s.",
+            "query": "90.178.216.215",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 1.3
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "176.62.233.206",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.85
+            "response_time": 3.4
         }
     ]
 }
