@@ -1,7 +1,7 @@
 {
     "countryCode": "MM",
     "country": "Myanmar",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "136.228.160.250",
             "type": "socks4",
             "port": "5678",
-            "response_time": 1.75
+            "response_time": 5.08
+        },
+        {
+            "status": "success",
+            "country": "Myanmar",
+            "countryCode": "MM",
+            "region": "06",
+            "regionName": "Yangon",
+            "city": "Hmaw Bi",
+            "zip": "11031",
+            "lat": 16.4554,
+            "lon": 96.1254,
+            "timezone": "Asia/Yangon",
+            "isp": "FIND SOLUTION AND SERVICES CO., LTD.",
+            "org": "FIND SOLUTION AND SERVICES CO., LTD",
+            "as": "AS151802 FIND SOLUTION AND SERVICES CO., LTD.",
+            "query": "103.226.26.225",
+            "type": "http",
+            "port": "8080",
+            "response_time": 6.49
         }
     ]
 }
