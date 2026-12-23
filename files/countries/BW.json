@@ -1,7 +1,7 @@
 {
     "countryCode": "BW",
     "country": "Botswana",
-    "count": 1,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,48 @@
             "isp": "BOTSWANA FIBRE NETWORKS (Proprietary) Limited",
             "org": "BOTSWANA FIBRE NETWORKS (Proprietary) Limited",
             "as": "AS37678 BOTSWANA FIBRE NETWORKS (Proprietary) Limited",
-            "query": "129.205.197.74",
+            "query": "129.205.198.122",
             "type": "socks5",
             "port": "1080",
-            "response_time": 3.41
+            "response_time": 1.3
+        },
+        {
+            "status": "success",
+            "country": "Botswana",
+            "countryCode": "BW",
+            "region": "GA",
+            "regionName": "Gaborone",
+            "city": "Gaborone",
+            "zip": "",
+            "lat": -24.6437,
+            "lon": 25.9112,
+            "timezone": "Africa/Gaborone",
+            "isp": "VBN Services",
+            "org": "Vbn Corp",
+            "as": "AS328459 VBN Services",
+            "query": "83.143.29.161",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.34
+        },
+        {
+            "status": "success",
+            "country": "Botswana",
+            "countryCode": "BW",
+            "region": "GA",
+            "regionName": "Gaborone",
+            "city": "Gaborone",
+            "zip": "",
+            "lat": -24.6437,
+            "lon": 25.9112,
+            "timezone": "Africa/Gaborone",
+            "isp": "VBN Services",
+            "org": "Vbn Corp",
+            "as": "AS328459 VBN Services",
+            "query": "83.143.29.225",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 3.13
         }
     ]
 }
