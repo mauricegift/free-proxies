@@ -1,7 +1,7 @@
 {
     "countryCode": "NE",
     "country": "Niger",
-    "count": 4,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,10 @@
             "isp": "Space Exploration Technologies Corporation",
             "org": "SpaceX Services, Inc.",
             "as": "AS14593 Space Exploration Technologies Corporation",
-            "query": "129.222.104.24",
+            "query": "129.222.104.120",
             "type": "socks5",
             "port": "1080",
-            "response_time": 2.42
+            "response_time": 1.73
         },
         {
             "status": "success",
@@ -36,10 +36,10 @@
             "isp": "Space Exploration Technologies Corporation",
             "org": "SpaceX Services, Inc.",
             "as": "AS14593 Space Exploration Technologies Corporation",
-            "query": "129.222.104.48",
-            "type": "socks5",
+            "query": "129.222.104.221",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 2.87
+            "response_time": 2.53
         },
         {
             "status": "success",
@@ -58,26 +58,7 @@
             "query": "129.222.104.141",
             "type": "socks4",
             "port": "1080",
-            "response_time": 4.17
-        },
-        {
-            "status": "success",
-            "country": "Niger",
-            "countryCode": "NE",
-            "region": "8",
-            "regionName": "Niamey",
-            "city": "Niamey",
-            "zip": "",
-            "lat": 13.5115,
-            "lon": 2.1253,
-            "timezone": "Africa/Niamey",
-            "isp": "Space Exploration Technologies Corporation",
-            "org": "SpaceX Services, Inc.",
-            "as": "AS14593 Space Exploration Technologies Corporation",
-            "query": "129.222.104.137",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 4.33
+            "response_time": 3.01
         }
     ]
 }
