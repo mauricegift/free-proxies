@@ -1,7 +1,7 @@
 {
     "countryCode": "ES",
     "country": "Spain",
-    "count": 6,
+    "count": 7,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "51.94.221.175",
             "type": "http",
             "port": "196",
-            "response_time": 0.7
+            "response_time": 0.99
         },
         {
             "status": "success",
@@ -39,7 +39,26 @@
             "query": "35.43.85.195",
             "type": "http",
             "port": "16428",
-            "response_time": 0.71
+            "response_time": 1.12
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "MD",
+            "regionName": "Madrid",
+            "city": "Madrid",
+            "zip": "28023",
+            "lat": 40.4543,
+            "lon": -3.7857,
+            "timezone": "Europe/Madrid",
+            "isp": "Telefonica de Espana SAU",
+            "org": "RIMA (Red IP Multi Acceso)",
+            "as": "AS3352 TELEFONICA DE ESPANA S.A.U.",
+            "query": "83.56.15.57",
+            "type": "socks4",
+            "port": "5678",
+            "response_time": 1.57
         },
         {
             "status": "success",
@@ -55,10 +74,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (eu-south-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.94.221.175",
+            "query": "35.43.246.3",
             "type": "http",
-            "port": "57853",
-            "response_time": 0.71
+            "port": "20721",
+            "response_time": 2.45
         },
         {
             "status": "success",
@@ -77,7 +96,7 @@
             "query": "35.43.85.195",
             "type": "http",
             "port": "41326",
-            "response_time": 1.87
+            "response_time": 3.9
         },
         {
             "status": "success",
@@ -96,26 +115,26 @@
             "query": "35.43.246.3",
             "type": "http",
             "port": "16700",
-            "response_time": 2.87
+            "response_time": 4.63
         },
         {
             "status": "success",
             "country": "Spain",
             "countryCode": "ES",
-            "region": "AN",
-            "regionName": "Andalusia",
-            "city": "Zahara de los Atunes",
-            "zip": "11393",
-            "lat": 36.134,
-            "lon": -5.8495,
+            "region": "CT",
+            "regionName": "Catalonia",
+            "city": "Pineda de Mar",
+            "zip": "08397",
+            "lat": 41.6264,
+            "lon": 2.6894,
             "timezone": "Europe/Madrid",
-            "isp": "Nolu Network S.L.",
-            "org": "Nolu Network S.L",
-            "as": "AS206853 NOLU NETWORK S.L.",
-            "query": "185.174.80.7",
+            "isp": "UNI2-ABI",
+            "org": "",
+            "as": "AS12479 Orange Espagne SA",
+            "query": "90.161.186.147",
             "type": "http",
             "port": "3128",
-            "response_time": 4.84
+            "response_time": 5.11
         }
     ]
 }
