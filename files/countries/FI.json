@@ -1,7 +1,7 @@
 {
     "countryCode": "FI",
     "country": "Finland",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -10,17 +10,36 @@
             "region": "18",
             "regionName": "Uusimaa",
             "city": "Helsinki",
-            "zip": "00100",
+            "zip": "00221",
             "lat": 60.1719,
             "lon": 24.9347,
             "timezone": "Europe/Helsinki",
-            "isp": "Mykyta Skorobohatko",
-            "org": "Mykyta Skorobohatko",
-            "as": "AS215428 Mykyta Skorobohatko",
-            "query": "87.120.107.92",
+            "isp": "Hetzner Online GmbH",
+            "org": "HETZNER-DC",
+            "as": "AS24940 Hetzner Online GmbH",
+            "query": "77.42.95.221",
+            "type": "http",
+            "port": "8889",
+            "response_time": 1.59
+        },
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Helsinki",
+            "zip": "",
+            "lat": 60.1698,
+            "lon": 24.9383,
+            "timezone": "Europe/Helsinki",
+            "isp": "CGI GLOBAL LIMITED",
+            "org": "EGIHosting",
+            "as": "AS56971 AS56971 Cloud",
+            "query": "45.38.139.237",
             "type": "http",
             "port": "3128",
-            "response_time": 2.32
+            "response_time": 2.19
         }
     ]
 }
