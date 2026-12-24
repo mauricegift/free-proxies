@@ -1,8 +1,27 @@
 {
     "countryCode": "MY",
     "country": "Malaysia",
-    "count": 5,
+    "count": 7,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Malaysia",
+            "countryCode": "MY",
+            "region": "14",
+            "regionName": "Kuala Lumpur",
+            "city": "Kuala Lumpur",
+            "zip": "59100",
+            "lat": 3.11613,
+            "lon": 101.666,
+            "timezone": "Asia/Kuala_Lumpur",
+            "isp": "TM TECHNOLOGY SERVICES SDN BHD",
+            "org": "Streamyx",
+            "as": "AS4788 TM TECHNOLOGY SERVICES SDN. BHD.",
+            "query": "103.1.105.10",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 1.09
+        },
         {
             "status": "success",
             "country": "Malaysia",
@@ -19,27 +38,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "43.216.197.62",
             "type": "http",
-            "port": "30031",
-            "response_time": 2.4
-        },
-        {
-            "status": "success",
-            "country": "Malaysia",
-            "countryCode": "MY",
-            "region": "14",
-            "regionName": "Kuala Lumpur",
-            "city": "Ampang",
-            "zip": "68000",
-            "lat": 3.1539,
-            "lon": 101.7448,
-            "timezone": "Asia/Kuala_Lumpur",
-            "isp": "TM TECHNOLOGY SERVICES SDN BHD",
-            "org": "Unifi Home",
-            "as": "AS4788 TM TECHNOLOGY SERVICES SDN. BHD.",
-            "query": "180.73.81.70",
-            "type": "http",
-            "port": "8080",
-            "response_time": 2.53
+            "port": "7006",
+            "response_time": 2.75
         },
         {
             "status": "success",
@@ -58,7 +58,7 @@
             "query": "43.216.197.62",
             "type": "http",
             "port": "16927",
-            "response_time": 2.86
+            "response_time": 2.76
         },
         {
             "status": "success",
@@ -77,7 +77,45 @@
             "query": "175.138.75.83",
             "type": "http",
             "port": "8080",
-            "response_time": 5.7
+            "response_time": 2.97
+        },
+        {
+            "status": "success",
+            "country": "Malaysia",
+            "countryCode": "MY",
+            "region": "16",
+            "regionName": "Putrajaya",
+            "city": "Putrajaya",
+            "zip": "62584",
+            "lat": 2.94405,
+            "lon": 101.723,
+            "timezone": "Asia/Kuala_Lumpur",
+            "isp": "Extreme Broadband",
+            "org": "Extreme Broadband",
+            "as": "AS38182 Extreme Broadband - Total Broadband Experience",
+            "query": "113.23.230.90",
+            "type": "http",
+            "port": "8080",
+            "response_time": 5.11
+        },
+        {
+            "status": "success",
+            "country": "Malaysia",
+            "countryCode": "MY",
+            "region": "04",
+            "regionName": "Melaka",
+            "city": "Malacca",
+            "zip": "75000",
+            "lat": 2.2034,
+            "lon": 102.2504,
+            "timezone": "Asia/Kuala_Lumpur",
+            "isp": "TM TECHNOLOGY SERVICES SDN BHD",
+            "org": "Unifi BIZ",
+            "as": "AS4788 TM TECHNOLOGY SERVICES SDN. BHD.",
+            "query": "1.32.48.93",
+            "type": "http",
+            "port": "8081",
+            "response_time": 5.71
         },
         {
             "status": "success",
@@ -96,7 +134,7 @@
             "query": "175.142.220.61",
             "type": "http",
             "port": "8080",
-            "response_time": 6.12
+            "response_time": 7.1
         }
     ]
 }
