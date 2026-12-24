@@ -1,8 +1,27 @@
 {
     "countryCode": "CZ",
     "country": "Czechia",
-    "count": 2,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "51",
+            "regionName": "Liberec Region",
+            "city": "Jablonec nad Nisou",
+            "zip": "466 01",
+            "lat": 50.7221,
+            "lon": 15.1656,
+            "timezone": "Europe/Prague",
+            "isp": "smerovani Grepnet",
+            "org": "GREPA Networks s.r.o.",
+            "as": "AS44489 STARNET, s.r.o.",
+            "query": "89.239.8.172",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.57
+        },
         {
             "status": "success",
             "country": "Czechia",
@@ -20,26 +39,26 @@
             "query": "176.62.233.206",
             "type": "socks5",
             "port": "1080",
-            "response_time": 2.93
+            "response_time": 6.1
         },
         {
             "status": "success",
             "country": "Czechia",
             "countryCode": "CZ",
-            "region": "31",
-            "regionName": "South Bohemian Region",
-            "city": "Vesel\u00ed nad Lu\u017enic\u00ed",
-            "zip": "391 81",
-            "lat": 49.1847,
-            "lon": 14.7003,
+            "region": "42",
+            "regionName": "\u00dast\u00ed nad Labem Region",
+            "city": "Chomutov",
+            "zip": "430 04",
+            "lat": 50.4655,
+            "lon": 13.4157,
             "timezone": "Europe/Prague",
-            "isp": "SmartApe OU",
-            "org": "ESA",
-            "as": "AS62212 SmartApe OU",
-            "query": "188.127.247.152",
+            "isp": "Grape SC V",
+            "org": "GRAPESC, a.s.",
+            "as": "AS210712 ISP Alliance a.s.",
+            "query": "217.75.208.178",
             "type": "http",
-            "port": "3128",
-            "response_time": 6.41
+            "port": "8080",
+            "response_time": 6.51
         }
     ]
 }
