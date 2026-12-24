@@ -1,27 +1,8 @@
 {
     "countryCode": "FI",
     "country": "Finland",
-    "count": 3,
+    "count": 4,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Finland",
-            "countryCode": "FI",
-            "region": "18",
-            "regionName": "Uusimaa",
-            "city": "Helsinki",
-            "zip": "00221",
-            "lat": 60.1719,
-            "lon": 24.9347,
-            "timezone": "Europe/Helsinki",
-            "isp": "Hetzner Online GmbH",
-            "org": "HETZNER-DC",
-            "as": "AS24940 Hetzner Online GmbH",
-            "query": "77.42.95.221",
-            "type": "http",
-            "port": "8888",
-            "response_time": 1.87
-        },
         {
             "status": "success",
             "country": "Finland",
@@ -39,7 +20,26 @@
             "query": "65.21.252.66",
             "type": "socks5",
             "port": "10813",
-            "response_time": 2.42
+            "response_time": 1.63
+        },
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Helsinki",
+            "zip": "00221",
+            "lat": 60.1719,
+            "lon": 24.9347,
+            "timezone": "Europe/Helsinki",
+            "isp": "Hetzner Online GmbH",
+            "org": "Hetzner",
+            "as": "AS24940 Hetzner Online GmbH",
+            "query": "65.21.252.66",
+            "type": "socks5",
+            "port": "10805",
+            "response_time": 1.75
         },
         {
             "status": "success",
@@ -58,7 +58,26 @@
             "query": "65.21.252.66",
             "type": "socks5",
             "port": "10808",
-            "response_time": 4.49
+            "response_time": 2.62
+        },
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Helsinki",
+            "zip": "00221",
+            "lat": 60.1719,
+            "lon": 24.9347,
+            "timezone": "Europe/Helsinki",
+            "isp": "Hetzner Online GmbH",
+            "org": "HETZNER-DC",
+            "as": "AS24940 Hetzner Online GmbH",
+            "query": "77.42.95.221",
+            "type": "http",
+            "port": "8889",
+            "response_time": 2.79
         }
     ]
 }
