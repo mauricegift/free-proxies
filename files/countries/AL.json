@@ -1,27 +1,8 @@
 {
     "countryCode": "AL",
     "country": "Albania",
-    "count": 4,
+    "count": 5,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Albania",
-            "countryCode": "AL",
-            "region": "11",
-            "regionName": "Tirana",
-            "city": "Tirana",
-            "zip": "",
-            "lat": 41.3253,
-            "lon": 19.8184,
-            "timezone": "Europe/Tirane",
-            "isp": "Vodafone Albania Sh.A.",
-            "org": "Vodafone AL class",
-            "as": "AS21183 Vodafone Albania Sh.A.",
-            "query": "46.252.38.247",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 0.33
-        },
         {
             "status": "success",
             "country": "Albania",
@@ -39,7 +20,45 @@
             "query": "37.26.86.206",
             "type": "socks4",
             "port": "4145",
-            "response_time": 3.45
+            "response_time": 0.33
+        },
+        {
+            "status": "success",
+            "country": "Albania",
+            "countryCode": "AL",
+            "region": "11",
+            "regionName": "Tirana",
+            "city": "Tirana",
+            "zip": "",
+            "lat": 41.3253,
+            "lon": 19.8184,
+            "timezone": "Europe/Tirane",
+            "isp": "DUR-ISP",
+            "org": "",
+            "as": "AS42313 ONE ALBANIA SH.A.",
+            "query": "79.106.229.115",
+            "type": "http",
+            "port": "8989",
+            "response_time": 0.69
+        },
+        {
+            "status": "success",
+            "country": "Albania",
+            "countryCode": "AL",
+            "region": "11",
+            "regionName": "Tirana",
+            "city": "Tirana",
+            "zip": "",
+            "lat": 41.3253,
+            "lon": 19.8184,
+            "timezone": "Europe/Tirane",
+            "isp": "Vodafone Albania Sh.A.",
+            "org": "Vodafone AL class",
+            "as": "AS21183 Vodafone Albania Sh.A.",
+            "query": "46.252.38.247",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 2.91
         },
         {
             "status": "success",
@@ -55,10 +74,10 @@
             "isp": "TEST0629",
             "org": "",
             "as": "AS42313 ONE ALBANIA SH.A.",
-            "query": "79.106.165.246",
-            "type": "http",
-            "port": "8989",
-            "response_time": 5.6
+            "query": "79.106.170.158",
+            "type": "socks4",
+            "port": "4145",
+            "response_time": 3.46
         },
         {
             "status": "success",
@@ -68,16 +87,16 @@
             "regionName": "Tirana",
             "city": "Tirana",
             "zip": "",
-            "lat": 41.3253,
-            "lon": 19.8184,
+            "lat": 41.3219,
+            "lon": 19.8227,
             "timezone": "Europe/Tirane",
-            "isp": "ONE ALBANIA SH.A.",
+            "isp": "ATU",
             "org": "",
-            "as": "AS42313 ONE ALBANIA SH.A.",
-            "query": "79.106.231.17",
+            "as": "AS198279 Albanian Telecommunications Union SH. P.K.",
+            "query": "185.89.156.2",
             "type": "http",
-            "port": "8080",
-            "response_time": 5.83
+            "port": "44224",
+            "response_time": 7.91
         }
     ]
 }
