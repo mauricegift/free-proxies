@@ -1,8 +1,27 @@
 {
     "countryCode": "MW",
     "country": "Malawi",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Malawi",
+            "countryCode": "MW",
+            "region": "C",
+            "regionName": "Central Region",
+            "city": "Lilongwe",
+            "zip": "",
+            "lat": -13.9626,
+            "lon": 33.7741,
+            "timezone": "Africa/Blantyre",
+            "isp": "Space Exploration Technologies Corporation",
+            "org": "SpaceX Starlink",
+            "as": "AS14593 Space Exploration Technologies Corporation",
+            "query": "216.234.216.39",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.57
+        },
         {
             "status": "success",
             "country": "Malawi",
@@ -20,7 +39,26 @@
             "query": "216.234.216.76",
             "type": "socks5",
             "port": "1080",
-            "response_time": 3.76
+            "response_time": 4.16
+        },
+        {
+            "status": "success",
+            "country": "Malawi",
+            "countryCode": "MW",
+            "region": "S",
+            "regionName": "Southern Region",
+            "city": "Blantyre",
+            "zip": "312224",
+            "lat": -15.7858,
+            "lon": 35.0072,
+            "timezone": "Africa/Blantyre",
+            "isp": "TNM Enterprise2",
+            "org": "",
+            "as": "AS36913 TELEKOM NETWORKS MALAWI LTD",
+            "query": "41.222.187.181",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 4.18
         }
     ]
 }
