@@ -1,26 +1,26 @@
 {
     "countryCode": "IL",
     "country": "Israel",
-    "count": 3,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "Israel",
             "countryCode": "IL",
-            "region": "",
-            "regionName": "Judea and Samaria Area",
-            "city": "Giv'on HaHadasha",
+            "region": "TA",
+            "regionName": "Tel Aviv",
+            "city": "Tel Aviv",
             "zip": "",
-            "lat": 31.9038,
-            "lon": 35.2034,
-            "timezone": "Asia/Hebron",
-            "isp": "BNET network",
-            "org": "",
-            "as": "AS47253 BCI Telecommunication & Advanced Technology Company",
-            "query": "93.184.8.22",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 3.73
+            "lat": 32.08088,
+            "lon": 34.78057,
+            "timezone": "Asia/Jerusalem",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (il-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "51.17.99.135",
+            "type": "http",
+            "port": "45323",
+            "response_time": 12.81
         },
         {
             "status": "success",
@@ -36,29 +36,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (il-central-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.85.44.162",
+            "query": "51.17.99.116",
             "type": "http",
-            "port": "35809",
-            "response_time": 6.72
-        },
-        {
-            "status": "success",
-            "country": "Israel",
-            "countryCode": "IL",
-            "region": "TA",
-            "regionName": "Tel Aviv",
-            "city": "Tel Aviv",
-            "zip": "",
-            "lat": 32.08088,
-            "lon": 34.78057,
-            "timezone": "Asia/Jerusalem",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (il-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.85.44.162",
-            "type": "http",
-            "port": "50887",
-            "response_time": 9.55
+            "port": "35817",
+            "response_time": 18.38
         }
     ]
 }
