@@ -1,7 +1,7 @@
 {
     "countryCode": "TZ",
     "country": "Tanzania",
-    "count": 4,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,29 @@
             "isp": "Computer Sales & Services, single-ip-customers",
             "org": "Computer Sales & Services",
             "as": "AS327792 Computer Sales & Services",
-            "query": "165.16.192.65",
+            "query": "165.16.192.85",
             "type": "socks4",
             "port": "1080",
-            "response_time": 0.76
+            "response_time": 2.87
+        },
+        {
+            "status": "success",
+            "country": "Tanzania",
+            "countryCode": "TZ",
+            "region": "02",
+            "regionName": "Dar es Salaam Region",
+            "city": "Dar es Salaam",
+            "zip": "",
+            "lat": -6.82349,
+            "lon": 39.2695,
+            "timezone": "Africa/Dar_es_Salaam",
+            "isp": "Computer Sales & Services, single-ip-customers",
+            "org": "Computer Sales & Services",
+            "as": "AS327792 Computer Sales & Services",
+            "query": "165.16.192.45",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 3.93
         },
         {
             "status": "success",
@@ -39,26 +58,7 @@
             "query": "165.16.192.202",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.29
-        },
-        {
-            "status": "success",
-            "country": "Tanzania",
-            "countryCode": "TZ",
-            "region": "02",
-            "regionName": "Dar es Salaam Region",
-            "city": "Dar es Salaam",
-            "zip": "",
-            "lat": -6.82349,
-            "lon": 39.2695,
-            "timezone": "Africa/Dar_es_Salaam",
-            "isp": "Computer Sales & Services, single-ip-customers",
-            "org": "Computer Sales & Services",
-            "as": "AS327792 Computer Sales & Services",
-            "query": "165.16.192.57",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 3.06
+            "response_time": 6.2
         },
         {
             "status": "success",
@@ -72,12 +72,31 @@
             "lon": 36.686,
             "timezone": "Africa/Dar_es_Salaam",
             "isp": "Habari Node Ltd",
-            "org": "Habari Clocktower",
+            "org": "Habari Bushlink",
             "as": "AS36909 Habari Node Public Limited",
-            "query": "41.220.131.48",
+            "query": "41.220.135.11",
+            "type": "http",
+            "port": "8080",
+            "response_time": 8.32
+        },
+        {
+            "status": "success",
+            "country": "Tanzania",
+            "countryCode": "TZ",
+            "region": "09",
+            "regionName": "Kilimanjaro",
+            "city": "Moshi",
+            "zip": "",
+            "lat": -3.35,
+            "lon": 37.3333,
+            "timezone": "Africa/Dar_es_Salaam",
+            "isp": "Habari Node Public Limited",
+            "org": "Habari KiliWireless",
+            "as": "AS36909 Habari Node Public Limited",
+            "query": "41.78.170.178",
             "type": "http",
             "port": "8040",
-            "response_time": 4.11
+            "response_time": 9.5
         }
     ]
 }
