@@ -1,7 +1,7 @@
 {
     "countryCode": "GB",
     "country": "United Kingdom",
-    "count": 6,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "18.175.170.244",
             "type": "http",
             "port": "53508",
-            "response_time": 1.66
+            "response_time": 2.95
         },
         {
             "status": "success",
@@ -39,26 +39,7 @@
             "query": "18.175.170.244",
             "type": "http",
             "port": "37737",
-            "response_time": 2.02
-        },
-        {
-            "status": "success",
-            "country": "United Kingdom",
-            "countryCode": "GB",
-            "region": "ENG",
-            "regionName": "England",
-            "city": "Maidenhead",
-            "zip": "SL6",
-            "lat": 51.5226,
-            "lon": -0.724308,
-            "timezone": "Europe/London",
-            "isp": "Iomart Cloud Services Limited",
-            "org": "Iomart Cloud Services Limited",
-            "as": "AS20860 IOMART CLOUD SERVICES LIMITED",
-            "query": "81.168.119.85",
-            "type": "http",
-            "port": "5443",
-            "response_time": 2.18
+            "response_time": 4.89
         },
         {
             "status": "success",
@@ -67,55 +48,17 @@
             "region": "ENG",
             "regionName": "England",
             "city": "London",
-            "zip": "",
-            "lat": 51.5123,
-            "lon": -0.0909,
+            "zip": "SL1",
+            "lat": 51.5177,
+            "lon": -0.6215,
             "timezone": "Europe/London",
-            "isp": "Google LLC",
-            "org": "Google Cloud (europe-west2)",
-            "as": "AS396982 Google LLC",
-            "query": "34.105.252.3",
+            "isp": "Oracle Corporation",
+            "org": "Oracle Cloud Infrastructure (uk-london-1)",
+            "as": "AS31898 Oracle Corporation",
+            "query": "132.145.50.180",
             "type": "http",
-            "port": "3128",
-            "response_time": 2.7
-        },
-        {
-            "status": "success",
-            "country": "United Kingdom",
-            "countryCode": "GB",
-            "region": "ENG",
-            "regionName": "England",
-            "city": "Maidenhead",
-            "zip": "SL6",
-            "lat": 51.5226,
-            "lon": -0.724308,
-            "timezone": "Europe/London",
-            "isp": "Iomart Cloud Services Limited",
-            "org": "Iomart Cloud Services Limited",
-            "as": "AS20860 IOMART CLOUD SERVICES LIMITED",
-            "query": "81.168.119.85",
-            "type": "socks5",
-            "port": "443",
-            "response_time": 4.17
-        },
-        {
-            "status": "success",
-            "country": "United Kingdom",
-            "countryCode": "GB",
-            "region": "LND",
-            "regionName": "England",
-            "city": "London",
-            "zip": "",
-            "lat": 51.50853,
-            "lon": -0.12574,
-            "timezone": "Europe/London",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (eu-west-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "18.170.45.5",
-            "type": "http",
-            "port": "49666",
-            "response_time": 9.95
+            "port": "80",
+            "response_time": 7.77
         }
     ]
 }
