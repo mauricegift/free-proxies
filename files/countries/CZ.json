@@ -1,8 +1,27 @@
 {
     "countryCode": "CZ",
     "country": "Czechia",
-    "count": 4,
+    "count": 5,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "52",
+            "regionName": "Hradec Kr\u00e1lov\u00e9 Region",
+            "city": "L\u00e1zn\u011b B\u011blohrad",
+            "zip": "507 81",
+            "lat": 50.426,
+            "lon": 15.5828,
+            "timezone": "Europe/Prague",
+            "isp": "Edera Group a.s.",
+            "org": "CEZNET s.r.o",
+            "as": "AS42306 EDERA Group",
+            "query": "37.44.209.68",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.27
+        },
         {
             "status": "success",
             "country": "Czechia",
@@ -20,26 +39,7 @@
             "query": "176.62.233.206",
             "type": "socks5",
             "port": "1080",
-            "response_time": 2.87
-        },
-        {
-            "status": "success",
-            "country": "Czechia",
-            "countryCode": "CZ",
-            "region": "31",
-            "regionName": "South Bohemian Region",
-            "city": "Vesel\u00ed nad Lu\u017enic\u00ed",
-            "zip": "391 81",
-            "lat": 49.1847,
-            "lon": 14.7003,
-            "timezone": "Europe/Prague",
-            "isp": "SmartApe OU",
-            "org": "ESA",
-            "as": "AS62212 SmartApe OU",
-            "query": "188.127.247.152",
-            "type": "http",
-            "port": "3128",
-            "response_time": 2.96
+            "response_time": 2.14
         },
         {
             "status": "success",
@@ -58,7 +58,26 @@
             "query": "90.178.216.215",
             "type": "socks4",
             "port": "4153",
-            "response_time": 3.34
+            "response_time": 2.83
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "20",
+            "regionName": "Central Bohemia",
+            "city": "P\u0159\u00edbram",
+            "zip": "261 01",
+            "lat": 49.6987,
+            "lon": 14.1948,
+            "timezone": "Europe/Prague",
+            "isp": "IP4ISP z.s.p.o",
+            "org": "LuckyNet s.r.o.",
+            "as": "AS49985 IP4ISP z.s.p.o",
+            "query": "176.62.237.51",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.95
         },
         {
             "status": "success",
@@ -77,7 +96,7 @@
             "query": "77.240.102.149",
             "type": "http",
             "port": "800",
-            "response_time": 6.99
+            "response_time": 9.29
         }
     ]
 }
