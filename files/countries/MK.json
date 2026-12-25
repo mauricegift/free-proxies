@@ -1,46 +1,8 @@
 {
     "countryCode": "MK",
     "country": "North Macedonia",
-    "count": 3,
+    "count": 2,
     "proxies": [
-        {
-            "status": "success",
-            "country": "North Macedonia",
-            "countryCode": "MK",
-            "region": "",
-            "regionName": "Grad Skopje",
-            "city": "Skopje",
-            "zip": "1000",
-            "lat": 42.0022,
-            "lon": 21.4199,
-            "timezone": "Europe/Skopje",
-            "isp": "MTNET",
-            "org": "",
-            "as": "AS6821 Makedonski Telekom AD-Skopje",
-            "query": "62.162.215.250",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 0.44
-        },
-        {
-            "status": "success",
-            "country": "North Macedonia",
-            "countryCode": "MK",
-            "region": "410",
-            "regionName": "Strumica",
-            "city": "Strumica",
-            "zip": "2400",
-            "lat": 41.4415,
-            "lon": 22.6522,
-            "timezone": "Europe/Skopje",
-            "isp": "Makedonski Telekom AD-Skopje",
-            "org": "MTNET",
-            "as": "AS6821 Makedonski Telekom AD-Skopje",
-            "query": "62.162.199.120",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 0.82
-        },
         {
             "status": "success",
             "country": "North Macedonia",
@@ -58,7 +20,26 @@
             "query": "62.162.197.140",
             "type": "socks5",
             "port": "1080",
-            "response_time": 2.62
+            "response_time": 0.44
+        },
+        {
+            "status": "success",
+            "country": "North Macedonia",
+            "countryCode": "MK",
+            "region": "410",
+            "regionName": "Strumica",
+            "city": "Strumica",
+            "zip": "2400",
+            "lat": 41.4415,
+            "lon": 22.6522,
+            "timezone": "Europe/Skopje",
+            "isp": "MTNET",
+            "org": "",
+            "as": "AS6821 Makedonski Telekom AD-Skopje",
+            "query": "62.162.71.220",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.59
         }
     ]
 }
