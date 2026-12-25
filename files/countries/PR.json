@@ -1,8 +1,27 @@
 {
     "countryCode": "PR",
     "country": "Puerto Rico",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Puerto Rico",
+            "countryCode": "PR",
+            "region": "",
+            "regionName": "San Juan",
+            "city": "San Juan",
+            "zip": "00928",
+            "lat": 18.4,
+            "lon": -66.05,
+            "timezone": "America/Puerto_Rico",
+            "isp": "Natural G.C. Inc.",
+            "org": "Natural G.C. Inc",
+            "as": "AS396899 Natural G.C. Inc.",
+            "query": "172.99.187.33",
+            "type": "socks4",
+            "port": "4145",
+            "response_time": 1.62
+        },
         {
             "status": "success",
             "country": "Puerto Rico",
@@ -20,7 +39,26 @@
             "query": "192.92.193.18",
             "type": "http",
             "port": "999",
-            "response_time": 10.99
+            "response_time": 6.26
+        },
+        {
+            "status": "success",
+            "country": "Puerto Rico",
+            "countryCode": "PR",
+            "region": "",
+            "regionName": "Guaynabo",
+            "city": "Guaynabo",
+            "zip": "00968",
+            "lat": 18.416,
+            "lon": -66.107,
+            "timezone": "America/Puerto_Rico",
+            "isp": "OSNET Wireless",
+            "org": "FiberX",
+            "as": "AS21559 OSNET",
+            "query": "104.238.232.210",
+            "type": "http",
+            "port": "999",
+            "response_time": 10.6
         }
     ]
 }
