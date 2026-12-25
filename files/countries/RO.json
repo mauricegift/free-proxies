@@ -1,26 +1,45 @@
 {
     "countryCode": "RO",
     "country": "Romania",
-    "count": 2,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
             "country": "Romania",
             "countryCode": "RO",
-            "region": "CT",
-            "regionName": "Constan\u021ba County",
-            "city": "N\u0103vodari",
-            "zip": "905700",
-            "lat": 44.3192,
-            "lon": 28.5956,
+            "region": "CV",
+            "regionName": "Covasna County",
+            "city": "Sfantu Gheorghe",
+            "zip": "520008",
+            "lat": 45.8647,
+            "lon": 25.7862,
             "timezone": "Europe/Bucharest",
-            "isp": "Orasul Navodari - Primarie",
-            "org": "",
-            "as": "AS39347 STYLISH BY A&L SRL",
-            "query": "89.33.93.134",
-            "type": "http",
-            "port": "20000",
-            "response_time": 2.37
+            "isp": "Alter-NET SRL",
+            "org": "Alter-NET SRL",
+            "as": "AS39531 Alter-NET SRL",
+            "query": "194.50.50.100",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 0.31
+        },
+        {
+            "status": "success",
+            "country": "Romania",
+            "countryCode": "RO",
+            "region": "MS",
+            "regionName": "Mure\u0219 County",
+            "city": "T\u00e2rgu Mure\u015f",
+            "zip": "540027",
+            "lat": 46.5428,
+            "lon": 24.5692,
+            "timezone": "Europe/Bucharest",
+            "isp": "RCS & RDS",
+            "org": "RCS & RDS Business",
+            "as": "AS8708 RCS & RDS",
+            "query": "81.18.90.43",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 0.47
         },
         {
             "status": "success",
@@ -39,7 +58,26 @@
             "query": "31.14.20.246",
             "type": "socks5",
             "port": "1080",
-            "response_time": 5.72
+            "response_time": 0.91
+        },
+        {
+            "status": "success",
+            "country": "Romania",
+            "countryCode": "RO",
+            "region": "CT",
+            "regionName": "Constan\u021ba County",
+            "city": "N\u0103vodari",
+            "zip": "905700",
+            "lat": 44.3192,
+            "lon": 28.5956,
+            "timezone": "Europe/Bucharest",
+            "isp": "Orasul Navodari - Primarie",
+            "org": "",
+            "as": "AS39347 STYLISH BY A&L SRL",
+            "query": "89.33.93.134",
+            "type": "socks5",
+            "port": "30000",
+            "response_time": 1.99
         }
     ]
 }
