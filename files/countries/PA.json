@@ -1,7 +1,7 @@
 {
     "countryCode": "PA",
     "country": "Panama",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,29 @@
             "isp": "Cable Onda",
             "org": "Cable Onda",
             "as": "AS18809 Cable Onda",
-            "query": "186.188.185.202",
+            "query": "190.218.74.74",
             "type": "socks5",
             "port": "1080",
-            "response_time": 6.52
+            "response_time": 4.72
+        },
+        {
+            "status": "success",
+            "country": "Panama",
+            "countryCode": "PA",
+            "region": "8",
+            "regionName": "Provincia de Panam\u00e1",
+            "city": "Panama City",
+            "zip": "",
+            "lat": 9.01298,
+            "lon": -79.5118,
+            "timezone": "America/Panama",
+            "isp": "Cable Onda",
+            "org": "Cable Onda",
+            "as": "AS18809 Cable Onda",
+            "query": "200.108.50.254",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 6.38
         }
     ]
 }
