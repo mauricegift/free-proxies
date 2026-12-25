@@ -1,8 +1,27 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "43",
+            "regionName": "Kyzylorda",
+            "city": "Kyzylorda",
+            "zip": "",
+            "lat": 44.8496,
+            "lon": 65.5155,
+            "timezone": "Asia/Qyzylorda",
+            "isp": "JSC Kazakhtelecom",
+            "org": "Kgushkolaimsatpaeva",
+            "as": "AS9198 JSC Kazakhtelecom",
+            "query": "31.169.30.214",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.34
+        },
         {
             "status": "success",
             "country": "Kazakhstan",
@@ -10,17 +29,17 @@
             "region": "75",
             "regionName": "Almaty",
             "city": "Almaty",
-            "zip": "050000",
-            "lat": 43.2511,
-            "lon": 76.9447,
+            "zip": "",
+            "lat": 43.2525,
+            "lon": 76.9115,
             "timezone": "Asia/Almaty",
-            "isp": "JSC Kazakhtelecom",
-            "org": "JSC Kazakhtelecom",
-            "as": "AS50482 JSC Kazakhtelecom",
-            "query": "212.154.248.46",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 0.98
+            "isp": "Newserverlife LLC",
+            "org": "3HCLoud LLC",
+            "as": "AS49791 Newserverlife LLC",
+            "query": "91.224.74.107",
+            "type": "http",
+            "port": "3128",
+            "response_time": 3.03
         }
     ]
 }
