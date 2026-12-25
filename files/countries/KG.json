@@ -1,7 +1,7 @@
 {
     "countryCode": "KG",
     "country": "Kyrgyzstan",
-    "count": 6,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -14,13 +14,13 @@
             "lat": 42.8696,
             "lon": 74.5932,
             "timezone": "Asia/Bishkek",
-            "isp": "AKNET Ltd.",
-            "org": "AkNet",
-            "as": "AS12764 AKNET Ltd.",
-            "query": "212.112.113.99",
+            "isp": "OJSC Kyrgyztelecom",
+            "org": "",
+            "as": "AS12997 OJSC Kyrgyztelecom",
+            "query": "85.113.29.186",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.08
+            "response_time": 1.21
         },
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "92.62.74.75",
             "type": "socks4",
             "port": "1080",
-            "response_time": 3.19
+            "response_time": 2.35
         },
         {
             "status": "success",
@@ -55,48 +55,10 @@
             "isp": "AKNET Ltd.",
             "org": "AkNet",
             "as": "AS12764 AKNET Ltd.",
-            "query": "212.112.98.72",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 3.41
-        },
-        {
-            "status": "success",
-            "country": "Kyrgyzstan",
-            "countryCode": "KG",
-            "region": "GB",
-            "regionName": "Bishkek",
-            "city": "Bishkek",
-            "zip": "",
-            "lat": 42.8696,
-            "lon": 74.5932,
-            "timezone": "Asia/Bishkek",
-            "isp": "AKNET Ltd.",
-            "org": "AKNET Ltd.",
-            "as": "AS12764 AKNET Ltd.",
-            "query": "213.109.69.84",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 3.71
-        },
-        {
-            "status": "success",
-            "country": "Kyrgyzstan",
-            "countryCode": "KG",
-            "region": "GB",
-            "regionName": "Bishkek",
-            "city": "Bishkek",
-            "zip": "",
-            "lat": 42.8696,
-            "lon": 74.5932,
-            "timezone": "Asia/Bishkek",
-            "isp": "AKNET Ltd.",
-            "org": "AkNet",
-            "as": "AS12764 AKNET Ltd.",
-            "query": "212.112.98.248",
+            "query": "212.112.106.210",
             "type": "socks4",
             "port": "1080",
-            "response_time": 3.85
+            "response_time": 3.1
         },
         {
             "status": "success",
@@ -109,13 +71,32 @@
             "lat": 42.8696,
             "lon": 74.5932,
             "timezone": "Asia/Bishkek",
-            "isp": "Saimanet Telecomunications CJSC",
-            "org": "Saimanet",
-            "as": "AS29061 CJSC SAIMA TELECOM",
-            "query": "92.62.73.8",
+            "isp": "AKNET Ltd.",
+            "org": "AkNet",
+            "as": "AS12764 AKNET Ltd.",
+            "query": "212.112.113.99",
             "type": "socks5",
             "port": "1080",
-            "response_time": 4.4
+            "response_time": 3.15
+        },
+        {
+            "status": "success",
+            "country": "Kyrgyzstan",
+            "countryCode": "KG",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
+            "zip": "",
+            "lat": 42.8696,
+            "lon": 74.5932,
+            "timezone": "Asia/Bishkek",
+            "isp": "KRENA - Kyrgyz research and education network association",
+            "org": "KRENA Project",
+            "as": "AS197119 KRENA - Kyrgyz research and education network association",
+            "query": "178.217.168.164",
+            "type": "http",
+            "port": "55443",
+            "response_time": 6.61
         }
     ]
 }
