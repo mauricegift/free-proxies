@@ -1,8 +1,46 @@
 {
     "countryCode": "GB",
     "country": "United Kingdom",
-    "count": 2,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "United Kingdom",
+            "countryCode": "GB",
+            "region": "ENG",
+            "regionName": "England",
+            "city": "Maidenhead",
+            "zip": "SL6",
+            "lat": 51.5226,
+            "lon": -0.724308,
+            "timezone": "Europe/London",
+            "isp": "Iomart Cloud Services Limited",
+            "org": "Iomart Cloud Services Limited",
+            "as": "AS20860 IOMART CLOUD SERVICES LIMITED",
+            "query": "81.168.119.85",
+            "type": "http",
+            "port": "443",
+            "response_time": 2.05
+        },
+        {
+            "status": "success",
+            "country": "United Kingdom",
+            "countryCode": "GB",
+            "region": "ENG",
+            "regionName": "England",
+            "city": "Maidenhead",
+            "zip": "SL6",
+            "lat": 51.5226,
+            "lon": -0.724308,
+            "timezone": "Europe/London",
+            "isp": "Iomart Cloud Services Limited",
+            "org": "Iomart Cloud Services Limited",
+            "as": "AS20860 IOMART CLOUD SERVICES LIMITED",
+            "query": "81.168.119.85",
+            "type": "socks4",
+            "port": "443",
+            "response_time": 2.05
+        },
         {
             "status": "success",
             "country": "United Kingdom",
@@ -20,26 +58,7 @@
             "query": "34.105.252.3",
             "type": "http",
             "port": "3128",
-            "response_time": 3.11
-        },
-        {
-            "status": "success",
-            "country": "United Kingdom",
-            "countryCode": "GB",
-            "region": "LND",
-            "regionName": "England",
-            "city": "London",
-            "zip": "",
-            "lat": 51.50853,
-            "lon": -0.12574,
-            "timezone": "Europe/London",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (eu-west-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "18.175.170.244",
-            "type": "http",
-            "port": "28975",
-            "response_time": 8.31
+            "response_time": 4.4
         }
     ]
 }
