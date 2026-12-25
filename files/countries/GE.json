@@ -1,7 +1,7 @@
 {
     "countryCode": "GE",
     "country": "Georgia",
-    "count": 3,
+    "count": 6,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "85.117.32.166",
             "type": "socks4",
             "port": "4153",
-            "response_time": 0.61
+            "response_time": 0.57
         },
         {
             "status": "success",
@@ -36,10 +36,10 @@
             "isp": "LLC Ordunet",
             "org": "Ordunet Corporate",
             "as": "AS203136 LLC Ordunet",
-            "query": "185.143.176.162",
-            "type": "socks5",
+            "query": "185.143.176.180",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 0.99
+            "response_time": 0.75
         },
         {
             "status": "success",
@@ -52,13 +52,70 @@
             "lat": 41.6959,
             "lon": 44.832,
             "timezone": "Asia/Tbilisi",
-            "isp": "Multisoft LLC",
-            "org": "Multisoft",
-            "as": "AS209012 MULTISOFT LLC",
-            "query": "2.57.218.131",
+            "isp": "JSC \"Silknet\"",
+            "org": "JSC \"Silknet\"",
+            "as": "AS35805 JSC \"Silknet\"",
+            "query": "149.3.104.46",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.55
+        },
+        {
+            "status": "success",
+            "country": "Georgia",
+            "countryCode": "GE",
+            "region": "TB",
+            "regionName": "Tbilisi",
+            "city": "Tbilisi",
+            "zip": "",
+            "lat": 41.6959,
+            "lon": 44.832,
+            "timezone": "Asia/Tbilisi",
+            "isp": "JSC \"Silknet\"",
+            "org": "Silknet Gpon",
+            "as": "AS35805 JSC \"Silknet\"",
+            "query": "31.146.32.94",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.66
+        },
+        {
+            "status": "success",
+            "country": "Georgia",
+            "countryCode": "GE",
+            "region": "TB",
+            "regionName": "Tbilisi",
+            "city": "Tbilisi",
+            "zip": "",
+            "lat": 41.6959,
+            "lon": 44.832,
+            "timezone": "Asia/Tbilisi",
+            "isp": "Caucasus Online Ltd.",
+            "org": "Caucasus",
+            "as": "AS20771 Caucasus Online Ltd.",
+            "query": "85.117.61.120",
             "type": "http",
             "port": "8080",
-            "response_time": 6.62
+            "response_time": 3.71
+        },
+        {
+            "status": "success",
+            "country": "Georgia",
+            "countryCode": "GE",
+            "region": "TB",
+            "regionName": "Tbilisi",
+            "city": "Tbilisi",
+            "zip": "",
+            "lat": 41.6959,
+            "lon": 44.832,
+            "timezone": "Asia/Tbilisi",
+            "isp": "Caucasus Online Ltd.",
+            "org": "Caucasus",
+            "as": "AS20771 Caucasus Online Ltd.",
+            "query": "85.117.56.29",
+            "type": "http",
+            "port": "8080",
+            "response_time": 10.88
         }
     ]
 }
