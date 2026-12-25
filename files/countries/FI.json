@@ -1,7 +1,7 @@
 {
     "countryCode": "FI",
     "country": "Finland",
-    "count": 2,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "65.109.189.103",
             "type": "http",
             "port": "443",
-            "response_time": 3.36
+            "response_time": 0.6
+        },
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Helsinki",
+            "zip": "00221",
+            "lat": 60.1719,
+            "lon": 24.9347,
+            "timezone": "Europe/Helsinki",
+            "isp": "Ihor Hosting LTD",
+            "org": "POWER-SERVERS-ROLE-ORG",
+            "as": "AS207569 IHOR HOSTING LTD",
+            "query": "157.228.143.68",
+            "type": "http",
+            "port": "8080",
+            "response_time": 2.62
         },
         {
             "status": "success",
@@ -34,12 +53,31 @@
             "lon": 24.9347,
             "timezone": "Europe/Helsinki",
             "isp": "Hetzner Online GmbH",
-            "org": "Hetzner Online GmbH",
+            "org": "HETZNER-DC",
             "as": "AS24940 Hetzner Online GmbH",
-            "query": "65.109.189.103",
-            "type": "socks5",
-            "port": "443",
-            "response_time": 3.36
+            "query": "77.42.95.221",
+            "type": "http",
+            "port": "8889",
+            "response_time": 3.12
+        },
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Helsinki",
+            "zip": "00121",
+            "lat": 60.1699,
+            "lon": 24.9384,
+            "timezone": "Europe/Helsinki",
+            "isp": "Hetzner Online GmbH",
+            "org": "HETZNER-DC",
+            "as": "AS24940 Hetzner Online GmbH",
+            "query": "204.168.225.55",
+            "type": "http",
+            "port": "8888",
+            "response_time": 3.33
         }
     ]
 }
