@@ -1,26 +1,45 @@
 {
     "countryCode": "GB",
     "country": "United Kingdom",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "United Kingdom",
             "countryCode": "GB",
-            "region": "LND",
+            "region": "ENG",
             "regionName": "England",
             "city": "London",
             "zip": "",
-            "lat": 51.50853,
-            "lon": -0.12574,
+            "lat": 51.5123,
+            "lon": -0.0909,
             "timezone": "Europe/London",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (eu-west-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "18.175.170.244",
+            "isp": "Google LLC",
+            "org": "Google Cloud (europe-west2)",
+            "as": "AS396982 Google LLC",
+            "query": "34.105.252.3",
             "type": "http",
-            "port": "53508",
-            "response_time": 13.61
+            "port": "3128",
+            "response_time": 2.22
+        },
+        {
+            "status": "success",
+            "country": "United Kingdom",
+            "countryCode": "GB",
+            "region": "ENG",
+            "regionName": "England",
+            "city": "London",
+            "zip": "SL1",
+            "lat": 51.5177,
+            "lon": -0.6215,
+            "timezone": "Europe/London",
+            "isp": "Oracle Corporation",
+            "org": "Oracle Cloud Infrastructure (uk-london-1)",
+            "as": "AS31898 Oracle Corporation",
+            "query": "141.147.109.224",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.85
         }
     ]
 }
