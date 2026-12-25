@@ -1,8 +1,27 @@
 {
     "countryCode": "LB",
     "country": "Lebanon",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Lebanon",
+            "countryCode": "LB",
+            "region": "AS",
+            "regionName": "North Lebanon",
+            "city": "Tripoli",
+            "zip": "",
+            "lat": 34.4335,
+            "lon": 35.8442,
+            "timezone": "Asia/Beirut",
+            "isp": "Bitar NET Sarl",
+            "org": "Bitar NET Sarl",
+            "as": "AS50500 BITAR NET SARL",
+            "query": "185.114.89.74",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 0.47
+        },
         {
             "status": "success",
             "country": "Lebanon",
@@ -17,10 +36,10 @@
             "isp": "NET 360 S.A.R.L",
             "org": "",
             "as": "AS42183 NET 360 S.A.R.L",
-            "query": "185.82.99.101",
+            "query": "185.82.99.204",
             "type": "http",
             "port": "92",
-            "response_time": 7.39
+            "response_time": 5.77
         }
     ]
 }
