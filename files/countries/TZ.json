@@ -1,8 +1,27 @@
 {
     "countryCode": "TZ",
     "country": "Tanzania",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Tanzania",
+            "countryCode": "TZ",
+            "region": "02",
+            "regionName": "Dar es Salaam Region",
+            "city": "Dar es Salaam",
+            "zip": "",
+            "lat": -6.827,
+            "lon": 39.2675,
+            "timezone": "Africa/Dar_es_Salaam",
+            "isp": "Airtel TZ",
+            "org": "",
+            "as": "AS37133 Airtel Tanzania",
+            "query": "41.75.211.54",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.31
+        },
         {
             "status": "success",
             "country": "Tanzania",
@@ -17,10 +36,10 @@
             "isp": "Computer Sales & Services, single-ip-customers",
             "org": "Computer Sales & Services",
             "as": "AS327792 Computer Sales & Services",
-            "query": "165.16.192.202",
+            "query": "165.16.192.45",
             "type": "socks4",
             "port": "1080",
-            "response_time": 4.0
+            "response_time": 2.69
         }
     ]
 }
