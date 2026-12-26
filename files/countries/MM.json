@@ -1,8 +1,27 @@
 {
     "countryCode": "MM",
     "country": "Myanmar",
-    "count": 3,
+    "count": 5,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Myanmar",
+            "countryCode": "MM",
+            "region": "06",
+            "regionName": "Yangon",
+            "city": "Yangon",
+            "zip": "11051",
+            "lat": 16.7964,
+            "lon": 96.1667,
+            "timezone": "Asia/Yangon",
+            "isp": "Next Tier Trading Company Limited",
+            "org": "Global Technology Co., Ltd",
+            "as": "AS136975 Global Technology",
+            "query": "154.18.220.190",
+            "type": "socks4",
+            "port": "5678",
+            "response_time": 1.34
+        },
         {
             "status": "success",
             "country": "Myanmar",
@@ -14,13 +33,13 @@
             "lat": 16.7964,
             "lon": 96.1667,
             "timezone": "Asia/Yangon",
-            "isp": "Global technology",
+            "isp": "Myanma Post & Telecommunication",
             "org": "",
-            "as": "AS133524 Global Technology Co., Ltd.",
-            "query": "103.233.207.34",
+            "as": "AS9988 Myanma Posts and Telecommunications",
+            "query": "136.228.160.250",
             "type": "http",
             "port": "8080",
-            "response_time": 2.98
+            "response_time": 3.92
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "103.153.202.201",
             "type": "http",
             "port": "8181",
-            "response_time": 6.7
+            "response_time": 4.68
         },
         {
             "status": "success",
@@ -55,10 +74,29 @@
             "isp": "FIND SOLUTION AND SERVICES CO., LTD.",
             "org": "FIND SOLUTION AND SERVICES CO., LTD",
             "as": "AS151802 FIND SOLUTION AND SERVICES CO., LTD.",
-            "query": "103.226.26.225",
+            "query": "103.226.26.26",
             "type": "http",
             "port": "8080",
-            "response_time": 9.38
+            "response_time": 6.76
+        },
+        {
+            "status": "success",
+            "country": "Myanmar",
+            "countryCode": "MM",
+            "region": "06",
+            "regionName": "Yangon",
+            "city": "Yangon",
+            "zip": "",
+            "lat": 16.7964,
+            "lon": 96.1667,
+            "timezone": "Asia/Yangon",
+            "isp": "Global technology",
+            "org": "",
+            "as": "AS133524 Global Technology Co., Ltd.",
+            "query": "103.233.207.34",
+            "type": "http",
+            "port": "8080",
+            "response_time": 8.25
         }
     ]
 }
