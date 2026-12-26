@@ -1,7 +1,7 @@
 {
     "countryCode": "FR",
     "country": "France",
-    "count": 3,
+    "count": 6,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "88.218.76.36",
             "type": "socks5",
             "port": "1080",
-            "response_time": 0.13
+            "response_time": 0.17
         },
         {
             "status": "success",
@@ -39,26 +39,83 @@
             "query": "141.94.22.37",
             "type": "http",
             "port": "3128",
-            "response_time": 0.61
+            "response_time": 0.51
         },
         {
             "status": "success",
             "country": "France",
             "countryCode": "FR",
-            "region": "IDF",
-            "regionName": "\u00cele-de-France",
-            "city": "Paris",
-            "zip": "75000",
-            "lat": 48.8575,
-            "lon": 2.35138,
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Strasbourg",
+            "zip": "67000",
+            "lat": 48.602,
+            "lon": 7.78352,
             "timezone": "Europe/Paris",
-            "isp": "High Speed For Internet Services L.L.C",
-            "org": "IPbnb LLC",
-            "as": "AS216472 High Speed For Internet Services L.L.C",
-            "query": "191.44.91.60",
+            "isp": "Dauphin Telecom",
+            "org": "Dauphin Telecom",
+            "as": "AS33392 Dauphin Telecom",
+            "query": "170.233.72.43",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.16
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Lauterbourg",
+            "zip": "67630",
+            "lat": 48.9742,
+            "lon": 8.1851,
+            "timezone": "Europe/Paris",
+            "isp": "Contabo GmbH",
+            "org": "Contabo GmbH",
+            "as": "AS51167 Contabo GmbH",
+            "query": "161.97.140.69",
+            "type": "socks5",
+            "port": "9060",
+            "response_time": 2.96
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Lauterbourg",
+            "zip": "67630",
+            "lat": 48.9742,
+            "lon": 8.1851,
+            "timezone": "Europe/Paris",
+            "isp": "Contabo GmbH",
+            "org": "Contabo GmbH",
+            "as": "AS51167 Contabo GmbH",
+            "query": "173.212.234.174",
             "type": "http",
-            "port": "8080",
-            "response_time": 5.83
+            "port": "3128",
+            "response_time": 3.02
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Lauterbourg",
+            "zip": "67630",
+            "lat": 48.9742,
+            "lon": 8.1851,
+            "timezone": "Europe/Paris",
+            "isp": "Contabo GmbH",
+            "org": "Contabo GmbH",
+            "as": "AS51167 Contabo GmbH",
+            "query": "161.97.78.86",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 6.06
         }
     ]
 }
