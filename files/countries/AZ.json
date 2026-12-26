@@ -1,7 +1,7 @@
 {
     "countryCode": "AZ",
     "country": "Azerbaijan",
-    "count": 1,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,45 @@
             "query": "185.43.189.253",
             "type": "socks4",
             "port": "3629",
-            "response_time": 2.8
+            "response_time": 1.76
+        },
+        {
+            "status": "success",
+            "country": "Azerbaijan",
+            "countryCode": "AZ",
+            "region": "BA",
+            "regionName": "Baku City",
+            "city": "Baku",
+            "zip": "",
+            "lat": 40.3771,
+            "lon": 49.8875,
+            "timezone": "Asia/Baku",
+            "isp": "GSP LLC",
+            "org": "GSP LLC",
+            "as": "AS203622 GSP LLC",
+            "query": "46.32.164.142",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.26
+        },
+        {
+            "status": "success",
+            "country": "Azerbaijan",
+            "countryCode": "AZ",
+            "region": "BA",
+            "regionName": "Baku City",
+            "city": "Baku",
+            "zip": "1012",
+            "lat": 40.3771,
+            "lon": 49.8875,
+            "timezone": "Asia/Baku",
+            "isp": "AzerSat",
+            "org": "",
+            "as": "AS207251 CASPEL LLC",
+            "query": "85.132.42.228",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 4.97
         }
     ]
 }
