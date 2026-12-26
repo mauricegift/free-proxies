@@ -1,7 +1,7 @@
 {
     "countryCode": "PR",
     "country": "Puerto Rico",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "172.99.187.33",
             "type": "socks4",
             "port": "4145",
-            "response_time": 1.93
+            "response_time": 1.97
+        },
+        {
+            "status": "success",
+            "country": "Puerto Rico",
+            "countryCode": "PR",
+            "region": "",
+            "regionName": "Humacao",
+            "city": "Humacao",
+            "zip": "00791",
+            "lat": 18.133,
+            "lon": -65.8204,
+            "timezone": "America/Puerto_Rico",
+            "isp": "Dimelo Network",
+            "org": "OSNET",
+            "as": "AS401436 Dimelo Network",
+            "query": "200.5.26.3",
+            "type": "http",
+            "port": "8087",
+            "response_time": 7.68
         }
     ]
 }
