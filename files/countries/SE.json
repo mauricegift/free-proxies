@@ -1,46 +1,8 @@
 {
     "countryCode": "SE",
     "country": "Sweden",
-    "count": 5,
+    "count": 3,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Sweden",
-            "countryCode": "SE",
-            "region": "AB",
-            "regionName": "Stockholm",
-            "city": "Stockholm",
-            "zip": "",
-            "lat": 59.32938,
-            "lon": 18.06871,
-            "timezone": "Europe/Stockholm",
-            "isp": "Amazon.com",
-            "org": "AWS EC2 (eu-north-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "56.228.13.15",
-            "type": "http",
-            "port": "38755",
-            "response_time": 0.76
-        },
-        {
-            "status": "success",
-            "country": "Sweden",
-            "countryCode": "SE",
-            "region": "O",
-            "regionName": "V\u00e4stra G\u00f6taland County",
-            "city": "Gothenburg",
-            "zip": "400 10",
-            "lat": 57.7065,
-            "lon": 11.967,
-            "timezone": "Europe/Stockholm",
-            "isp": "Bahnhof Internet",
-            "org": "Bahnhof AB",
-            "as": "AS8473 Bahnhof AB",
-            "query": "79.136.112.244",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 1.38
-        },
         {
             "status": "success",
             "country": "Sweden",
@@ -58,26 +20,7 @@
             "query": "188.150.229.60",
             "type": "socks4",
             "port": "5678",
-            "response_time": 2.29
-        },
-        {
-            "status": "success",
-            "country": "Sweden",
-            "countryCode": "SE",
-            "region": "AB",
-            "regionName": "Stockholm County",
-            "city": "Stockholm",
-            "zip": "100 04",
-            "lat": 59.3447,
-            "lon": 18.0676,
-            "timezone": "Europe/Stockholm",
-            "isp": "OVPN",
-            "org": "",
-            "as": "AS42675 Obehosting AB",
-            "query": "217.64.149.146",
-            "type": "http",
-            "port": "8118",
-            "response_time": 2.71
+            "response_time": 0.16
         },
         {
             "status": "success",
@@ -96,7 +39,26 @@
             "query": "81.228.44.187",
             "type": "socks4",
             "port": "65530",
-            "response_time": 5.0
+            "response_time": 2.23
+        },
+        {
+            "status": "success",
+            "country": "Sweden",
+            "countryCode": "SE",
+            "region": "AB",
+            "regionName": "Stockholm",
+            "city": "Stockholm",
+            "zip": "",
+            "lat": 59.32938,
+            "lon": 18.06871,
+            "timezone": "Europe/Stockholm",
+            "isp": "Amazon.com",
+            "org": "AWS EC2 (eu-north-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "56.228.13.15",
+            "type": "http",
+            "port": "38755",
+            "response_time": 2.58
         }
     ]
 }
