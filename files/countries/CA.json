@@ -1,27 +1,8 @@
 {
     "countryCode": "CA",
     "country": "Canada",
-    "count": 11,
+    "count": 12,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "QC",
-            "regionName": "Quebec",
-            "city": "Montreal",
-            "zip": "H4S",
-            "lat": 45.4914,
-            "lon": -73.74,
-            "timezone": "America/Toronto",
-            "isp": "Oracle Corporation",
-            "org": "Oracle Cloud Infrastructure (ca-montreal-1)",
-            "as": "AS31898 Oracle Corporation",
-            "query": "68.233.127.229",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 0.45
-        },
         {
             "status": "success",
             "country": "Canada",
@@ -39,7 +20,7 @@
             "query": "70.38.101.182",
             "type": "http",
             "port": "40000",
-            "response_time": 0.81
+            "response_time": 0.76
         },
         {
             "status": "success",
@@ -58,7 +39,7 @@
             "query": "70.38.101.182",
             "type": "socks4",
             "port": "40000",
-            "response_time": 0.81
+            "response_time": 0.76
         },
         {
             "status": "success",
@@ -77,26 +58,45 @@
             "query": "70.38.101.182",
             "type": "socks5",
             "port": "40000",
+            "response_time": 0.76
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "QC",
+            "regionName": "Quebec",
+            "city": "Montreal",
+            "zip": "H2T",
+            "lat": 45.5242,
+            "lon": -73.593,
+            "timezone": "America/Toronto",
+            "isp": "Bell Canada",
+            "org": "Bell Canada",
+            "as": "AS577 Bell Canada",
+            "query": "142.112.52.229",
+            "type": "socks4",
+            "port": "8443",
             "response_time": 0.81
         },
         {
             "status": "success",
             "country": "Canada",
             "countryCode": "CA",
-            "region": "BC",
-            "regionName": "British Columbia",
-            "city": "West Vancouver",
-            "zip": "V7S",
-            "lat": 49.375,
-            "lon": -123.1838,
-            "timezone": "America/Vancouver",
-            "isp": "Shaw Communications",
-            "org": "Shaw Communications Inc",
-            "as": "AS6327 Shaw Communications",
-            "query": "50.67.100.178",
-            "type": "socks4",
-            "port": "8080",
-            "response_time": 1.0
+            "region": "ON",
+            "regionName": "Ontario",
+            "city": "Ignace",
+            "zip": "P0T",
+            "lat": 49.4201,
+            "lon": -91.6632,
+            "timezone": "America/Winnipeg",
+            "isp": "Celerity Telecom",
+            "org": "Celerity Telecom",
+            "as": "AS397128 Celerity Telecom",
+            "query": "162.254.178.133",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.06
         },
         {
             "status": "success",
@@ -115,7 +115,26 @@
             "query": "35.183.29.62",
             "type": "http",
             "port": "33445",
-            "response_time": 1.47
+            "response_time": 1.11
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "QC",
+            "regionName": "Quebec",
+            "city": "Montreal",
+            "zip": "",
+            "lat": 45.50884,
+            "lon": -73.58781,
+            "timezone": "America/Toronto",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ca-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "15.223.187.219",
+            "type": "http",
+            "port": "49630",
+            "response_time": 2.73
         },
         {
             "status": "success",
@@ -133,27 +152,27 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "35.183.78.223",
             "type": "http",
-            "port": "40728",
-            "response_time": 1.83
+            "port": "58627",
+            "response_time": 3.62
         },
         {
             "status": "success",
             "country": "Canada",
             "countryCode": "CA",
-            "region": "QC",
-            "regionName": "Quebec",
-            "city": "Montreal",
-            "zip": "H4X",
-            "lat": 45.5029,
-            "lon": -73.5723,
-            "timezone": "America/Toronto",
-            "isp": "OVH SAS",
-            "org": "OVH Hosting, Inc.",
-            "as": "AS16276 OVH SAS",
-            "query": "51.161.12.130",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 1.87
+            "region": "AB",
+            "regionName": "Alberta",
+            "city": "Calgary",
+            "zip": "",
+            "lat": 51.05011,
+            "lon": -114.08529,
+            "timezone": "America/Edmonton",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ca-west-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "16.174.124.173",
+            "type": "http",
+            "port": "755",
+            "response_time": 3.81
         },
         {
             "status": "success",
@@ -172,7 +191,7 @@
             "query": "16.174.124.173",
             "type": "http",
             "port": "19324",
-            "response_time": 3.57
+            "response_time": 3.86
         },
         {
             "status": "success",
@@ -190,7 +209,7 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "35.183.78.223",
             "type": "http",
-            "port": "31135",
+            "port": "40728",
             "response_time": 4.83
         },
         {
@@ -207,10 +226,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (ca-west-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.174.124.173",
+            "query": "40.177.104.199",
             "type": "http",
-            "port": "33553",
-            "response_time": 8.44
+            "port": "39227",
+            "response_time": 8.82
         }
     ]
 }
