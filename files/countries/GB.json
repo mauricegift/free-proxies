@@ -1,7 +1,7 @@
 {
     "countryCode": "GB",
     "country": "United Kingdom",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -9,18 +9,37 @@
             "countryCode": "GB",
             "region": "ENG",
             "regionName": "England",
-            "city": "Rugby",
-            "zip": "CV22",
-            "lat": 52.3709,
-            "lon": -1.26417,
+            "city": "Purfleet-on-Thames",
+            "zip": "DA8",
+            "lat": 51.487,
+            "lon": 0.1812,
             "timezone": "Europe/London",
-            "isp": "Wavenet Limited",
-            "org": "Wavenet Limited",
-            "as": "AS5413 Wavenet Limited",
-            "query": "176.35.25.216",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 1.74
+            "isp": "OVH SAS",
+            "org": "OVH Ltd",
+            "as": "AS16276 OVH SAS",
+            "query": "51.68.199.41",
+            "type": "http",
+            "port": "8118",
+            "response_time": 6.77
+        },
+        {
+            "status": "success",
+            "country": "United Kingdom",
+            "countryCode": "GB",
+            "region": "LND",
+            "regionName": "England",
+            "city": "London",
+            "zip": "",
+            "lat": 51.50853,
+            "lon": -0.12574,
+            "timezone": "Europe/London",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (eu-west-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "18.175.170.244",
+            "type": "http",
+            "port": "53508",
+            "response_time": 10.21
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "18.175.170.244",
             "type": "http",
             "port": "38437",
-            "response_time": 7.5
+            "response_time": 10.46
         }
     ]
 }
