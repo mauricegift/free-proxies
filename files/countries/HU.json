@@ -1,27 +1,8 @@
 {
     "countryCode": "HU",
     "country": "Hungary",
-    "count": 6,
+    "count": 3,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Hungary",
-            "countryCode": "HU",
-            "region": "VE",
-            "regionName": "Veszpr\u00e9m megye",
-            "city": "Veszpr\u00e9m",
-            "zip": "8200",
-            "lat": 47.0883,
-            "lon": 17.9111,
-            "timezone": "Europe/Budapest",
-            "isp": "2Connect Telecommunications Infrastructure & Network Services Ltd.",
-            "org": "One Hungary Ltd",
-            "as": "AS21334 2Connect Telecommunications Infrastructure & Network Services Ltd.",
-            "query": "89.135.23.198",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 0.34
-        },
         {
             "status": "success",
             "country": "Hungary",
@@ -39,7 +20,7 @@
             "query": "178.48.13.177",
             "type": "socks4",
             "port": "80",
-            "response_time": 0.46
+            "response_time": 0.41
         },
         {
             "status": "success",
@@ -52,32 +33,13 @@
             "lat": 47.4979,
             "lon": 19.0402,
             "timezone": "Europe/Budapest",
-            "isp": "Szatmarnet",
+            "isp": "Magyar Telekom",
             "org": "",
-            "as": "AS58098 Szatmarnet Bt.",
-            "query": "46.107.230.122",
+            "as": "AS5483 Magyar Telekom Plc.",
+            "query": "84.2.239.42",
             "type": "socks4",
-            "port": "1080",
-            "response_time": 1.41
-        },
-        {
-            "status": "success",
-            "country": "Hungary",
-            "countryCode": "HU",
-            "region": "JN",
-            "regionName": "J\u00e1sz-Nagykun-Szolnok",
-            "city": "J\u00e1szber\u00e9ny",
-            "zip": "5100",
-            "lat": 47.5012,
-            "lon": 19.915,
-            "timezone": "Europe/Budapest",
-            "isp": "2Connect Telecommunications Infrastructure & Network Services Ltd.",
-            "org": "One Hungary Ltd",
-            "as": "AS21334 2Connect Telecommunications Infrastructure & Network Services Ltd.",
-            "query": "86.101.58.81",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 1.69
+            "port": "4153",
+            "response_time": 1.56
         },
         {
             "status": "success",
@@ -96,26 +58,7 @@
             "query": "89.135.59.65",
             "type": "http",
             "port": "8090",
-            "response_time": 2.7
-        },
-        {
-            "status": "success",
-            "country": "Hungary",
-            "countryCode": "HU",
-            "region": "PE",
-            "regionName": "Pest County",
-            "city": "D\u00e9legyh\u00e1za",
-            "zip": "2337",
-            "lat": 47.2418,
-            "lon": 19.0941,
-            "timezone": "Europe/Budapest",
-            "isp": "Invitech",
-            "org": "Hiteles Kft.",
-            "as": "AS213455 Alfold.NET Ltd.",
-            "query": "91.82.46.156",
-            "type": "socks4",
-            "port": "56665",
-            "response_time": 2.99
+            "response_time": 4.33
         }
     ]
 }
