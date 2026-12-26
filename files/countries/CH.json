@@ -1,7 +1,7 @@
 {
     "countryCode": "CH",
     "country": "Switzerland",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "185.191.239.248",
             "type": "http",
             "port": "3128",
-            "response_time": 4.63
+            "response_time": 3.64
+        },
+        {
+            "status": "success",
+            "country": "Switzerland",
+            "countryCode": "CH",
+            "region": "VD",
+            "regionName": "Vaud",
+            "city": "Gland",
+            "zip": "1196",
+            "lat": 46.4074,
+            "lon": 6.2906,
+            "timezone": "Europe/Zurich",
+            "isp": "UP-NETWORK Sarl",
+            "org": "UP-NETWORK Sarl",
+            "as": "AS213929 UP-NETWORK Sarl",
+            "query": "82.163.7.168",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 5.6
         }
     ]
 }
