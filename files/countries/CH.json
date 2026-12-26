@@ -1,7 +1,7 @@
 {
     "countryCode": "CH",
     "country": "Switzerland",
-    "count": 1,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,45 @@
             "query": "185.191.239.248",
             "type": "http",
             "port": "3128",
-            "response_time": 4.9
+            "response_time": 3.71
+        },
+        {
+            "status": "success",
+            "country": "Switzerland",
+            "countryCode": "CH",
+            "region": "ZH",
+            "regionName": "Zurich",
+            "city": "Zurich",
+            "zip": "8001",
+            "lat": 47.37204,
+            "lon": 8.54094,
+            "timezone": "Europe/Zurich",
+            "isp": "Microsoft Corporation",
+            "org": "Microsoft Azure Cloud (switzerlandnorth)",
+            "as": "AS8075 Microsoft Corporation",
+            "query": "74.242.169.16",
+            "type": "http",
+            "port": "3128",
+            "response_time": 5.85
+        },
+        {
+            "status": "success",
+            "country": "Switzerland",
+            "countryCode": "CH",
+            "region": "ZH",
+            "regionName": "Zurich",
+            "city": "Zurich",
+            "zip": "",
+            "lat": 47.36667,
+            "lon": 8.55,
+            "timezone": "Europe/Zurich",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (eu-central-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "16.18.22.211",
+            "type": "http",
+            "port": "57381",
+            "response_time": 8.4
         }
     ]
 }
