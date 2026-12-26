@@ -1,8 +1,27 @@
 {
     "countryCode": "CM",
     "country": "Cameroon",
-    "count": 3,
+    "count": 5,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Cameroon",
+            "countryCode": "CM",
+            "region": "CE",
+            "regionName": "Centre",
+            "city": "Yaound\u00e9",
+            "zip": "",
+            "lat": 3.8616,
+            "lon": 11.5202,
+            "timezone": "Africa/Douala",
+            "isp": "Space Exploration Technologies Corporation",
+            "org": "SpaceX Starlink",
+            "as": "AS14593 Space Exploration Technologies Corporation",
+            "query": "143.105.153.7",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.31
+        },
         {
             "status": "success",
             "country": "Cameroon",
@@ -19,8 +38,8 @@
             "as": "AS36912 Orange Cameroun SA",
             "query": "102.244.78.61",
             "type": "http",
-            "port": "8083",
-            "response_time": 2.4
+            "port": "8082",
+            "response_time": 1.9
         },
         {
             "status": "success",
@@ -39,7 +58,26 @@
             "query": "102.244.78.61",
             "type": "http",
             "port": "8086",
-            "response_time": 3.76
+            "response_time": 2.39
+        },
+        {
+            "status": "success",
+            "country": "Cameroon",
+            "countryCode": "CM",
+            "region": "NO",
+            "regionName": "North Region",
+            "city": "Garoua",
+            "zip": "",
+            "lat": 9.295,
+            "lon": 13.4047,
+            "timezone": "Africa/Douala",
+            "isp": "Orange CAM INTERNET",
+            "org": "Orange Cameroun SA",
+            "as": "AS36912 Orange Cameroun SA",
+            "query": "102.244.78.61",
+            "type": "http",
+            "port": "8083",
+            "response_time": 4.99
         },
         {
             "status": "success",
@@ -58,7 +96,7 @@
             "query": "102.244.78.61",
             "type": "http",
             "port": "8085",
-            "response_time": 4.23
+            "response_time": 11.8
         }
     ]
 }
