@@ -1,8 +1,46 @@
 {
     "countryCode": "MM",
     "country": "Myanmar",
-    "count": 2,
+    "count": 4,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Myanmar",
+            "countryCode": "MM",
+            "region": "06",
+            "regionName": "Yangon",
+            "city": "Yangon",
+            "zip": "11051",
+            "lat": 16.7964,
+            "lon": 96.1667,
+            "timezone": "Asia/Yangon",
+            "isp": "Next Tier Trading Company Limited",
+            "org": "Global Technology Co., Ltd",
+            "as": "AS136975 Global Technology",
+            "query": "154.18.220.190",
+            "type": "socks4",
+            "port": "5678",
+            "response_time": 2.28
+        },
+        {
+            "status": "success",
+            "country": "Myanmar",
+            "countryCode": "MM",
+            "region": "06",
+            "regionName": "Yangon",
+            "city": "Yangon",
+            "zip": "",
+            "lat": 16.7964,
+            "lon": 96.1667,
+            "timezone": "Asia/Yangon",
+            "isp": "Myanma Post & Telecommunication",
+            "org": "",
+            "as": "AS9988 Myanma Posts and Telecommunications",
+            "query": "136.228.160.250",
+            "type": "http",
+            "port": "8080",
+            "response_time": 3.72
+        },
         {
             "status": "success",
             "country": "Myanmar",
@@ -20,7 +58,7 @@
             "query": "103.226.26.225",
             "type": "http",
             "port": "8080",
-            "response_time": 6.09
+            "response_time": 4.7
         },
         {
             "status": "success",
@@ -33,13 +71,13 @@
             "lat": 16.7964,
             "lon": 96.1667,
             "timezone": "Asia/Yangon",
-            "isp": "Global technology",
+            "isp": "Global Technology Co",
             "org": "",
             "as": "AS133524 Global Technology Co., Ltd.",
-            "query": "103.233.207.34",
+            "query": "103.25.79.150",
             "type": "http",
-            "port": "8080",
-            "response_time": 7.16
+            "port": "8054",
+            "response_time": 5.54
         }
     ]
 }
