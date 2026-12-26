@@ -1,8 +1,27 @@
 {
     "countryCode": "GE",
     "country": "Georgia",
-    "count": 2,
+    "count": 4,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Georgia",
+            "countryCode": "GE",
+            "region": "TB",
+            "regionName": "Tbilisi",
+            "city": "Tbilisi",
+            "zip": "",
+            "lat": 41.6959,
+            "lon": 44.832,
+            "timezone": "Asia/Tbilisi",
+            "isp": "JSC \"Silknet\"",
+            "org": "Silknet Gpon",
+            "as": "AS35805 JSC \"Silknet\"",
+            "query": "31.146.32.94",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.12
+        },
         {
             "status": "success",
             "country": "Georgia",
@@ -17,10 +36,10 @@
             "isp": "LLC Ordunet",
             "org": "Ordunet Corporate",
             "as": "AS203136 LLC Ordunet",
-            "query": "185.143.176.162",
-            "type": "socks5",
+            "query": "185.143.176.180",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 2.91
+            "response_time": 1.59
         },
         {
             "status": "success",
@@ -33,13 +52,32 @@
             "lat": 41.6959,
             "lon": 44.832,
             "timezone": "Asia/Tbilisi",
-            "isp": "Multisoft LLC",
-            "org": "Multisoft",
-            "as": "AS209012 MULTISOFT LLC",
-            "query": "2.57.218.131",
+            "isp": "JSC \"Silknet\"",
+            "org": "JSC \"Silknet\"",
+            "as": "AS35805 JSC \"Silknet\"",
+            "query": "149.3.104.46",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 2.38
+        },
+        {
+            "status": "success",
+            "country": "Georgia",
+            "countryCode": "GE",
+            "region": "TB",
+            "regionName": "Tbilisi",
+            "city": "Tbilisi",
+            "zip": "",
+            "lat": 41.6959,
+            "lon": 44.832,
+            "timezone": "Asia/Tbilisi",
+            "isp": "Caucasus Online Ltd.",
+            "org": "Caucasus",
+            "as": "AS20771 Caucasus Online Ltd.",
+            "query": "85.117.56.28",
             "type": "http",
             "port": "8080",
-            "response_time": 6.28
+            "response_time": 4.41
         }
     ]
 }
