@@ -1,7 +1,7 @@
 {
     "countryCode": "GE",
     "country": "Georgia",
-    "count": 3,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,10 @@
             "isp": "LLC Ordunet",
             "org": "Ordunet Corporate",
             "as": "AS203136 LLC Ordunet",
-            "query": "185.143.176.162",
-            "type": "socks5",
+            "query": "185.143.176.180",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 2.91
+            "response_time": 1.61
         },
         {
             "status": "success",
@@ -36,29 +36,10 @@
             "isp": "Caucasus Online Ltd.",
             "org": "Caucasus",
             "as": "AS20771 Caucasus Online Ltd.",
-            "query": "85.117.56.38",
+            "query": "85.117.61.111",
             "type": "http",
             "port": "8080",
-            "response_time": 3.38
-        },
-        {
-            "status": "success",
-            "country": "Georgia",
-            "countryCode": "GE",
-            "region": "TB",
-            "regionName": "Tbilisi",
-            "city": "Tbilisi",
-            "zip": "",
-            "lat": 41.6959,
-            "lon": 44.832,
-            "timezone": "Asia/Tbilisi",
-            "isp": "JSC \"Silknet\"",
-            "org": "Silknet Gpon",
-            "as": "AS35805 JSC \"Silknet\"",
-            "query": "31.146.32.94",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 3.62
+            "response_time": 5.89
         }
     ]
 }
