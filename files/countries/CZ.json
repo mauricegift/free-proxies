@@ -1,27 +1,8 @@
 {
     "countryCode": "CZ",
     "country": "Czechia",
-    "count": 2,
+    "count": 3,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Czechia",
-            "countryCode": "CZ",
-            "region": "10",
-            "regionName": "Prague",
-            "city": "Prague",
-            "zip": "100 00",
-            "lat": 50.0802,
-            "lon": 14.4652,
-            "timezone": "Europe/Prague",
-            "isp": "T-Mobile Czech Republic a.s.",
-            "org": "T-Mobile Czech Republic",
-            "as": "AS13036 T-Mobile Czech Republic a.s.",
-            "query": "91.139.81.211",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 1.3
-        },
         {
             "status": "success",
             "country": "Czechia",
@@ -39,7 +20,45 @@
             "query": "188.119.98.126",
             "type": "http",
             "port": "9999",
-            "response_time": 3.34
+            "response_time": 1.28
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "64",
+            "regionName": "South Moravian",
+            "city": "Hodon\u00edn",
+            "zip": "695 01",
+            "lat": 48.851,
+            "lon": 17.1163,
+            "timezone": "Europe/Prague",
+            "isp": "Net-Connect s.r.o.",
+            "org": "Connect",
+            "as": "AS197798 Net-Connect s.r.o.",
+            "query": "31.192.68.194",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.38
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "31",
+            "regionName": "South Bohemian Region",
+            "city": "Vesel\u00ed nad Lu\u017enic\u00ed",
+            "zip": "391 81",
+            "lat": 49.1847,
+            "lon": 14.7003,
+            "timezone": "Europe/Prague",
+            "isp": "SmartApe OU",
+            "org": "ESA",
+            "as": "AS62212 SmartApe OU",
+            "query": "188.127.247.152",
+            "type": "http",
+            "port": "3128",
+            "response_time": 4.11
         }
     ]
 }
