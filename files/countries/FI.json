@@ -1,7 +1,7 @@
 {
     "countryCode": "FI",
     "country": "Finland",
-    "count": 3,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "65.109.189.103",
             "type": "http",
             "port": "443",
-            "response_time": 0.27
+            "response_time": 0.3
         },
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "65.109.189.103",
             "type": "socks5",
             "port": "443",
-            "response_time": 0.27
+            "response_time": 0.3
         },
         {
             "status": "success",
@@ -48,17 +48,36 @@
             "region": "18",
             "regionName": "Uusimaa",
             "city": "Helsinki",
-            "zip": "00380",
-            "lat": 60.2188,
-            "lon": 24.8708,
+            "zip": "00221",
+            "lat": 60.1719,
+            "lon": 24.9347,
             "timezone": "Europe/Helsinki",
-            "isp": "Anton Levin",
-            "org": "Individual Entrepreneur Anton Levin",
-            "as": "AS50053 VDSka hosting",
-            "query": "84.19.3.107",
+            "isp": "Hetzner Online GmbH",
+            "org": "HETZNER-DC",
+            "as": "AS24940 Hetzner Online GmbH",
+            "query": "77.42.95.221",
             "type": "http",
-            "port": "7777",
-            "response_time": 1.3
+            "port": "8889",
+            "response_time": 2.22
+        },
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Helsinki",
+            "zip": "00221",
+            "lat": 60.1719,
+            "lon": 24.9347,
+            "timezone": "Europe/Helsinki",
+            "isp": "Ihor Hosting LTD",
+            "org": "POWER-SERVERS-ROLE-ORG",
+            "as": "AS207569 IHOR HOSTING LTD",
+            "query": "157.228.143.68",
+            "type": "http",
+            "port": "8080",
+            "response_time": 5.12
         }
     ]
 }
