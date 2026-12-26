@@ -1,8 +1,27 @@
 {
     "countryCode": "CH",
     "country": "Switzerland",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Switzerland",
+            "countryCode": "CH",
+            "region": "VD",
+            "regionName": "Vaud",
+            "city": "Gland",
+            "zip": "1196",
+            "lat": 46.4074,
+            "lon": 6.2906,
+            "timezone": "Europe/Zurich",
+            "isp": "UP-NETWORK Sarl",
+            "org": "UP-NETWORK Sarl",
+            "as": "AS213929 UP-NETWORK Sarl",
+            "query": "82.163.7.168",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.12
+        },
         {
             "status": "success",
             "country": "Switzerland",
@@ -11,16 +30,16 @@
             "regionName": "Zurich",
             "city": "Zurich",
             "zip": "",
-            "lat": 47.36667,
-            "lon": 8.55,
+            "lat": 47.3595,
+            "lon": 8.6356,
             "timezone": "Europe/Zurich",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (eu-central-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.18.22.211",
+            "isp": "Google LLC",
+            "org": "Google Cloud (europe-west6)",
+            "as": "AS396982 Google LLC",
+            "query": "34.65.99.32",
             "type": "http",
-            "port": "9674",
-            "response_time": 8.77
+            "port": "3128",
+            "response_time": 3.49
         }
     ]
 }
