@@ -1,31 +1,12 @@
 {
     "countryCode": "IL",
     "country": "Israel",
-    "count": 7,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
             "country": "Israel",
             "countryCode": "IL",
-            "region": "",
-            "regionName": "Judea and Samaria Area",
-            "city": "Giv'on HaHadasha",
-            "zip": "",
-            "lat": 31.9038,
-            "lon": 35.2034,
-            "timezone": "Asia/Hebron",
-            "isp": "BNET network",
-            "org": "",
-            "as": "AS47253 BCI Telecommunication & Advanced Technology Company",
-            "query": "93.184.8.22",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 0.63
-        },
-        {
-            "status": "success",
-            "country": "Israel",
-            "countryCode": "IL",
             "region": "TA",
             "regionName": "Tel Aviv",
             "city": "Tel Aviv",
@@ -38,8 +19,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "51.16.4.39",
             "type": "http",
-            "port": "12480",
-            "response_time": 1.67
+            "port": "42804",
+            "response_time": 1.34
         },
         {
             "status": "success",
@@ -55,48 +36,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (il-central-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.16.4.39",
+            "query": "51.17.99.116",
             "type": "http",
-            "port": "54355",
-            "response_time": 2.87
-        },
-        {
-            "status": "success",
-            "country": "Israel",
-            "countryCode": "IL",
-            "region": "TA",
-            "regionName": "Tel Aviv",
-            "city": "Tel Aviv",
-            "zip": "",
-            "lat": 32.0804,
-            "lon": 34.7807,
-            "timezone": "Asia/Jerusalem",
-            "isp": "ITC NG ltd",
-            "org": "ITC NG ltd",
-            "as": "AS202940 ITC NG ltd",
-            "query": "147.236.181.86",
-            "type": "http",
-            "port": "50009",
-            "response_time": 4.38
-        },
-        {
-            "status": "success",
-            "country": "Israel",
-            "countryCode": "IL",
-            "region": "TA",
-            "regionName": "Tel Aviv",
-            "city": "Tel Aviv",
-            "zip": "",
-            "lat": 32.08088,
-            "lon": 34.78057,
-            "timezone": "Asia/Jerusalem",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (il-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.85.44.162",
-            "type": "http",
-            "port": "59780",
-            "response_time": 5.38
+            "port": "35887",
+            "response_time": 1.49
         },
         {
             "status": "success",
@@ -115,7 +58,7 @@
             "query": "51.85.44.162",
             "type": "http",
             "port": "8602",
-            "response_time": 9.6
+            "response_time": 3.35
         },
         {
             "status": "success",
@@ -131,10 +74,29 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (il-central-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.17.99.135",
+            "query": "51.16.4.39",
             "type": "http",
-            "port": "9864",
-            "response_time": 16.01
+            "port": "8087",
+            "response_time": 4.4
+        },
+        {
+            "status": "success",
+            "country": "Israel",
+            "countryCode": "IL",
+            "region": "TA",
+            "regionName": "Tel Aviv",
+            "city": "Tel Aviv",
+            "zip": "",
+            "lat": 32.08088,
+            "lon": 34.78057,
+            "timezone": "Asia/Jerusalem",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (il-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "51.85.44.162",
+            "type": "http",
+            "port": "50324",
+            "response_time": 5.72
         }
     ]
 }
