@@ -1,26 +1,26 @@
 {
     "countryCode": "SE",
     "country": "Sweden",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
             "country": "Sweden",
             "countryCode": "SE",
-            "region": "N",
-            "regionName": "Halland County",
-            "city": "Halmstad",
-            "zip": "302 28",
-            "lat": 56.6732,
-            "lon": 12.8598,
+            "region": "AB",
+            "regionName": "Stockholm",
+            "city": "Stockholm",
+            "zip": "",
+            "lat": 59.32938,
+            "lon": 18.06871,
             "timezone": "Europe/Stockholm",
-            "isp": "Bahnhof Internet",
-            "org": "Bahnhof AB",
-            "as": "AS8473 Bahnhof AB",
-            "query": "46.59.120.87",
+            "isp": "Amazon.com",
+            "org": "AWS EC2 (eu-north-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "56.228.13.15",
             "type": "http",
-            "port": "81",
-            "response_time": 1.8
+            "port": "38755",
+            "response_time": 0.79
         },
         {
             "status": "success",
@@ -39,7 +39,26 @@
             "query": "147.45.72.17",
             "type": "http",
             "port": "3128",
-            "response_time": 2.46
+            "response_time": 3.35
+        },
+        {
+            "status": "success",
+            "country": "Sweden",
+            "countryCode": "SE",
+            "region": "N",
+            "regionName": "Halland County",
+            "city": "Halmstad",
+            "zip": "302 28",
+            "lat": 56.6732,
+            "lon": 12.8598,
+            "timezone": "Europe/Stockholm",
+            "isp": "Bahnhof Internet",
+            "org": "Bahnhof AB",
+            "as": "AS8473 Bahnhof AB",
+            "query": "46.59.120.87",
+            "type": "http",
+            "port": "81",
+            "response_time": 5.74
         }
     ]
 }
