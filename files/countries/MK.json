@@ -1,8 +1,27 @@
 {
     "countryCode": "MK",
     "country": "North Macedonia",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "North Macedonia",
+            "countryCode": "MK",
+            "region": "",
+            "regionName": "Grad Skopje",
+            "city": "Skopje",
+            "zip": "1000",
+            "lat": 41.9959,
+            "lon": 21.4328,
+            "timezone": "Europe/Skopje",
+            "isp": "Makedonski Telekom AD-Skopje",
+            "org": "ADSL-MTNET",
+            "as": "AS6821 Makedonski Telekom AD-Skopje",
+            "query": "62.162.237.162",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 0.44
+        },
         {
             "status": "success",
             "country": "North Macedonia",
@@ -20,7 +39,26 @@
             "query": "62.162.71.220",
             "type": "socks5",
             "port": "1080",
-            "response_time": 4.4
+            "response_time": 0.91
+        },
+        {
+            "status": "success",
+            "country": "North Macedonia",
+            "countryCode": "MK",
+            "region": "410",
+            "regionName": "Strumica",
+            "city": "Strumica",
+            "zip": "2400",
+            "lat": 41.4415,
+            "lon": 22.6522,
+            "timezone": "Europe/Skopje",
+            "isp": "Makedonski Telekom AD-Skopje",
+            "org": "MTNET",
+            "as": "AS6821 Makedonski Telekom AD-Skopje",
+            "query": "62.162.197.140",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 4.69
         }
     ]
 }
