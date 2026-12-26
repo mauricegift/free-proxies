@@ -1,7 +1,7 @@
 {
     "countryCode": "UG",
     "country": "Uganda",
-    "count": 3,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "154.72.204.210",
             "type": "socks4",
             "port": "1080",
-            "response_time": 2.23
+            "response_time": 2.21
+        },
+        {
+            "status": "success",
+            "country": "Uganda",
+            "countryCode": "UG",
+            "region": "C",
+            "regionName": "Central Region",
+            "city": "Kampala",
+            "zip": "",
+            "lat": 0.321,
+            "lon": 32.5714,
+            "timezone": "Africa/Kampala",
+            "isp": "National Information Technology Authority Uganda",
+            "org": "Kampala 256 414, UG",
+            "as": "AS327724 National Information Technology Authority Uganda",
+            "query": "154.72.195.174",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 2.26
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "196.0.111.186",
             "type": "socks4",
             "port": "46048",
-            "response_time": 2.68
+            "response_time": 3.21
         },
         {
             "status": "success",
@@ -52,13 +71,32 @@
             "lat": 0.321,
             "lon": 32.5714,
             "timezone": "Africa/Kampala",
-            "isp": "Home",
-            "org": "",
-            "as": "AS328198 Blue Crane Communications (U) Ltd",
-            "query": "160.119.151.50",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 3.47
+            "isp": "Uganda Telecom Ltd",
+            "org": "UGANDA-TELECOM",
+            "as": "AS21491 Uganda Telecom",
+            "query": "196.0.111.194",
+            "type": "socks4",
+            "port": "48009",
+            "response_time": 3.56
+        },
+        {
+            "status": "success",
+            "country": "Uganda",
+            "countryCode": "UG",
+            "region": "C",
+            "regionName": "Central Region",
+            "city": "Kampala",
+            "zip": "",
+            "lat": 0.321,
+            "lon": 32.5714,
+            "timezone": "Africa/Kampala",
+            "isp": "Uganda Telecom Ltd",
+            "org": "UGANDA-TELECOM",
+            "as": "AS21491 Uganda Telecom",
+            "query": "196.0.111.194",
+            "type": "http",
+            "port": "34638",
+            "response_time": 12.4
         }
     ]
 }
