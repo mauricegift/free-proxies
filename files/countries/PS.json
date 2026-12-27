@@ -1,7 +1,7 @@
 {
     "countryCode": "PS",
     "country": "Palestine",
-    "count": 2,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "213.6.181.70",
             "type": "socks4",
             "port": "1080",
-            "response_time": 2.08
+            "response_time": 1.65
         },
         {
             "status": "success",
@@ -39,7 +39,45 @@
             "query": "213.6.232.222",
             "type": "socks5",
             "port": "1080",
-            "response_time": 4.89
+            "response_time": 4.61
+        },
+        {
+            "status": "success",
+            "country": "Palestine",
+            "countryCode": "PS",
+            "region": "GZA",
+            "regionName": "Gaza Governorate",
+            "city": "Gaza",
+            "zip": "",
+            "lat": 31.5019,
+            "lon": 34.4666,
+            "timezone": "Asia/Gaza",
+            "isp": "Corporate -PALTEL",
+            "org": "",
+            "as": "AS12975 PALTEL Autonomous System",
+            "query": "82.213.29.53",
+            "type": "http",
+            "port": "19000",
+            "response_time": 5.3
+        },
+        {
+            "status": "success",
+            "country": "Palestine",
+            "countryCode": "PS",
+            "region": "GZA",
+            "regionName": "Gaza Governorate",
+            "city": "Gaza",
+            "zip": "",
+            "lat": 31.5019,
+            "lon": 34.4666,
+            "timezone": "Asia/Gaza",
+            "isp": "Gemzo information technology Private Joint-Stock company",
+            "org": "Gemzo information technology Private Joint-Stock company",
+            "as": "AS51336 Gemzo information technology Private Joint-Stock company",
+            "query": "178.214.80.27",
+            "type": "http",
+            "port": "1981",
+            "response_time": 5.79
         }
     ]
 }
