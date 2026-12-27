@@ -1,27 +1,8 @@
 {
     "countryCode": "AT",
     "country": "Austria",
-    "count": 2,
+    "count": 3,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Austria",
-            "countryCode": "AT",
-            "region": "7",
-            "regionName": "Tyrol",
-            "city": "Neustift",
-            "zip": "6167",
-            "lat": 47.1167,
-            "lon": 11.3167,
-            "timezone": "Europe/Vienna",
-            "isp": "myNet GmbH",
-            "org": "Tirolnet GmbH",
-            "as": "AS31543 myNet GmbH",
-            "query": "185.199.81.66",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 1.49
-        },
         {
             "status": "success",
             "country": "Austria",
@@ -39,7 +20,45 @@
             "query": "178.189.56.158",
             "type": "socks4",
             "port": "4153",
-            "response_time": 5.37
+            "response_time": 4.41
+        },
+        {
+            "status": "success",
+            "country": "Austria",
+            "countryCode": "AT",
+            "region": "5",
+            "regionName": "Salzburg",
+            "city": "Rauris",
+            "zip": "5661",
+            "lat": 47.2241,
+            "lon": 12.9991,
+            "timezone": "Europe/Vienna",
+            "isp": "SALZBURG AG fur Energie, Verkehr und Telekommunikation",
+            "org": "Salzburg AG",
+            "as": "AS8445 SALZBURG AG fur Energie, Verkehr und Telekommunikation",
+            "query": "89.26.83.25",
+            "type": "http",
+            "port": "8080",
+            "response_time": 4.51
+        },
+        {
+            "status": "success",
+            "country": "Austria",
+            "countryCode": "AT",
+            "region": "9",
+            "regionName": "Vienna",
+            "city": "Vienna",
+            "zip": "1130",
+            "lat": 48.2049,
+            "lon": 16.3662,
+            "timezone": "Europe/Vienna",
+            "isp": "customers with static IP",
+            "org": "",
+            "as": "AS25255 ==> TELE2 AUSTRIA <==",
+            "query": "178.115.230.100",
+            "type": "http",
+            "port": "8080",
+            "response_time": 5.08
         }
     ]
 }
