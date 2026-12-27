@@ -1,8 +1,27 @@
 {
     "countryCode": "PS",
     "country": "Palestine",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Palestine",
+            "countryCode": "PS",
+            "region": "RBH",
+            "regionName": "Ramallah and al-Bireh Governorate",
+            "city": "Ramallah",
+            "zip": "",
+            "lat": 31.9014,
+            "lon": 35.1999,
+            "timezone": "Asia/Hebron",
+            "isp": "Palestine Telecommunications Company",
+            "org": "DSL -PALTEL",
+            "as": "AS12975 PALTEL Autonomous System",
+            "query": "213.6.253.113",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.34
+        },
         {
             "status": "success",
             "country": "Palestine",
@@ -17,10 +36,10 @@
             "isp": "Palestine Telecommunications Company",
             "org": "DSL -PALTEL",
             "as": "AS12975 PALTEL Autonomous System",
-            "query": "213.6.193.90",
-            "type": "socks5",
+            "query": "213.6.137.110",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 3.11
+            "response_time": 3.62
         }
     ]
 }
