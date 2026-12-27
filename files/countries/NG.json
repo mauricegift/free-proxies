@@ -1,8 +1,46 @@
 {
     "countryCode": "NG",
     "country": "Nigeria",
-    "count": 2,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Nigeria",
+            "countryCode": "NG",
+            "region": "LA",
+            "regionName": "Lagos",
+            "city": "Lagos",
+            "zip": "",
+            "lat": 6.4474,
+            "lon": 3.3903,
+            "timezone": "Africa/Lagos",
+            "isp": "Airtel Networks Limited",
+            "org": "Airtel Networks Limited",
+            "as": "AS36873 Airtel Networks Limited",
+            "query": "105.113.53.98",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.83
+        },
+        {
+            "status": "success",
+            "country": "Nigeria",
+            "countryCode": "NG",
+            "region": "LA",
+            "regionName": "Lagos",
+            "city": "Lagos",
+            "zip": "",
+            "lat": 6.4474,
+            "lon": 3.3903,
+            "timezone": "Africa/Lagos",
+            "isp": "Timeless Network Services Ltd",
+            "org": "Timeless Network Solutions",
+            "as": "AS328555 Timeless Network Services Ltd",
+            "query": "102.36.231.77",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 2.08
+        },
         {
             "status": "success",
             "country": "Nigeria",
@@ -20,26 +58,7 @@
             "query": "102.69.146.59",
             "type": "socks5",
             "port": "7080",
-            "response_time": 1.27
-        },
-        {
-            "status": "success",
-            "country": "Nigeria",
-            "countryCode": "NG",
-            "region": "LA",
-            "regionName": "Lagos",
-            "city": "Lagos",
-            "zip": "",
-            "lat": 6.52438,
-            "lon": 3.37921,
-            "timezone": "Africa/Lagos",
-            "isp": "MTN NIGERIA Communication limited",
-            "org": "Mtnn Asaba Region",
-            "as": "AS29465 MTN NIGERIA Communication limited",
-            "query": "102.90.0.149",
-            "type": "http",
-            "port": "8080",
-            "response_time": 4.56
+            "response_time": 4.52
         }
     ]
 }
