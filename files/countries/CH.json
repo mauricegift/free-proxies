@@ -1,8 +1,27 @@
 {
     "countryCode": "CH",
     "country": "Switzerland",
-    "count": 3,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Switzerland",
+            "countryCode": "CH",
+            "region": "VD",
+            "regionName": "Vaud",
+            "city": "Gland",
+            "zip": "1196",
+            "lat": 46.4074,
+            "lon": 6.2906,
+            "timezone": "Europe/Zurich",
+            "isp": "UP-NETWORK Sarl",
+            "org": "UP-NETWORK Sarl",
+            "as": "AS213929 UP-NETWORK Sarl",
+            "query": "82.163.7.151",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.65
+        },
         {
             "status": "success",
             "country": "Switzerland",
@@ -20,45 +39,7 @@
             "query": "185.191.239.248",
             "type": "http",
             "port": "3128",
-            "response_time": 5.71
-        },
-        {
-            "status": "success",
-            "country": "Switzerland",
-            "countryCode": "CH",
-            "region": "ZH",
-            "regionName": "Zurich",
-            "city": "Zurich",
-            "zip": "8000",
-            "lat": 47.3643,
-            "lon": 8.5437,
-            "timezone": "Europe/Zurich",
-            "isp": "iFog GmbH",
-            "org": "iFog GmbH",
-            "as": "AS34927 iFog GmbH",
-            "query": "193.148.250.155",
-            "type": "http",
-            "port": "8090",
-            "response_time": 8.22
-        },
-        {
-            "status": "success",
-            "country": "Switzerland",
-            "countryCode": "CH",
-            "region": "ZH",
-            "regionName": "Zurich",
-            "city": "Zurich",
-            "zip": "",
-            "lat": 47.36667,
-            "lon": 8.55,
-            "timezone": "Europe/Zurich",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (eu-central-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.18.22.211",
-            "type": "http",
-            "port": "8662",
-            "response_time": 11.59
+            "response_time": 7.72
         }
     ]
 }
