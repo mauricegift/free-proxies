@@ -1,7 +1,7 @@
 {
     "countryCode": "GT",
     "country": "Guatemala",
-    "count": 3,
+    "count": 6,
     "proxies": [
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "190.14.5.164",
             "type": "socks4",
             "port": "5678",
-            "response_time": 2.8
+            "response_time": 4.19
         },
         {
             "status": "success",
@@ -58,7 +58,64 @@
             "query": "200.119.141.114",
             "type": "http",
             "port": "999",
-            "response_time": 9.31
+            "response_time": 4.36
+        },
+        {
+            "status": "success",
+            "country": "Guatemala",
+            "countryCode": "GT",
+            "region": "06",
+            "regionName": "Santa Rosa Department",
+            "city": "Pueblo Nuevo Vi\u00f1as",
+            "zip": "",
+            "lat": 14.2258,
+            "lon": -90.4761,
+            "timezone": "America/Guatemala",
+            "isp": "Comcel Guatemala S.A.",
+            "org": "Navega.com S.A",
+            "as": "AS23243 COMCEL GUATEMALA S.A.",
+            "query": "148.230.27.77",
+            "type": "http",
+            "port": "999",
+            "response_time": 4.61
+        },
+        {
+            "status": "success",
+            "country": "Guatemala",
+            "countryCode": "GT",
+            "region": "16",
+            "regionName": "Alta Verapaz",
+            "city": "Chisec",
+            "zip": "",
+            "lat": 15.7835,
+            "lon": -90.2308,
+            "timezone": "America/Guatemala",
+            "isp": "Comcel Guatemala S.A",
+            "org": "Municipalidad de Mixco",
+            "as": "AS26617 Navega.com S.A.",
+            "query": "181.189.132.74",
+            "type": "socks4",
+            "port": "5678",
+            "response_time": 5.1
+        },
+        {
+            "status": "success",
+            "country": "Guatemala",
+            "countryCode": "GT",
+            "region": "09",
+            "regionName": "Quetzaltenango",
+            "city": "Colomba",
+            "zip": "",
+            "lat": 14.7073,
+            "lon": -91.7317,
+            "timezone": "America/Guatemala",
+            "isp": "Ufinet Panama S.A.",
+            "org": "Infinitum S.A",
+            "as": "AS52468 UFINET PANAMA S.A.",
+            "query": "45.228.233.78",
+            "type": "http",
+            "port": "999",
+            "response_time": 5.78
         }
     ]
 }
