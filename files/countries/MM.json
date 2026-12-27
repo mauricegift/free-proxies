@@ -1,7 +1,7 @@
 {
     "countryCode": "MM",
     "country": "Myanmar",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,29 @@
             "isp": "FIND SOLUTION AND SERVICES CO., LTD.",
             "org": "FIND SOLUTION AND SERVICES CO., LTD",
             "as": "AS151802 FIND SOLUTION AND SERVICES CO., LTD.",
-            "query": "103.226.26.26",
+            "query": "103.226.26.225",
             "type": "http",
             "port": "8080",
-            "response_time": 9.52
+            "response_time": 6.78
+        },
+        {
+            "status": "success",
+            "country": "Myanmar",
+            "countryCode": "MM",
+            "region": "06",
+            "regionName": "Yangon",
+            "city": "Yangon",
+            "zip": "11051",
+            "lat": 16.7964,
+            "lon": 96.1667,
+            "timezone": "Asia/Yangon",
+            "isp": "Global Technology Co., Ltd.",
+            "org": "Global Technology Co., Ltd",
+            "as": "AS133524 Global Technology Co., Ltd.",
+            "query": "204.157.171.42",
+            "type": "http",
+            "port": "8080",
+            "response_time": 8.0
         }
     ]
 }
