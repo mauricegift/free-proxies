@@ -1,26 +1,26 @@
 {
     "countryCode": "IL",
     "country": "Israel",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
             "country": "Israel",
             "countryCode": "IL",
-            "region": "TA",
-            "regionName": "Tel Aviv",
-            "city": "Tel Aviv",
+            "region": "",
+            "regionName": "Judea and Samaria Area",
+            "city": "Dolev",
             "zip": "",
-            "lat": 32.08088,
-            "lon": 34.78057,
-            "timezone": "Asia/Jerusalem",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (il-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.16.4.39",
-            "type": "http",
-            "port": "43554",
-            "response_time": 1.49
+            "lat": 31.9147,
+            "lon": 35.2068,
+            "timezone": "Asia/Hebron",
+            "isp": "BNET network",
+            "org": "BCI Telecommunication & Advanced Technology Company",
+            "as": "AS47253 BCI Telecommunication & Advanced Technology Company",
+            "query": "93.184.7.73",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 2.84
         },
         {
             "status": "success",
@@ -38,8 +38,27 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "51.16.4.39",
             "type": "http",
-            "port": "17032",
-            "response_time": 5.81
+            "port": "48273",
+            "response_time": 3.58
+        },
+        {
+            "status": "success",
+            "country": "Israel",
+            "countryCode": "IL",
+            "region": "TA",
+            "regionName": "Tel Aviv",
+            "city": "Tel Aviv",
+            "zip": "",
+            "lat": 32.08088,
+            "lon": 34.78057,
+            "timezone": "Asia/Jerusalem",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (il-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "51.16.4.39",
+            "type": "http",
+            "port": "24447",
+            "response_time": 7.19
         }
     ]
 }
