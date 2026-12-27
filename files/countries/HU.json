@@ -1,8 +1,27 @@
 {
     "countryCode": "HU",
     "country": "Hungary",
-    "count": 2,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Hungary",
+            "countryCode": "HU",
+            "region": "ZA",
+            "regionName": "Zala County",
+            "city": "Cserszegtomaj",
+            "zip": "8372",
+            "lat": 46.8045,
+            "lon": 17.2175,
+            "timezone": "Europe/Budapest",
+            "isp": "ZNET Telekom",
+            "org": "",
+            "as": "AS57389 ZNET Telekom Zrt",
+            "query": "185.174.17.62",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.89
+        },
         {
             "status": "success",
             "country": "Hungary",
@@ -20,7 +39,7 @@
             "query": "46.107.230.122",
             "type": "socks4",
             "port": "1080",
-            "response_time": 3.35
+            "response_time": 4.0
         },
         {
             "status": "success",
@@ -28,18 +47,18 @@
             "countryCode": "HU",
             "region": "PE",
             "regionName": "Pest County",
-            "city": "Monor",
-            "zip": "2200",
-            "lat": 47.3513,
-            "lon": 19.4473,
+            "city": "D\u00e9legyh\u00e1za",
+            "zip": "2337",
+            "lat": 47.2418,
+            "lon": 19.0941,
             "timezone": "Europe/Budapest",
-            "isp": "2Connect Telecommunications Infrastructure & Network Services Ltd.",
-            "org": "UPC Magyarorszag Kft",
-            "as": "AS21334 2Connect Telecommunications Infrastructure & Network Services Ltd.",
-            "query": "80.98.239.126",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 8.51
+            "isp": "Invitech",
+            "org": "Hiteles Kft.",
+            "as": "AS213455 Alfold.NET Ltd.",
+            "query": "91.82.46.156",
+            "type": "socks4",
+            "port": "56665",
+            "response_time": 6.08
         }
     ]
 }
