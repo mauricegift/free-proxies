@@ -1,8 +1,27 @@
 {
     "countryCode": "FI",
     "country": "Finland",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Helsinki",
+            "zip": "00121",
+            "lat": 60.1699,
+            "lon": 24.9384,
+            "timezone": "Europe/Helsinki",
+            "isp": "NetCrafters OU",
+            "org": "NetCrafters OU",
+            "as": "AS203273 NetCrafters OU",
+            "query": "45.83.27.212",
+            "type": "http",
+            "port": "8080",
+            "response_time": 3.98
+        },
         {
             "status": "success",
             "country": "Finland",
@@ -20,7 +39,7 @@
             "query": "46.62.246.93",
             "type": "socks5",
             "port": "9050",
-            "response_time": 4.73
+            "response_time": 4.95
         }
     ]
 }
