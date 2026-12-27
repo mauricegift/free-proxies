@@ -1,8 +1,27 @@
 {
     "countryCode": "IL",
     "country": "Israel",
-    "count": 2,
+    "count": 5,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Israel",
+            "countryCode": "IL",
+            "region": "TA",
+            "regionName": "Tel Aviv",
+            "city": "Tel Aviv",
+            "zip": "",
+            "lat": 32.0804,
+            "lon": 34.7807,
+            "timezone": "Asia/Jerusalem",
+            "isp": "ITC NG ltd",
+            "org": "ITC NG ltd",
+            "as": "AS202940 ITC NG ltd",
+            "query": "147.236.181.86",
+            "type": "http",
+            "port": "50009",
+            "response_time": 3.58
+        },
         {
             "status": "success",
             "country": "Israel",
@@ -19,8 +38,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "51.16.4.39",
             "type": "http",
-            "port": "97",
-            "response_time": 2.51
+            "port": "12480",
+            "response_time": 5.78
         },
         {
             "status": "success",
@@ -39,7 +58,45 @@
             "query": "51.85.44.162",
             "type": "http",
             "port": "8602",
-            "response_time": 8.4
+            "response_time": 6.0
+        },
+        {
+            "status": "success",
+            "country": "Israel",
+            "countryCode": "IL",
+            "region": "TA",
+            "regionName": "Tel Aviv",
+            "city": "Tel Aviv",
+            "zip": "",
+            "lat": 32.08088,
+            "lon": 34.78057,
+            "timezone": "Asia/Jerusalem",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (il-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "51.17.99.116",
+            "type": "http",
+            "port": "47997",
+            "response_time": 6.78
+        },
+        {
+            "status": "success",
+            "country": "Israel",
+            "countryCode": "IL",
+            "region": "TA",
+            "regionName": "Tel Aviv",
+            "city": "Tel Aviv",
+            "zip": "",
+            "lat": 32.08088,
+            "lon": 34.78057,
+            "timezone": "Asia/Jerusalem",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (il-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "51.17.99.116",
+            "type": "http",
+            "port": "56998",
+            "response_time": 9.55
         }
     ]
 }
