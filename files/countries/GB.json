@@ -1,27 +1,8 @@
 {
     "countryCode": "GB",
     "country": "United Kingdom",
-    "count": 2,
+    "count": 3,
     "proxies": [
-        {
-            "status": "success",
-            "country": "United Kingdom",
-            "countryCode": "GB",
-            "region": "ENG",
-            "regionName": "England",
-            "city": "Rugby",
-            "zip": "CV22",
-            "lat": 52.3709,
-            "lon": -1.26417,
-            "timezone": "Europe/London",
-            "isp": "Wavenet Limited",
-            "org": "Wavenet Limited",
-            "as": "AS5413 Wavenet Limited",
-            "query": "176.35.25.216",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 4.0
-        },
         {
             "status": "success",
             "country": "United Kingdom",
@@ -39,7 +20,45 @@
             "query": "34.105.252.3",
             "type": "http",
             "port": "3128",
-            "response_time": 5.49
+            "response_time": 3.91
+        },
+        {
+            "status": "success",
+            "country": "United Kingdom",
+            "countryCode": "GB",
+            "region": "ENG",
+            "regionName": "England",
+            "city": "London",
+            "zip": "SL1",
+            "lat": 51.5177,
+            "lon": -0.6215,
+            "timezone": "Europe/London",
+            "isp": "Oracle Corporation",
+            "org": "Oracle Cloud Infrastructure (uk-london-1)",
+            "as": "AS31898 Oracle Corporation",
+            "query": "132.145.50.180",
+            "type": "http",
+            "port": "80",
+            "response_time": 5.93
+        },
+        {
+            "status": "success",
+            "country": "United Kingdom",
+            "countryCode": "GB",
+            "region": "LND",
+            "regionName": "England",
+            "city": "London",
+            "zip": "",
+            "lat": 51.50853,
+            "lon": -0.12574,
+            "timezone": "Europe/London",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (eu-west-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "18.170.45.5",
+            "type": "http",
+            "port": "5816",
+            "response_time": 8.39
         }
     ]
 }
