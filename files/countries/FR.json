@@ -1,26 +1,26 @@
 {
     "countryCode": "FR",
     "country": "France",
-    "count": 3,
+    "count": 6,
     "proxies": [
         {
             "status": "success",
             "country": "France",
             "countryCode": "FR",
-            "region": "IDF",
-            "regionName": "\u00cele-de-France",
-            "city": "Saint-Denis",
-            "zip": "93200",
-            "lat": 48.9335,
-            "lon": 2.3661,
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Strasbourg",
+            "zip": "67000",
+            "lat": 48.5848,
+            "lon": 7.7419,
             "timezone": "Europe/Paris",
-            "isp": "Ace Data Centers",
-            "org": "Evoxt (FR)",
-            "as": "AS149440 Evoxt Sdn. Bhd.",
-            "query": "166.0.150.13",
+            "isp": "velia.net Internetdienste GmbH",
+            "org": "RackNerd LLC",
+            "as": "AS29066 velia.net Internetdienste GmbH",
+            "query": "88.218.76.36",
             "type": "socks5",
             "port": "1080",
-            "response_time": 0.5
+            "response_time": 0.32
         },
         {
             "status": "success",
@@ -36,10 +36,29 @@
             "isp": "Contabo GmbH",
             "org": "Contabo GmbH",
             "as": "AS51167 Contabo GmbH",
-            "query": "161.97.88.191",
+            "query": "161.97.126.254",
             "type": "http",
             "port": "3128",
-            "response_time": 1.3
+            "response_time": 0.81
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "ARA",
+            "regionName": "Auvergne-Rh\u00f4ne-Alpes",
+            "city": "Saint-Etienne",
+            "zip": "42100",
+            "lat": 45.4346,
+            "lon": 4.3958,
+            "timezone": "Europe/Paris",
+            "isp": "Orange",
+            "org": "",
+            "as": "AS3215 Orange S.A.",
+            "query": "90.38.232.85",
+            "type": "http",
+            "port": "8118",
+            "response_time": 1.59
         },
         {
             "status": "success",
@@ -58,7 +77,45 @@
             "query": "141.94.22.37",
             "type": "http",
             "port": "3128",
-            "response_time": 1.47
+            "response_time": 1.64
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "PAC",
+            "regionName": "Provence-Alpes-C\u00f4te d'Azur",
+            "city": "Cannes",
+            "zip": "06150",
+            "lat": 43.5513,
+            "lon": 7.01275,
+            "timezone": "Europe/Paris",
+            "isp": "Netwo SAS",
+            "org": "Netwo",
+            "as": "AS35077 Netwo SAS",
+            "query": "166.108.136.193",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.93
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "HDF",
+            "regionName": "Hauts-de-France",
+            "city": "Roubaix",
+            "zip": "59100",
+            "lat": 50.6924,
+            "lon": 3.20113,
+            "timezone": "Europe/Paris",
+            "isp": "OVH SAS",
+            "org": "OVH SAS",
+            "as": "AS16276 OVH SAS",
+            "query": "37.187.109.70",
+            "type": "http",
+            "port": "10111",
+            "response_time": 4.16
         }
     ]
 }
