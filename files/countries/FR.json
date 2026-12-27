@@ -1,27 +1,8 @@
 {
     "countryCode": "FR",
     "country": "France",
-    "count": 3,
+    "count": 4,
     "proxies": [
-        {
-            "status": "success",
-            "country": "France",
-            "countryCode": "FR",
-            "region": "GES",
-            "regionName": "Grand Est",
-            "city": "Strasbourg",
-            "zip": "67000",
-            "lat": 48.5848,
-            "lon": 7.7419,
-            "timezone": "Europe/Paris",
-            "isp": "velia.net Internetdienste GmbH",
-            "org": "RackNerd LLC",
-            "as": "AS29066 velia.net Internetdienste GmbH",
-            "query": "88.218.76.36",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 0.44
-        },
         {
             "status": "success",
             "country": "France",
@@ -39,7 +20,7 @@
             "query": "141.94.22.37",
             "type": "http",
             "port": "3128",
-            "response_time": 2.39
+            "response_time": 0.19
         },
         {
             "status": "success",
@@ -49,16 +30,54 @@
             "regionName": "Grand Est",
             "city": "Strasbourg",
             "zip": "67000",
-            "lat": 48.602,
-            "lon": 7.78352,
+            "lat": 48.5848,
+            "lon": 7.7419,
             "timezone": "Europe/Paris",
-            "isp": "Dauphin Telecom",
-            "org": "Dauphin Telecom",
-            "as": "AS33392 Dauphin Telecom",
-            "query": "170.233.72.43",
+            "isp": "velia.net Internetdienste GmbH",
+            "org": "RackNerd LLC",
+            "as": "AS29066 velia.net Internetdienste GmbH",
+            "query": "88.218.76.36",
             "type": "socks5",
             "port": "1080",
-            "response_time": 3.53
+            "response_time": 2.86
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "IDF",
+            "regionName": "\u00cele-de-France",
+            "city": "Paris",
+            "zip": "75000",
+            "lat": 48.856567,
+            "lon": 2.347322,
+            "timezone": "Europe/Paris",
+            "isp": "Microsoft Corporation",
+            "org": "Microsoft Azure Cloud (francecentral)",
+            "as": "AS8075 Microsoft Corporation",
+            "query": "20.216.216.194",
+            "type": "http",
+            "port": "3128",
+            "response_time": 11.8
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "HDF",
+            "regionName": "Hauts-de-France",
+            "city": "Roubaix",
+            "zip": "59100",
+            "lat": 50.6974,
+            "lon": 3.178,
+            "timezone": "Europe/Paris",
+            "isp": "OVH SAS",
+            "org": "OVH SAS",
+            "as": "AS16276 OVH SAS",
+            "query": "151.80.58.137",
+            "type": "http",
+            "port": "3128",
+            "response_time": 18.23
         }
     ]
 }
