@@ -1,8 +1,27 @@
 {
     "countryCode": "CH",
     "country": "Switzerland",
-    "count": 2,
+    "count": 4,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Switzerland",
+            "countryCode": "CH",
+            "region": "ZH",
+            "regionName": "Zurich",
+            "city": "Zurich",
+            "zip": "",
+            "lat": 47.3595,
+            "lon": 8.6356,
+            "timezone": "Europe/Zurich",
+            "isp": "Google LLC",
+            "org": "Google Cloud (europe-west6)",
+            "as": "AS396982 Google LLC",
+            "query": "34.65.99.32",
+            "type": "http",
+            "port": "3128",
+            "response_time": 1.22
+        },
         {
             "status": "success",
             "country": "Switzerland",
@@ -20,7 +39,7 @@
             "query": "185.191.239.248",
             "type": "http",
             "port": "3128",
-            "response_time": 5.37
+            "response_time": 5.0
         },
         {
             "status": "success",
@@ -39,7 +58,26 @@
             "query": "82.163.7.151",
             "type": "socks5",
             "port": "1080",
-            "response_time": 6.21
+            "response_time": 5.45
+        },
+        {
+            "status": "success",
+            "country": "Switzerland",
+            "countryCode": "CH",
+            "region": "ZH",
+            "regionName": "Zurich",
+            "city": "Zurich",
+            "zip": "",
+            "lat": 47.36667,
+            "lon": 8.55,
+            "timezone": "Europe/Zurich",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (eu-central-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "16.18.22.211",
+            "type": "http",
+            "port": "8662",
+            "response_time": 6.38
         }
     ]
 }
