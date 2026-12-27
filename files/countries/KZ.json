@@ -1,7 +1,7 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -11,16 +11,35 @@
             "regionName": "Almaty",
             "city": "Almaty",
             "zip": "050000",
-            "lat": 43.238,
-            "lon": 76.8829,
+            "lat": 43.2525,
+            "lon": 76.9115,
             "timezone": "Asia/Almaty",
-            "isp": "JSC Kazakhtelecom",
-            "org": "ITSpace",
-            "as": "AS9198 JSC Kazakhtelecom",
-            "query": "95.56.242.36",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 1.36
+            "isp": "NLS Kazakhstan LLC",
+            "org": "NLS Kazakhstan LLC",
+            "as": "AS200590 NLS Kazakhstan LLC",
+            "query": "82.115.62.140",
+            "type": "http",
+            "port": "81",
+            "response_time": 7.17
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "79",
+            "regionName": "Shymkent",
+            "city": "Shymkent",
+            "zip": "",
+            "lat": 42.3069,
+            "lon": 69.6031,
+            "timezone": "Asia/Almaty",
+            "isp": "D-Cloud LLC",
+            "org": "TemirLanNet LLC",
+            "as": "AS202293 TemirLanNet LLC",
+            "query": "91.229.151.118",
+            "type": "http",
+            "port": "8080",
+            "response_time": 9.86
         }
     ]
 }
