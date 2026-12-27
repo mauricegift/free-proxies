@@ -1,7 +1,7 @@
 {
     "countryCode": "CZ",
     "country": "Czechia",
-    "count": 4,
+    "count": 7,
     "proxies": [
         {
             "status": "success",
@@ -9,18 +9,56 @@
             "countryCode": "CZ",
             "region": "52",
             "regionName": "Hradec Kr\u00e1lov\u00e9 Region",
-            "city": "Trutnov",
-            "zip": "541 01",
-            "lat": 50.65,
-            "lon": 15.9333,
+            "city": "Nov\u00e9 M\u011bsto nad Metuj\u00ed",
+            "zip": "549 01",
+            "lat": 50.339,
+            "lon": 16.1457,
             "timezone": "Europe/Prague",
-            "isp": "IP4ISP z.s.p.o",
-            "org": "NECOSS s.r.o",
-            "as": "AS49985 IP4ISP z.s.p.o",
-            "query": "176.62.229.17",
-            "type": "socks5",
+            "isp": "Rtyne.net s.r.o.",
+            "org": "Rocketnet s.r.o",
+            "as": "AS56624 Rtyne.net s.r.o.",
+            "query": "91.237.237.201",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 0.94
+            "response_time": 0.3
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "42",
+            "regionName": "\u00dast\u00ed nad Labem Region",
+            "city": "Louny",
+            "zip": "440 01",
+            "lat": 50.358,
+            "lon": 13.8004,
+            "timezone": "Europe/Prague",
+            "isp": "GRAPESC I.",
+            "org": "",
+            "as": "AS210712 ISP Alliance a.s.",
+            "query": "93.91.156.65",
+            "type": "http",
+            "port": "8080",
+            "response_time": 2.38
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "10",
+            "regionName": "Prague",
+            "city": "Prague",
+            "zip": "186 00",
+            "lat": 50.098,
+            "lon": 14.4503,
+            "timezone": "Europe/Prague",
+            "isp": "Telefonica O2 Czech Republic, a.s.",
+            "org": "CZ.CZNET",
+            "as": "AS5610 O2 Czech Republic, a.s.",
+            "query": "90.178.216.215",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 2.95
         },
         {
             "status": "success",
@@ -28,18 +66,37 @@
             "countryCode": "CZ",
             "region": "72",
             "regionName": "Zl\u00edn",
-            "city": "Zl\u00edn",
-            "zip": "760 01",
-            "lat": 49.2233,
-            "lon": 17.6709,
+            "city": "Uhersk\u00e9 Hradi\u0161t\u011b",
+            "zip": "686 01",
+            "lat": 49.0719,
+            "lon": 17.4638,
             "timezone": "Europe/Prague",
-            "isp": "Internext 2000",
-            "org": "",
-            "as": "AS25424 INTERNEXT 2000",
-            "query": "77.92.222.171",
+            "isp": "O2 Czech Republic, a.s.",
+            "org": "O2 Czech Republic",
+            "as": "AS42908 ORIGINAL AS CZ-NORDICTELECOMREGIONAL",
+            "query": "188.119.98.126",
+            "type": "http",
+            "port": "9999",
+            "response_time": 3.4
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "52",
+            "regionName": "Hradec Kr\u00e1lov\u00e9 Region",
+            "city": "L\u00e1zn\u011b B\u011blohrad",
+            "zip": "507 81",
+            "lat": 50.426,
+            "lon": 15.5828,
+            "timezone": "Europe/Prague",
+            "isp": "Edera Group a.s.",
+            "org": "CEZNET s.r.o",
+            "as": "AS42306 EDERA Group",
+            "query": "37.44.209.68",
             "type": "socks5",
             "port": "1080",
-            "response_time": 3.02
+            "response_time": 4.58
         },
         {
             "status": "success",
@@ -58,7 +115,7 @@
             "query": "77.240.102.149",
             "type": "http",
             "port": "800",
-            "response_time": 3.92
+            "response_time": 8.1
         },
         {
             "status": "success",
@@ -77,7 +134,7 @@
             "query": "185.73.103.23",
             "type": "http",
             "port": "3128",
-            "response_time": 5.18
+            "response_time": 15.01
         }
     ]
 }
