@@ -1,8 +1,27 @@
 {
     "countryCode": "IL",
     "country": "Israel",
-    "count": 3,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Israel",
+            "countryCode": "IL",
+            "region": "TA",
+            "regionName": "Tel Aviv",
+            "city": "Tel Aviv",
+            "zip": "",
+            "lat": 32.08088,
+            "lon": 34.78057,
+            "timezone": "Asia/Jerusalem",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (il-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "51.16.4.39",
+            "type": "http",
+            "port": "24447",
+            "response_time": 4.39
+        },
         {
             "status": "success",
             "country": "Israel",
@@ -19,46 +38,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "51.17.99.135",
             "type": "http",
-            "port": "43512",
-            "response_time": 3.54
-        },
-        {
-            "status": "success",
-            "country": "Israel",
-            "countryCode": "IL",
-            "region": "TA",
-            "regionName": "Tel Aviv",
-            "city": "Tel Aviv",
-            "zip": "",
-            "lat": 32.08088,
-            "lon": 34.78057,
-            "timezone": "Asia/Jerusalem",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (il-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.85.44.162",
-            "type": "http",
-            "port": "50324",
-            "response_time": 9.84
-        },
-        {
-            "status": "success",
-            "country": "Israel",
-            "countryCode": "IL",
-            "region": "TA",
-            "regionName": "Tel Aviv",
-            "city": "Tel Aviv",
-            "zip": "",
-            "lat": 32.08088,
-            "lon": 34.78057,
-            "timezone": "Asia/Jerusalem",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (il-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.17.99.116",
-            "type": "http",
-            "port": "37254",
-            "response_time": 11.99
+            "port": "50951",
+            "response_time": 4.68
         }
     ]
 }
