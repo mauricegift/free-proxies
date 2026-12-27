@@ -1,8 +1,46 @@
 {
     "countryCode": "MN",
     "country": "Mongolia",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Mongolia",
+            "countryCode": "MN",
+            "region": "1",
+            "regionName": "Ulaanbaatar",
+            "city": "Ulan Bator",
+            "zip": "",
+            "lat": 47.9094,
+            "lon": 106.8819,
+            "timezone": "Asia/Ulaanbaatar",
+            "isp": "Intelligent Tools",
+            "org": "MONGOLIA-ITOOLS",
+            "as": "AS63962 iTools JSC",
+            "query": "43.231.114.52",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.49
+        },
+        {
+            "status": "success",
+            "country": "Mongolia",
+            "countryCode": "MN",
+            "region": "1",
+            "regionName": "Ulaanbaatar",
+            "city": "Ulan Bator",
+            "zip": "",
+            "lat": 47.9166,
+            "lon": 106.926,
+            "timezone": "Asia/Ulaanbaatar",
+            "isp": "Mongolia Telecom",
+            "org": "MTC Network",
+            "as": "AS9934 Mongolia Telecom",
+            "query": "202.179.2.250",
+            "type": "http",
+            "port": "8080",
+            "response_time": 6.96
+        },
         {
             "status": "success",
             "country": "Mongolia",
@@ -20,7 +58,7 @@
             "query": "103.11.193.67",
             "type": "http",
             "port": "8080",
-            "response_time": 8.49
+            "response_time": 7.2
         }
     ]
 }
