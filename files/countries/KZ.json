@@ -1,7 +1,7 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -14,13 +14,32 @@
             "lat": 43.238,
             "lon": 76.8829,
             "timezone": "Asia/Almaty",
-            "isp": "JSC Kazakhtelecom",
-            "org": "ITSpace",
-            "as": "AS9198 JSC Kazakhtelecom",
-            "query": "95.56.242.36",
+            "isp": "NLS Kazakhstan LLC",
+            "org": "Beafort Limited",
+            "as": "AS200590 NLS Kazakhstan LLC",
+            "query": "5.180.40.55",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.18
+            "response_time": 5.13
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "71",
+            "regionName": "Astana",
+            "city": "Astana",
+            "zip": "010000",
+            "lat": 51.1655,
+            "lon": 71.4272,
+            "timezone": "Asia/Almaty",
+            "isp": "TTC Network",
+            "org": "",
+            "as": "AS41798 JSC Transtelecom",
+            "query": "91.185.20.162",
+            "type": "http",
+            "port": "8080",
+            "response_time": 7.5
         }
     ]
 }
