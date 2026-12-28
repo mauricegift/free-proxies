@@ -1,8 +1,27 @@
 {
     "countryCode": "CD",
-    "country": "Congo (DRC)",
-    "count": 1,
+    "country": "Democratic Republic of the Congo",
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Democratic Republic of the Congo",
+            "countryCode": "CD",
+            "region": "TA",
+            "regionName": "Tanganyika",
+            "city": "Kalemie",
+            "zip": "",
+            "lat": -5.94749,
+            "lon": 29.1947,
+            "timezone": "Africa/Lubumbashi",
+            "isp": "Global Broadband Solution Inc",
+            "org": "Global Broadband Solution",
+            "as": "AS43076 Global Broadband Solution Inc",
+            "query": "217.171.85.178",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.37
+        },
         {
             "status": "success",
             "country": "Congo (DRC)",
@@ -20,7 +39,26 @@
             "query": "41.174.132.82",
             "type": "socks4",
             "port": "5678",
-            "response_time": 1.8
+            "response_time": 4.47
+        },
+        {
+            "status": "success",
+            "country": "Democratic Republic of the Congo",
+            "countryCode": "CD",
+            "region": "KN",
+            "regionName": "Kinshasa City",
+            "city": "Kinshasa",
+            "zip": "",
+            "lat": -4.44193,
+            "lon": 15.2663,
+            "timezone": "Africa/Kinshasa",
+            "isp": "Mulangane Information Technology Consult SARL - MITC SARL",
+            "org": "",
+            "as": "AS328542 Mulangane Information Technology Consult SARL - MITC SARL",
+            "query": "102.36.168.185",
+            "type": "http",
+            "port": "8080",
+            "response_time": 5.11
         }
     ]
 }
