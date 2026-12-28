@@ -1,7 +1,7 @@
 {
     "countryCode": "HK",
     "country": "Hong Kong",
-    "count": 2,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "176.111.37.5",
             "type": "http",
             "port": "39811",
-            "response_time": 1.35
+            "response_time": 0.37
         },
         {
             "status": "success",
@@ -33,13 +33,70 @@
             "lat": 22.3193,
             "lon": 114.169,
             "timezone": "Asia/Hong_Kong",
-            "isp": "Shenzhen Tencent Computer Systems Company Limited",
-            "org": "Tencent Cloud Computing",
-            "as": "AS132203 Tencent Building, Kejizhongyi Avenue",
-            "query": "43.155.62.157",
+            "isp": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+            "org": "Ucloud Information Technology (hk) Limited",
+            "as": "AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+            "query": "123.58.219.171",
+            "type": "socks5",
+            "port": "10808",
+            "response_time": 1.34
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "KKT",
+            "regionName": "Kwun Tong District",
+            "city": "Kwun Tong",
+            "zip": "",
+            "lat": 22.3129,
+            "lon": 114.223,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "HKBN Enterprise Solutions HK Limited",
+            "org": "Superhub Ltd",
+            "as": "AS136501 HKBN Enterprise Solutions HK Limited",
+            "query": "202.60.229.210",
+            "type": "socks5",
+            "port": "1088",
+            "response_time": 5.29
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "",
+            "regionName": "Central and Western District",
+            "city": "Hong Kong",
+            "zip": "",
+            "lat": 22.27832,
+            "lon": 114.17469,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-east-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "43.198.78.37",
             "type": "http",
-            "port": "443",
-            "response_time": 2.64
+            "port": "34438",
+            "response_time": 5.51
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "HCW",
+            "regionName": "Central and Western District",
+            "city": "Hong Kong",
+            "zip": "",
+            "lat": 22.3193,
+            "lon": 114.1693,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "Hong Kong Communications International Co., Limited",
+            "org": "Ctcsci Tech Limited",
+            "as": "AS140227 Hong Kong Communications International Co., Limited",
+            "query": "200.222.229.31",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 12.51
         }
     ]
 }
