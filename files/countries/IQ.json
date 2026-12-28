@@ -1,7 +1,7 @@
 {
     "countryCode": "IQ",
     "country": "Iraq",
-    "count": 3,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "185.181.111.160",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.69
+            "response_time": 0.78
         },
         {
             "status": "success",
@@ -39,7 +39,26 @@
             "query": "109.224.22.36",
             "type": "socks4",
             "port": "51372",
-            "response_time": 4.07
+            "response_time": 5.14
+        },
+        {
+            "status": "success",
+            "country": "Iraq",
+            "countryCode": "IQ",
+            "region": "SU",
+            "regionName": "Sulaymaniyah Governorate",
+            "city": "Sulaymaniyah",
+            "zip": "",
+            "lat": 35.5558,
+            "lon": 45.4351,
+            "timezone": "Asia/Baghdad",
+            "isp": "NETWORKS-FTTH1",
+            "org": "",
+            "as": "AS44217 IQ Networks for Data and Internet Services Ltd",
+            "query": "62.201.233.59",
+            "type": "socks4",
+            "port": "4145",
+            "response_time": 5.35
         },
         {
             "status": "success",
@@ -53,12 +72,12 @@
             "lon": 44.0157,
             "timezone": "Asia/Baghdad",
             "isp": "Tarin General Trading and Setting Up Internet Device LTD",
-            "org": "Tarin General Trading and Setting Up Internet Device LTD",
+            "org": "",
             "as": "AS197882 Tarin General Trading and Setting Up Internet Device LTD",
-            "query": "130.255.95.177",
-            "type": "socks5",
-            "port": "4080",
-            "response_time": 4.11
+            "query": "159.255.164.163",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 12.32
         }
     ]
 }
