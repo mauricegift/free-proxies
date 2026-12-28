@@ -1,26 +1,45 @@
 {
     "countryCode": "IT",
     "country": "Italy",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "Italy",
             "countryCode": "IT",
-            "region": "25",
-            "regionName": "Lombardy",
-            "city": "Mantua",
-            "zip": "46100",
-            "lat": 45.1596,
-            "lon": 10.7977,
+            "region": "21",
+            "regionName": "Piedmont",
+            "city": "Sostegno",
+            "zip": "13868",
+            "lat": 45.6546,
+            "lon": 8.2718,
             "timezone": "Europe/Rome",
-            "isp": "Mynet",
-            "org": "Mynet  ISP Services",
-            "as": "AS31263 MYNET S.R.L.",
-            "query": "80.68.183.166",
+            "isp": "HAL Service SpA",
+            "org": "Mywic",
+            "as": "AS44092 HAL Service SpA",
+            "query": "195.36.19.23",
             "type": "socks5",
             "port": "1080",
-            "response_time": 5.48
+            "response_time": 2.8
+        },
+        {
+            "status": "success",
+            "country": "Italy",
+            "countryCode": "IT",
+            "region": "82",
+            "regionName": "Sicily",
+            "city": "Porto Empedocle",
+            "zip": "92014",
+            "lat": 37.2882,
+            "lon": 13.5272,
+            "timezone": "Europe/Rome",
+            "isp": "Fastweb Networks",
+            "org": "",
+            "as": "AS12874 Fastweb SpA",
+            "query": "93.55.126.190",
+            "type": "http",
+            "port": "8080",
+            "response_time": 4.51
         }
     ]
 }
