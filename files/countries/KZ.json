@@ -1,7 +1,7 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 3,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "95.182.107.210",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.03
+            "response_time": 1.06
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "35",
+            "regionName": "Karaganda",
+            "city": "Karaganda",
+            "zip": "",
+            "lat": 49.7989,
+            "lon": 73.0994,
+            "timezone": "Asia/Almaty",
+            "isp": "AstanaMegatel Ltd.",
+            "org": "AstanaMegatel Ltd",
+            "as": "AS203481 AstanaMegatel Ltd.",
+            "query": "46.8.252.17",
+            "type": "http",
+            "port": "8123",
+            "response_time": 5.13
         },
         {
             "status": "success",
@@ -29,36 +48,36 @@
             "region": "23",
             "regionName": "Atyrau Oblisi",
             "city": "Atyrau",
-            "zip": "",
+            "zip": "060011",
             "lat": 47.1169,
             "lon": 51.8853,
             "timezone": "Asia/Atyrau",
-            "isp": "Jusan Mobile JSC",
-            "org": "Qmobile",
+            "isp": "JSC \"KazTransCom\"",
+            "org": "Kozhan LLP",
             "as": "AS35104 QMOBILE JSC",
-            "query": "46.235.83.76",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 3.01
+            "query": "93.185.68.82",
+            "type": "http",
+            "port": "8080",
+            "response_time": 9.38
         },
         {
             "status": "success",
             "country": "Kazakhstan",
             "countryCode": "KZ",
-            "region": "75",
-            "regionName": "Almaty",
-            "city": "Almaty",
+            "region": "79",
+            "regionName": "Shymkent",
+            "city": "Shymkent",
             "zip": "",
-            "lat": 43.2525,
-            "lon": 76.9115,
+            "lat": 42.3069,
+            "lon": 69.6031,
             "timezone": "Asia/Almaty",
-            "isp": "Kazakhstan Network Communication LLP",
-            "org": "",
-            "as": "AS58289 Kazakhstan Network Communication LLP",
-            "query": "92.240.243.117",
+            "isp": "D-Cloud LLC",
+            "org": "TemirLanNet LLC",
+            "as": "AS202293 TemirLanNet LLC",
+            "query": "91.229.151.118",
             "type": "http",
-            "port": "81",
-            "response_time": 7.83
+            "port": "8080",
+            "response_time": 9.43
         }
     ]
 }
