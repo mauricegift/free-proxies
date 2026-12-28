@@ -1,27 +1,8 @@
 {
     "countryCode": "AU",
     "country": "Australia",
-    "count": 6,
+    "count": 7,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Australia",
-            "countryCode": "AU",
-            "region": "VIC",
-            "regionName": "Victoria",
-            "city": "Melbourne",
-            "zip": "",
-            "lat": -37.814,
-            "lon": 144.96332,
-            "timezone": "Australia/Melbourne",
-            "isp": "Amazon.com",
-            "org": "AWS EC2 (ap-southeast-4)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.51.53.116",
-            "type": "http",
-            "port": "2428",
-            "response_time": 3.19
-        },
         {
             "status": "success",
             "country": "Australia",
@@ -38,27 +19,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "16.26.208.68",
             "type": "http",
-            "port": "45209",
-            "response_time": 3.65
-        },
-        {
-            "status": "success",
-            "country": "Australia",
-            "countryCode": "AU",
-            "region": "VIC",
-            "regionName": "Victoria",
-            "city": "Sale",
-            "zip": "3850",
-            "lat": -38.1082,
-            "lon": 147.0718,
-            "timezone": "Australia/Melbourne",
-            "isp": "Gippsland Wifi Pty Ltd",
-            "org": "Gippswifi",
-            "as": "AS140051 Gippsland Wifi Pty Ltd",
-            "query": "103.199.83.239",
-            "type": "http",
-            "port": "8080",
-            "response_time": 3.73
+            "port": "23783",
+            "response_time": 3.08
         },
         {
             "status": "success",
@@ -77,7 +39,7 @@
             "query": "13.239.253.213",
             "type": "http",
             "port": "41258",
-            "response_time": 5.1
+            "response_time": 3.59
         },
         {
             "status": "success",
@@ -93,10 +55,48 @@
             "isp": "Amazon.com",
             "org": "AWS EC2 (ap-southeast-4)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.51.5.77",
+            "query": "16.51.53.116",
             "type": "http",
-            "port": "22872",
-            "response_time": 5.17
+            "port": "28122",
+            "response_time": 3.73
+        },
+        {
+            "status": "success",
+            "country": "Australia",
+            "countryCode": "AU",
+            "region": "VIC",
+            "regionName": "Victoria",
+            "city": "Melbourne",
+            "zip": "",
+            "lat": -37.814,
+            "lon": 144.96332,
+            "timezone": "Australia/Melbourne",
+            "isp": "Amazon.com",
+            "org": "AWS EC2 (ap-southeast-4)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "16.51.53.116",
+            "type": "http",
+            "port": "2428",
+            "response_time": 4.1
+        },
+        {
+            "status": "success",
+            "country": "Australia",
+            "countryCode": "AU",
+            "region": "NSW",
+            "regionName": "New South Wales",
+            "city": "Sydney",
+            "zip": "2222",
+            "lat": -33.9701,
+            "lon": 151.0867,
+            "timezone": "Australia/Sydney",
+            "isp": "Dicker Data Ltd",
+            "org": "Dicker Data Ltd",
+            "as": "AS133417 Dicker Data Ltd",
+            "query": "103.248.47.230",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 5.14
         },
         {
             "status": "success",
@@ -112,10 +112,29 @@
             "isp": "Amazon Technologies Inc.",
             "org": "AWS EC2 (ap-southeast-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "3.26.199.107",
+            "query": "3.106.248.225",
             "type": "http",
-            "port": "36887",
-            "response_time": 6.15
+            "port": "12455",
+            "response_time": 6.06
+        },
+        {
+            "status": "success",
+            "country": "Australia",
+            "countryCode": "AU",
+            "region": "NSW",
+            "regionName": "New South Wales",
+            "city": "Sydney",
+            "zip": "",
+            "lat": -33.86785,
+            "lon": 151.20732,
+            "timezone": "Australia/Sydney",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ap-southeast-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "13.239.253.213",
+            "type": "http",
+            "port": "28789",
+            "response_time": 7.78
         }
     ]
 }
