@@ -1,7 +1,7 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -10,17 +10,36 @@
             "region": "23",
             "regionName": "Atyrau Oblisi",
             "city": "Atyrau",
-            "zip": "060011",
+            "zip": "",
             "lat": 47.1169,
             "lon": 51.8853,
             "timezone": "Asia/Atyrau",
-            "isp": "JSC \"KazTransCom\"",
-            "org": "Kozhan LLP",
+            "isp": "Jusan Mobile JSC",
+            "org": "Qmobile",
             "as": "AS35104 QMOBILE JSC",
-            "query": "93.185.68.82",
+            "query": "46.235.83.76",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.09
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "63",
+            "regionName": "East Kazakhstan",
+            "city": "Ust-Kamenogorsk",
+            "zip": "070000",
+            "lat": 49.9713,
+            "lon": 82.6103,
+            "timezone": "Asia/Almaty",
+            "isp": "Freedom Data Centers LLP",
+            "org": "Freedomtelecom",
+            "as": "AS58172 FREEDOM TELECOM LLP",
+            "query": "85.116.179.6",
             "type": "http",
             "port": "8080",
-            "response_time": 2.2
+            "response_time": 2.97
         }
     ]
 }
