@@ -1,26 +1,26 @@
 {
     "countryCode": "SY",
     "country": "Syria",
-    "count": 6,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
             "country": "Syria",
             "countryCode": "SY",
-            "region": "DI",
-            "regionName": "Damascus Governorate",
-            "city": "Damascus",
+            "region": "HL",
+            "regionName": "Aleppo Governorate",
+            "city": "Aleppo",
             "zip": "",
-            "lat": 33.5132,
-            "lon": 36.2768,
+            "lat": 36.2,
+            "lon": 37.1615,
             "timezone": "Asia/Damascus",
             "isp": "High Speed For Internet Services L.L.C",
-            "org": "Layershift Limited",
+            "org": "Enflow B.V",
             "as": "AS216472 High Speed For Internet Services L.L.C",
-            "query": "195.5.168.130",
-            "type": "http",
-            "port": "8080",
-            "response_time": 1.35
+            "query": "193.33.157.101",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.92
         },
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "89.43.135.181",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.93
+            "response_time": 5.08
         },
         {
             "status": "success",
@@ -55,29 +55,10 @@
             "isp": "High Speed For Internet Services L.L.C",
             "org": "HU Pantel INT",
             "as": "AS216472 High Speed For Internet Services L.L.C",
-            "query": "89.43.133.122",
+            "query": "89.43.133.131",
             "type": "http",
             "port": "8080",
-            "response_time": 2.26
-        },
-        {
-            "status": "success",
-            "country": "Syria",
-            "countryCode": "SY",
-            "region": "DI",
-            "regionName": "Damascus Governorate",
-            "city": "Damascus",
-            "zip": "",
-            "lat": 33.5132,
-            "lon": 36.2768,
-            "timezone": "Asia/Damascus",
-            "isp": "ISP-TARASSUL",
-            "org": "",
-            "as": "AS29256 STE PDN Internal AS",
-            "query": "178.253.111.66",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 2.72
+            "response_time": 5.32
         },
         {
             "status": "success",
@@ -85,37 +66,18 @@
             "countryCode": "SY",
             "region": "RD",
             "regionName": "Rif-dimashq",
-            "city": "Douma",
+            "city": "Al Mulay\u1e29ah",
             "zip": "",
-            "lat": 33.5718,
-            "lon": 36.4027,
+            "lat": 33.4852,
+            "lon": 36.3756,
             "timezone": "Asia/Damascus",
             "isp": "ISP-TARASSUL",
             "org": "",
             "as": "AS29256 STE PDN Internal AS",
-            "query": "78.155.66.84",
+            "query": "78.155.67.224",
             "type": "http",
             "port": "8080",
-            "response_time": 4.05
-        },
-        {
-            "status": "success",
-            "country": "Syria",
-            "countryCode": "SY",
-            "region": "HL",
-            "regionName": "Aleppo Governorate",
-            "city": "Manbij",
-            "zip": "",
-            "lat": 36.5281,
-            "lon": 37.9549,
-            "timezone": "Asia/Damascus",
-            "isp": "High Speed For Internet Services L.L.C",
-            "org": "",
-            "as": "AS216472 High Speed For Internet Services L.L.C",
-            "query": "89.43.135.42",
-            "type": "http",
-            "port": "8080",
-            "response_time": 4.93
+            "response_time": 8.38
         }
     ]
 }
