@@ -7,6 +7,25 @@
             "status": "success",
             "country": "Spain",
             "countryCode": "ES",
+            "region": "MD",
+            "regionName": "Madrid",
+            "city": "Madrid",
+            "zip": "28023",
+            "lat": 40.4543,
+            "lon": -3.7857,
+            "timezone": "Europe/Madrid",
+            "isp": "Telefonica de Espana SAU",
+            "org": "RIMA (Red IP Multi Acceso)",
+            "as": "AS3352 TELEFONICA DE ESPANA S.A.U.",
+            "query": "83.56.15.57",
+            "type": "socks4",
+            "port": "5678",
+            "response_time": 0.85
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
             "region": "AR",
             "regionName": "Aragon",
             "city": "Zaragoza",
@@ -17,10 +36,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (eu-south-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.43.85.195",
+            "query": "35.43.246.3",
             "type": "http",
-            "port": "10417",
-            "response_time": 0.92
+            "port": "20721",
+            "response_time": 4.94
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "35.43.246.3",
             "type": "http",
             "port": "10890",
-            "response_time": 1.04
+            "response_time": 5.89
         },
         {
             "status": "success",
@@ -55,29 +74,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (eu-south-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.43.246.3",
+            "query": "35.43.85.195",
             "type": "http",
-            "port": "11277",
-            "response_time": 1.07
-        },
-        {
-            "status": "success",
-            "country": "Spain",
-            "countryCode": "ES",
-            "region": "AR",
-            "regionName": "Aragon",
-            "city": "Zaragoza",
-            "zip": "",
-            "lat": 41.65606,
-            "lon": -0.87734,
-            "timezone": "Europe/Madrid",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (eu-south-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.94.221.175",
-            "type": "http",
-            "port": "55291",
-            "response_time": 6.61
+            "port": "9185",
+            "response_time": 6.49
         }
     ]
 }
