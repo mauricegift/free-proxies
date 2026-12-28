@@ -1,8 +1,27 @@
 {
     "countryCode": "ES",
     "country": "Spain",
-    "count": 3,
+    "count": 4,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "AR",
+            "regionName": "Aragon",
+            "city": "Zaragoza",
+            "zip": "",
+            "lat": 41.65606,
+            "lon": -0.87734,
+            "timezone": "Europe/Madrid",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (eu-south-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "35.43.246.3",
+            "type": "http",
+            "port": "10890",
+            "response_time": 1.7
+        },
         {
             "status": "success",
             "country": "Spain",
@@ -19,8 +38,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "35.43.85.195",
             "type": "http",
-            "port": "23086",
-            "response_time": 7.31
+            "port": "9185",
+            "response_time": 2.37
         },
         {
             "status": "success",
@@ -39,26 +58,26 @@
             "query": "35.43.246.3",
             "type": "http",
             "port": "20721",
-            "response_time": 8.08
+            "response_time": 2.46
         },
         {
             "status": "success",
             "country": "Spain",
             "countryCode": "ES",
-            "region": "AR",
-            "regionName": "Aragon",
-            "city": "Zaragoza",
-            "zip": "",
-            "lat": 41.65606,
-            "lon": -0.87734,
+            "region": "MD",
+            "regionName": "Madrid",
+            "city": "Madrid",
+            "zip": "28023",
+            "lat": 40.4543,
+            "lon": -3.7857,
             "timezone": "Europe/Madrid",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (eu-south-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.43.246.3",
-            "type": "http",
-            "port": "10890",
-            "response_time": 9.27
+            "isp": "Telefonica de Espana SAU",
+            "org": "RIMA (Red IP Multi Acceso)",
+            "as": "AS3352 TELEFONICA DE ESPANA S.A.U.",
+            "query": "83.56.15.57",
+            "type": "socks4",
+            "port": "5678",
+            "response_time": 4.7
         }
     ]
 }
