@@ -1,7 +1,7 @@
 {
     "countryCode": "FR",
     "country": "France",
-    "count": 3,
+    "count": 7,
     "proxies": [
         {
             "status": "success",
@@ -15,12 +15,12 @@
             "lon": 8.1851,
             "timezone": "Europe/Paris",
             "isp": "Contabo GmbH",
-            "org": "TerraTransit AG",
+            "org": "",
             "as": "AS51167 Contabo GmbH",
-            "query": "109.123.254.197",
-            "type": "http",
-            "port": "3128",
-            "response_time": 0.67
+            "query": "109.199.107.68",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 0.11
         },
         {
             "status": "success",
@@ -39,7 +39,26 @@
             "query": "141.94.22.37",
             "type": "http",
             "port": "3128",
-            "response_time": 0.8
+            "response_time": 0.38
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Strasbourg",
+            "zip": "67000",
+            "lat": 48.602,
+            "lon": 7.78352,
+            "timezone": "Europe/Paris",
+            "isp": "Dauphin Telecom",
+            "org": "Dauphin Telecom",
+            "as": "AS33392 Dauphin Telecom",
+            "query": "170.233.72.43",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.33
         },
         {
             "status": "success",
@@ -53,12 +72,69 @@
             "lon": 8.1851,
             "timezone": "Europe/Paris",
             "isp": "Contabo GmbH",
-            "org": "",
+            "org": "Contabo GmbH",
             "as": "AS51167 Contabo GmbH",
-            "query": "109.199.107.68",
+            "query": "83.171.249.38",
             "type": "socks5",
             "port": "1080",
-            "response_time": 4.06
+            "response_time": 1.5
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Lauterbourg",
+            "zip": "67630",
+            "lat": 48.9742,
+            "lon": 8.1851,
+            "timezone": "Europe/Paris",
+            "isp": "Contabo GmbH",
+            "org": "Contabo GmbH",
+            "as": "AS51167 Contabo GmbH",
+            "query": "38.242.204.27",
+            "type": "http",
+            "port": "3128",
+            "response_time": 2.22
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Lauterbourg",
+            "zip": "67630",
+            "lat": 48.9742,
+            "lon": 8.1851,
+            "timezone": "Europe/Paris",
+            "isp": "Contabo GmbH",
+            "org": "TerraTransit AG",
+            "as": "AS51167 Contabo GmbH",
+            "query": "109.123.254.197",
+            "type": "http",
+            "port": "3128",
+            "response_time": 2.88
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Lauterbourg",
+            "zip": "67630",
+            "lat": 48.9742,
+            "lon": 8.1851,
+            "timezone": "Europe/Paris",
+            "isp": "Contabo GmbH",
+            "org": "Contabo GmbH",
+            "as": "AS51167 Contabo GmbH",
+            "query": "161.97.78.86",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 9.06
         }
     ]
 }
