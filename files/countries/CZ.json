@@ -1,26 +1,45 @@
 {
     "countryCode": "CZ",
     "country": "Czechia",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "Czechia",
             "countryCode": "CZ",
-            "region": "20",
-            "regionName": "Central Bohemia",
-            "city": "P\u0159\u00edbram",
-            "zip": "261 01",
-            "lat": 49.6987,
-            "lon": 14.1948,
+            "region": "31",
+            "regionName": "South Bohemian Region",
+            "city": "\u010cesk\u00e9 Bud\u011bjovice",
+            "zip": "370 06",
+            "lat": 48.9359,
+            "lon": 14.5568,
             "timezone": "Europe/Prague",
-            "isp": "IP4ISP z.s.p.o",
-            "org": "Vylpb Static Ip Customers and Servers",
+            "isp": "IP4ISP z.s.p.o. network",
+            "org": "LuckyNet s.r.o.",
             "as": "AS49985 IP4ISP z.s.p.o",
-            "query": "176.62.233.206",
-            "type": "socks5",
+            "query": "188.120.198.182",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 3.98
+            "response_time": 2.29
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "31",
+            "regionName": "South Bohemian Region",
+            "city": "Vimperk",
+            "zip": "385 01",
+            "lat": 49.0531,
+            "lon": 13.7733,
+            "timezone": "Europe/Prague",
+            "isp": "IT PROFI s.r.o",
+            "org": "IP Profi",
+            "as": "AS3161 IT PROFI s.r.o.",
+            "query": "194.1.188.8",
+            "type": "socks4",
+            "port": "60606",
+            "response_time": 3.32
         }
     ]
 }
