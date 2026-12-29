@@ -1,8 +1,46 @@
 {
     "countryCode": "IT",
     "country": "Italy",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Italy",
+            "countryCode": "IT",
+            "region": "34",
+            "regionName": "Veneto",
+            "city": "Campalto",
+            "zip": "30173",
+            "lat": 45.4806,
+            "lon": 12.2875,
+            "timezone": "Europe/Rome",
+            "isp": "NGI",
+            "org": "NGI Spa",
+            "as": "AS35612 EOLO S.p.A.",
+            "query": "78.134.20.48",
+            "type": "http",
+            "port": "8080",
+            "response_time": 3.9
+        },
+        {
+            "status": "success",
+            "country": "Italy",
+            "countryCode": "IT",
+            "region": "62",
+            "regionName": "Lazio",
+            "city": "Pomezia",
+            "zip": "00071",
+            "lat": 41.6693,
+            "lon": 12.5012,
+            "timezone": "Europe/Rome",
+            "isp": "Ehinet Srl",
+            "org": "Ehinet Srl",
+            "as": "AS43989 Ehinet Srl",
+            "query": "79.98.46.212",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 4.07
+        },
         {
             "status": "success",
             "country": "Italy",
@@ -20,7 +58,7 @@
             "query": "93.187.26.134",
             "type": "http",
             "port": "58080",
-            "response_time": 2.54
+            "response_time": 5.64
         }
     ]
 }
