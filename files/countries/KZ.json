@@ -1,8 +1,27 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "75",
+            "regionName": "Almaty",
+            "city": "Almaty",
+            "zip": "050000",
+            "lat": 43.2511,
+            "lon": 76.9447,
+            "timezone": "Asia/Almaty",
+            "isp": "JSC Kazakhtelecom",
+            "org": "JSC Kazakhtelecom",
+            "as": "AS50482 JSC Kazakhtelecom",
+            "query": "212.154.248.46",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.9
+        },
         {
             "status": "success",
             "country": "Kazakhstan",
@@ -20,7 +39,7 @@
             "query": "31.169.30.214",
             "type": "socks5",
             "port": "1080",
-            "response_time": 6.38
+            "response_time": 5.31
         }
     ]
 }
