@@ -1,26 +1,45 @@
 {
     "countryCode": "IT",
     "country": "Italy",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "Italy",
             "countryCode": "IT",
-            "region": "23",
-            "regionName": "Aosta Valley",
-            "city": "Aosta",
-            "zip": "11100",
-            "lat": 45.7355,
-            "lon": 7.322,
+            "region": "72",
+            "regionName": "Campania",
+            "city": "Naples",
+            "zip": "80132",
+            "lat": 40.8449,
+            "lon": 14.2716,
             "timezone": "Europe/Rome",
-            "isp": "FASTALP",
+            "isp": "Vodafone",
             "org": "",
-            "as": "AS51300 Telecomunicazioni digitali Fastalp S.R.L.",
-            "query": "193.135.146.129",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 2.31
+            "as": "AS30722 Fastweb SpA",
+            "query": "5.95.121.180",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 1.51
+        },
+        {
+            "status": "success",
+            "country": "Italy",
+            "countryCode": "IT",
+            "region": "52",
+            "regionName": "Tuscany",
+            "city": "San Giovanni Valdarno",
+            "zip": "52027",
+            "lat": 43.5707,
+            "lon": 11.5331,
+            "timezone": "Europe/Rome",
+            "isp": "T&T Tecnologie e Telecomunicazioni Srl",
+            "org": "T&T Tecnologie e Telecomunicazioni Srl",
+            "as": "AS200100 T&T Tecnologie e Telecomunicazioni Srl",
+            "query": "91.192.25.158",
+            "type": "socks4",
+            "port": "4145",
+            "response_time": 5.6
         }
     ]
 }
