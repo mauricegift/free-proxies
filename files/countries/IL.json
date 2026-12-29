@@ -1,8 +1,27 @@
 {
     "countryCode": "IL",
     "country": "Israel",
-    "count": 3,
+    "count": 4,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Israel",
+            "countryCode": "IL",
+            "region": "",
+            "regionName": "Judea and Samaria Area",
+            "city": "Dolev",
+            "zip": "",
+            "lat": 31.9147,
+            "lon": 35.2068,
+            "timezone": "Asia/Hebron",
+            "isp": "BNET network",
+            "org": "BCI Telecommunication & Advanced Technology Company",
+            "as": "AS47253 BCI Telecommunication & Advanced Technology Company",
+            "query": "93.184.7.73",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 0.51
+        },
         {
             "status": "success",
             "country": "Israel",
@@ -20,7 +39,7 @@
             "query": "147.236.181.86",
             "type": "http",
             "port": "50009",
-            "response_time": 3.63
+            "response_time": 4.79
         },
         {
             "status": "success",
@@ -36,10 +55,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (il-central-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.85.44.162",
+            "query": "51.16.4.39",
             "type": "http",
-            "port": "41576",
-            "response_time": 5.99
+            "port": "25161",
+            "response_time": 8.08
         },
         {
             "status": "success",
@@ -55,10 +74,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (il-central-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.85.44.162",
+            "query": "51.16.4.39",
             "type": "http",
-            "port": "44613",
-            "response_time": 6.61
+            "port": "45052",
+            "response_time": 9.1
         }
     ]
 }
