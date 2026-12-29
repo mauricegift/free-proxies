@@ -1,7 +1,7 @@
 {
     "countryCode": "CZ",
     "country": "Czechia",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "188.120.198.182",
             "type": "socks4",
             "port": "1080",
-            "response_time": 2.29
+            "response_time": 1.29
         },
         {
             "status": "success",
@@ -39,7 +39,26 @@
             "query": "194.1.188.8",
             "type": "socks4",
             "port": "60606",
-            "response_time": 3.32
+            "response_time": 1.37
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "42",
+            "regionName": "\u00dast\u00ed nad Labem Region",
+            "city": "Louny",
+            "zip": "440 01",
+            "lat": 50.358,
+            "lon": 13.8004,
+            "timezone": "Europe/Prague",
+            "isp": "Luminet2",
+            "org": "",
+            "as": "AS210712 ISP Alliance a.s.",
+            "query": "185.94.4.106",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 4.21
         }
     ]
 }
