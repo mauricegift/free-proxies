@@ -1,7 +1,7 @@
 {
     "countryCode": "GB",
     "country": "United Kingdom",
-    "count": 3,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,45 +20,26 @@
             "query": "34.105.252.3",
             "type": "http",
             "port": "3128",
-            "response_time": 0.28
+            "response_time": 1.96
         },
         {
             "status": "success",
             "country": "United Kingdom",
             "countryCode": "GB",
-            "region": "LND",
+            "region": "ENG",
             "regionName": "England",
-            "city": "London",
-            "zip": "",
-            "lat": 51.50853,
-            "lon": -0.12574,
+            "city": "City of London",
+            "zip": "EC4N",
+            "lat": 51.5164,
+            "lon": -0.093,
             "timezone": "Europe/London",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (eu-west-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "18.170.45.5",
+            "isp": "Ipxo LLC",
+            "org": "Ipxo LLC",
+            "as": "AS203758 EUGAMEHOST LTD",
+            "query": "23.26.247.126",
             "type": "http",
-            "port": "20185",
-            "response_time": 11.13
-        },
-        {
-            "status": "success",
-            "country": "United Kingdom",
-            "countryCode": "GB",
-            "region": "LND",
-            "regionName": "England",
-            "city": "London",
-            "zip": "",
-            "lat": 51.50853,
-            "lon": -0.12574,
-            "timezone": "Europe/London",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (eu-west-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "18.170.45.5",
-            "type": "http",
-            "port": "41414",
-            "response_time": 12.72
+            "port": "3128",
+            "response_time": 5.71
         }
     ]
 }
