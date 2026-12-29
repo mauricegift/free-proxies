@@ -1,7 +1,7 @@
 {
     "countryCode": "NG",
     "country": "Nigeria",
-    "count": 3,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -14,13 +14,13 @@
             "lat": 6.52438,
             "lon": 3.37921,
             "timezone": "Africa/Lagos",
-            "isp": "Accelon",
-            "org": "Aiico Multishield",
-            "as": "AS30988 IS InternetSolutions Limited",
-            "query": "197.156.229.82",
-            "type": "http",
-            "port": "3128",
-            "response_time": 0.89
+            "isp": "eStream Networks",
+            "org": "Posh Apartment Adeniyi Jones IKJ",
+            "as": "AS37629 eStream Networks",
+            "query": "196.1.182.130",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.21
         },
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "41.76.198.25",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.22
+            "response_time": 2.02
         },
         {
             "status": "success",
@@ -49,16 +49,35 @@
             "regionName": "Lagos",
             "city": "Lagos",
             "zip": "",
-            "lat": 6.52438,
-            "lon": 3.37921,
+            "lat": 6.4474,
+            "lon": 3.3903,
             "timezone": "Africa/Lagos",
-            "isp": "Vodacom Business Nigeria",
-            "org": "Guinness",
-            "as": "AS16284 Inq. Digital Nigeria",
-            "query": "217.14.86.143",
-            "type": "socks5",
+            "isp": "Timeless Network Services Ltd",
+            "org": "Timeless Network Solutions",
+            "as": "AS328555 Timeless Network Services Ltd",
+            "query": "102.36.231.77",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 3.2
+            "response_time": 3.89
+        },
+        {
+            "status": "success",
+            "country": "Nigeria",
+            "countryCode": "NG",
+            "region": "LA",
+            "regionName": "Lagos",
+            "city": "Lagos",
+            "zip": "",
+            "lat": 6.43031,
+            "lon": 3.41306,
+            "timezone": "Africa/Lagos",
+            "isp": "Glo1 Enterprisez",
+            "org": "",
+            "as": "AS37148 Globacom Limited",
+            "query": "41.203.76.166",
+            "type": "http",
+            "port": "8080",
+            "response_time": 5.26
         }
     ]
 }
