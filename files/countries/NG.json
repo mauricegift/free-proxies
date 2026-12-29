@@ -1,8 +1,27 @@
 {
     "countryCode": "NG",
     "country": "Nigeria",
-    "count": 2,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Nigeria",
+            "countryCode": "NG",
+            "region": "LA",
+            "regionName": "Lagos",
+            "city": "Lagos",
+            "zip": "",
+            "lat": 6.5243,
+            "lon": 3.3792,
+            "timezone": "Africa/Lagos",
+            "isp": "Space Exploration Technologies Corporation",
+            "org": "SpaceX Services, Inc",
+            "as": "AS14593 Space Exploration Technologies Corporation",
+            "query": "129.222.204.27",
+            "type": "http",
+            "port": "10000",
+            "response_time": 1.9
+        },
         {
             "status": "success",
             "country": "Nigeria",
@@ -20,7 +39,7 @@
             "query": "105.113.53.98",
             "type": "socks4",
             "port": "1080",
-            "response_time": 6.12
+            "response_time": 3.12
         },
         {
             "status": "success",
@@ -33,13 +52,13 @@
             "lat": 6.4474,
             "lon": 3.3903,
             "timezone": "Africa/Lagos",
-            "isp": "Main one Cable Company Nigeria Limited",
-            "org": "",
-            "as": "AS37282 Main one Cable Company Nigeria Limited",
-            "query": "154.113.198.17",
-            "type": "socks4",
-            "port": "5678",
-            "response_time": 6.86
+            "isp": "Fibernet Broadband Ltd",
+            "org": "Fibernet Broadband Ltd",
+            "as": "AS329487 Fibernet Broadband Ltd",
+            "query": "102.207.252.20",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 6.69
         }
     ]
 }
