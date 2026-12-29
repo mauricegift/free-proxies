@@ -1,7 +1,7 @@
 {
     "countryCode": "TZ",
     "country": "Tanzania",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,26 +20,45 @@
             "query": "165.16.192.202",
             "type": "socks4",
             "port": "1080",
-            "response_time": 0.9
+            "response_time": 2.18
         },
         {
             "status": "success",
             "country": "Tanzania",
             "countryCode": "TZ",
-            "region": "02",
-            "regionName": "Dar es Salaam Region",
-            "city": "Dar es Salaam",
+            "region": "01",
+            "regionName": "Arusha",
+            "city": "Arusha",
             "zip": "",
-            "lat": -6.827,
-            "lon": 39.2675,
+            "lat": -3.3691,
+            "lon": 36.686,
             "timezone": "Africa/Dar_es_Salaam",
-            "isp": "Tanzania Education And Research Network",
-            "org": "Tanzania Education And Research Network",
-            "as": "AS37182 Tanzania Education And Research Network",
-            "query": "41.93.63.66",
+            "isp": "Habari Node Ltd",
+            "org": "Habari ips",
+            "as": "AS36909 Habari Node Public Limited",
+            "query": "41.220.138.55",
             "type": "http",
             "port": "8080",
-            "response_time": 6.86
+            "response_time": 6.52
+        },
+        {
+            "status": "success",
+            "country": "Tanzania",
+            "countryCode": "TZ",
+            "region": "09",
+            "regionName": "Kilimanjaro",
+            "city": "Moshi",
+            "zip": "",
+            "lat": -3.35,
+            "lon": 37.3333,
+            "timezone": "Africa/Dar_es_Salaam",
+            "isp": "Habari Node Public Limited",
+            "org": "Habari KiliWireless",
+            "as": "AS36909 Habari Node Public Limited",
+            "query": "41.78.170.178",
+            "type": "http",
+            "port": "8040",
+            "response_time": 7.1
         }
     ]
 }
