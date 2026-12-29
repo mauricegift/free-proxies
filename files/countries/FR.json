@@ -1,7 +1,7 @@
 {
     "countryCode": "FR",
     "country": "France",
-    "count": 4,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -15,31 +15,12 @@
             "lon": 8.1851,
             "timezone": "Europe/Paris",
             "isp": "Contabo GmbH",
-            "org": "Contabo GmbH",
+            "org": "",
             "as": "AS51167 Contabo GmbH",
-            "query": "158.220.101.43",
+            "query": "109.199.107.68",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.6
-        },
-        {
-            "status": "success",
-            "country": "France",
-            "countryCode": "FR",
-            "region": "IDF",
-            "regionName": "\u00cele-de-France",
-            "city": "Paris",
-            "zip": "75000",
-            "lat": 48.8575,
-            "lon": 2.35138,
-            "timezone": "Europe/Paris",
-            "isp": "High Speed For Internet Services L.L.C",
-            "org": "IPbnb LLC",
-            "as": "AS216472 High Speed For Internet Services L.L.C",
-            "query": "191.44.91.185",
-            "type": "http",
-            "port": "8080",
-            "response_time": 1.7
+            "response_time": 0.16
         },
         {
             "status": "success",
@@ -58,7 +39,7 @@
             "query": "141.94.22.37",
             "type": "http",
             "port": "3128",
-            "response_time": 2.08
+            "response_time": 1.6
         },
         {
             "status": "success",
@@ -74,10 +55,48 @@
             "isp": "Contabo GmbH",
             "org": "Contabo GmbH",
             "as": "AS51167 Contabo GmbH",
-            "query": "5.189.160.163",
+            "query": "83.171.249.38",
             "type": "socks5",
-            "port": "9100",
-            "response_time": 7.02
+            "port": "1080",
+            "response_time": 2.01
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "PAC",
+            "regionName": "Provence-Alpes-C\u00f4te d'Azur",
+            "city": "Cannes",
+            "zip": "06150",
+            "lat": 43.5513,
+            "lon": 7.01275,
+            "timezone": "Europe/Paris",
+            "isp": "Netwo SAS",
+            "org": "Netwo",
+            "as": "AS35077 Netwo SAS",
+            "query": "166.108.136.193",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.72
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "IDF",
+            "regionName": "\u00cele-de-France",
+            "city": "Paris",
+            "zip": "75000",
+            "lat": 48.8575,
+            "lon": 2.35138,
+            "timezone": "Europe/Paris",
+            "isp": "High Speed For Internet Services L.L.C",
+            "org": "IPbnb LLC",
+            "as": "AS216472 High Speed For Internet Services L.L.C",
+            "query": "191.44.91.185",
+            "type": "http",
+            "port": "8080",
+            "response_time": 3.83
         }
     ]
 }
