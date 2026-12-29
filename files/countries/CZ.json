@@ -1,26 +1,45 @@
 {
     "countryCode": "CZ",
     "country": "Czechia",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
             "country": "Czechia",
             "countryCode": "CZ",
-            "region": "10",
-            "regionName": "Prague",
-            "city": "Prague",
-            "zip": "186 00",
-            "lat": 50.098,
-            "lon": 14.4503,
+            "region": "20",
+            "regionName": "Central Bohemia",
+            "city": "P\u0159\u00edbram",
+            "zip": "261 01",
+            "lat": 49.6987,
+            "lon": 14.1948,
             "timezone": "Europe/Prague",
-            "isp": "Telefonica O2 Czech Republic, a.s.",
-            "org": "CZ.CZNET",
-            "as": "AS5610 O2 Czech Republic, a.s.",
-            "query": "90.178.216.215",
-            "type": "socks4",
-            "port": "4153",
-            "response_time": 0.85
+            "isp": "IP4ISP z.s.p.o",
+            "org": "Vylpb Static Ip Customers and Servers",
+            "as": "AS49985 IP4ISP z.s.p.o",
+            "query": "176.62.233.206",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 0.39
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "72",
+            "regionName": "Zl\u00edn",
+            "city": "Zl\u00edn",
+            "zip": "760 01",
+            "lat": 49.2233,
+            "lon": 17.6709,
+            "timezone": "Europe/Prague",
+            "isp": "Internext 2000",
+            "org": "",
+            "as": "AS25424 INTERNEXT 2000",
+            "query": "77.92.222.171",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.3
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "176.62.229.17",
             "type": "socks5",
             "port": "1080",
-            "response_time": 2.18
+            "response_time": 3.51
         }
     ]
 }
