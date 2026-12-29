@@ -1,26 +1,45 @@
 {
     "countryCode": "PR",
     "country": "Puerto Rico",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
             "country": "Puerto Rico",
             "countryCode": "PR",
             "region": "",
-            "regionName": "San Juan",
-            "city": "Eleanor Roosevelt",
-            "zip": "",
-            "lat": 18.4163,
-            "lon": -66.064,
+            "regionName": "Guaynabo",
+            "city": "Guaynabo",
+            "zip": "00968",
+            "lat": 18.416,
+            "lon": -66.107,
             "timezone": "America/Puerto_Rico",
             "isp": "OSNET Wireless",
             "org": "FiberX",
             "as": "AS21559 OSNET",
-            "query": "72.46.158.193",
+            "query": "104.238.232.210",
             "type": "http",
-            "port": "8087",
-            "response_time": 4.94
+            "port": "999",
+            "response_time": 4.71
+        },
+        {
+            "status": "success",
+            "country": "Puerto Rico",
+            "countryCode": "PR",
+            "region": "",
+            "regionName": "Humacao",
+            "city": "Humacao",
+            "zip": "00791",
+            "lat": 18.1524,
+            "lon": -65.8207,
+            "timezone": "America/Puerto_Rico",
+            "isp": "OSNET Wireless",
+            "org": "OSNet Wireless",
+            "as": "AS21559 OSNET",
+            "query": "154.64.211.145",
+            "type": "http",
+            "port": "999",
+            "response_time": 6.14
         }
     ]
 }
