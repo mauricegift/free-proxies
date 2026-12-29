@@ -1,8 +1,27 @@
 {
     "countryCode": "ES",
     "country": "Spain",
-    "count": 5,
+    "count": 7,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "CT",
+            "regionName": "Catalonia",
+            "city": "Terrassa",
+            "zip": "08225",
+            "lat": 41.5804,
+            "lon": 2.02231,
+            "timezone": "Europe/Madrid",
+            "isp": "TDENET (Red de servicios IP)",
+            "org": "Industrial Gradhermetic S.A.E.",
+            "as": "AS3352 TELEFONICA DE ESPANA S.A.U.",
+            "query": "194.224.186.253",
+            "type": "http",
+            "port": "8000",
+            "response_time": 0.91
+        },
         {
             "status": "success",
             "country": "Spain",
@@ -20,26 +39,45 @@
             "query": "31.14.207.2",
             "type": "socks4",
             "port": "1080",
-            "response_time": 0.48
+            "response_time": 2.04
         },
         {
             "status": "success",
             "country": "Spain",
             "countryCode": "ES",
-            "region": "CN",
-            "regionName": "Canary Islands",
-            "city": "Las Palmas de Gran Canaria",
-            "zip": "35010",
-            "lat": 28.1,
-            "lon": -15.4098,
-            "timezone": "Atlantic/Canary",
-            "isp": "EUSKALTEL",
-            "org": "",
-            "as": "AS15704 XFERA Moviles S.A.",
-            "query": "85.86.236.141",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 1.87
+            "region": "CT",
+            "regionName": "Catalonia",
+            "city": "Terrassa",
+            "zip": "08225",
+            "lat": 41.5804,
+            "lon": 2.02231,
+            "timezone": "Europe/Madrid",
+            "isp": "TDENET (Red de servicios IP)",
+            "org": "Industrial Gradhermetic S.A.E.",
+            "as": "AS3352 TELEFONICA DE ESPANA S.A.U.",
+            "query": "194.224.186.252",
+            "type": "http",
+            "port": "8000",
+            "response_time": 3.31
+        },
+        {
+            "status": "success",
+            "country": "Spain",
+            "countryCode": "ES",
+            "region": "AR",
+            "regionName": "Aragon",
+            "city": "Zaragoza",
+            "zip": "",
+            "lat": 41.65606,
+            "lon": -0.87734,
+            "timezone": "Europe/Madrid",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (eu-south-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "35.43.85.195",
+            "type": "http",
+            "port": "10417",
+            "response_time": 3.73
         },
         {
             "status": "success",
@@ -58,7 +96,7 @@
             "query": "83.56.15.57",
             "type": "socks4",
             "port": "5678",
-            "response_time": 2.32
+            "response_time": 4.51
         },
         {
             "status": "success",
@@ -71,13 +109,13 @@
             "lat": 41.65606,
             "lon": -0.87734,
             "timezone": "Europe/Madrid",
-            "isp": "Amazon.com",
+            "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (eu-south-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "15.217.107.97",
+            "query": "35.43.246.3",
             "type": "http",
-            "port": "43765",
-            "response_time": 5.9
+            "port": "41652",
+            "response_time": 8.4
         },
         {
             "status": "success",
@@ -90,13 +128,13 @@
             "lat": 41.65606,
             "lon": -0.87734,
             "timezone": "Europe/Madrid",
-            "isp": "Amazon.com",
+            "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (eu-south-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "15.217.107.97",
+            "query": "35.43.246.3",
             "type": "http",
-            "port": "48719",
-            "response_time": 8.09
+            "port": "14597",
+            "response_time": 8.86
         }
     ]
 }
