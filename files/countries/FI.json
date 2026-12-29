@@ -1,7 +1,7 @@
 {
     "countryCode": "FI",
     "country": "Finland",
-    "count": 1,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,45 @@
             "query": "77.42.95.221",
             "type": "http",
             "port": "8889",
-            "response_time": 2.59
+            "response_time": 3.29
+        },
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Porvoo",
+            "zip": "06151",
+            "lat": 60.3969,
+            "lon": 25.6542,
+            "timezone": "Europe/Helsinki",
+            "isp": "Host Telecom LTD",
+            "org": "IT Hostline Ltd",
+            "as": "AS214238 HOST TELECOM LTD",
+            "query": "170.168.4.66",
+            "type": "socks5",
+            "port": "10808",
+            "response_time": 5.58
+        },
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Porvoo",
+            "zip": "06151",
+            "lat": 60.3969,
+            "lon": 25.6542,
+            "timezone": "Europe/Helsinki",
+            "isp": "Host Telecom LTD",
+            "org": "IT Hostline Ltd",
+            "as": "AS214238 HOST TELECOM LTD",
+            "query": "170.168.4.17",
+            "type": "socks5",
+            "port": "10808",
+            "response_time": 5.8
         }
     ]
 }
