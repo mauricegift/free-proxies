@@ -1,7 +1,7 @@
 {
     "countryCode": "SE",
     "country": "Sweden",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "56.228.13.15",
             "type": "http",
             "port": "38694",
-            "response_time": 1.61
+            "response_time": 1.23
+        },
+        {
+            "status": "success",
+            "country": "Sweden",
+            "countryCode": "SE",
+            "region": "O",
+            "regionName": "V\u00e4stra G\u00f6taland County",
+            "city": "Gothenburg",
+            "zip": "400 10",
+            "lat": 57.7065,
+            "lon": 11.967,
+            "timezone": "Europe/Stockholm",
+            "isp": "Bahnhof Internet",
+            "org": "Bahnhof AB",
+            "as": "AS8473 Bahnhof AB",
+            "query": "79.136.112.244",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.29
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "56.228.13.15",
             "type": "http",
             "port": "14273",
-            "response_time": 2.51
+            "response_time": 2.8
         }
     ]
 }
