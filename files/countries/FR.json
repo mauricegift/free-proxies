@@ -1,7 +1,7 @@
 {
     "countryCode": "FR",
     "country": "France",
-    "count": 4,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "213.136.94.22",
             "type": "http",
             "port": "9213",
-            "response_time": 1.08
+            "response_time": 1.11
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Lauterbourg",
+            "zip": "67630",
+            "lat": 48.9742,
+            "lon": 8.1851,
+            "timezone": "Europe/Paris",
+            "isp": "Contabo GmbH",
+            "org": "Contabo GmbH",
+            "as": "AS51167 Contabo GmbH",
+            "query": "173.249.38.205",
+            "type": "http",
+            "port": "3128",
+            "response_time": 1.52
         },
         {
             "status": "success",
@@ -39,45 +58,45 @@
             "query": "141.94.22.37",
             "type": "http",
             "port": "3128",
-            "response_time": 3.38
+            "response_time": 2.2
         },
         {
             "status": "success",
             "country": "France",
             "countryCode": "FR",
-            "region": "GES",
-            "regionName": "Grand Est",
-            "city": "Lauterbourg",
-            "zip": "67630",
-            "lat": 48.9742,
-            "lon": 8.1851,
+            "region": "HDF",
+            "regionName": "Hauts-de-France",
+            "city": "Roubaix",
+            "zip": "59100",
+            "lat": 50.6924,
+            "lon": 3.20113,
             "timezone": "Europe/Paris",
-            "isp": "Contabo GmbH",
-            "org": "Contabo GmbH",
-            "as": "AS51167 Contabo GmbH",
-            "query": "161.97.78.86",
-            "type": "socks5",
+            "isp": "OVH SAS",
+            "org": "OVH SAS",
+            "as": "AS16276 OVH SAS",
+            "query": "37.187.109.70",
+            "type": "http",
+            "port": "10111",
+            "response_time": 2.5
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "IDF",
+            "regionName": "\u00cele-de-France",
+            "city": "Paris",
+            "zip": "75000",
+            "lat": 48.8575,
+            "lon": 2.35138,
+            "timezone": "Europe/Paris",
+            "isp": "HuMengIDC",
+            "org": "Beijing CNISP Technology Co., Ltd",
+            "as": "AS17623 China Unicom Shenzen network",
+            "query": "123.58.39.60",
+            "type": "http",
             "port": "1080",
-            "response_time": 7.42
-        },
-        {
-            "status": "success",
-            "country": "France",
-            "countryCode": "FR",
-            "region": "GES",
-            "regionName": "Grand Est",
-            "city": "Lauterbourg",
-            "zip": "67630",
-            "lat": 48.9742,
-            "lon": 8.1851,
-            "timezone": "Europe/Paris",
-            "isp": "Contabo GmbH",
-            "org": "Contabo GmbH",
-            "as": "AS51167 Contabo GmbH",
-            "query": "144.91.83.39",
-            "type": "socks5",
-            "port": "9050",
-            "response_time": 9.1
+            "response_time": 5.73
         }
     ]
 }
