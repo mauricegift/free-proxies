@@ -1,27 +1,8 @@
 {
     "countryCode": "FI",
     "country": "Finland",
-    "count": 2,
+    "count": 3,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Finland",
-            "countryCode": "FI",
-            "region": "18",
-            "regionName": "Uusimaa",
-            "city": "Porvoo",
-            "zip": "06151",
-            "lat": 60.3969,
-            "lon": 25.6542,
-            "timezone": "Europe/Helsinki",
-            "isp": "Host Telecom LTD",
-            "org": "IT Hostline Ltd",
-            "as": "AS214238 HOST TELECOM LTD",
-            "query": "170.168.4.66",
-            "type": "socks5",
-            "port": "10808",
-            "response_time": 0.94
-        },
         {
             "status": "success",
             "country": "Finland",
@@ -39,7 +20,45 @@
             "query": "170.168.4.17",
             "type": "socks5",
             "port": "10808",
-            "response_time": 7.03
+            "response_time": 3.5
+        },
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Helsinki",
+            "zip": "00121",
+            "lat": 60.1699,
+            "lon": 24.9384,
+            "timezone": "Europe/Helsinki",
+            "isp": "Chsl ONE LTD",
+            "org": "CHSL Helsinki",
+            "as": "AS210546 CHSL ONE LTD",
+            "query": "31.76.42.91",
+            "type": "http",
+            "port": "3128",
+            "response_time": 3.95
+        },
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Porvoo",
+            "zip": "06151",
+            "lat": 60.3969,
+            "lon": 25.6542,
+            "timezone": "Europe/Helsinki",
+            "isp": "Host Telecom LTD",
+            "org": "IT Hostline Ltd",
+            "as": "AS214238 HOST TELECOM LTD",
+            "query": "170.168.4.66",
+            "type": "socks5",
+            "port": "10808",
+            "response_time": 5.13
         }
     ]
 }
