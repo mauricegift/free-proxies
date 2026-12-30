@@ -1,7 +1,7 @@
 {
     "countryCode": "CZ",
     "country": "Czechia",
-    "count": 4,
+    "count": 7,
     "proxies": [
         {
             "status": "success",
@@ -20,26 +20,45 @@
             "query": "185.199.85.54",
             "type": "socks4",
             "port": "1080",
-            "response_time": 0.26
+            "response_time": 0.97
         },
         {
             "status": "success",
             "country": "Czechia",
             "countryCode": "CZ",
-            "region": "10",
-            "regionName": "Prague",
-            "city": "Prague",
-            "zip": "186 00",
-            "lat": 50.098,
-            "lon": 14.4503,
+            "region": "71",
+            "regionName": "Olomouc Region",
+            "city": "Olomouc",
+            "zip": "779 00",
+            "lat": 49.5864,
+            "lon": 17.2537,
             "timezone": "Europe/Prague",
-            "isp": "Telefonica O2 Czech Republic, a.s.",
-            "org": "CZ.CZNET",
-            "as": "AS5610 O2 Czech Republic, a.s.",
-            "query": "90.178.216.215",
-            "type": "socks4",
-            "port": "4153",
-            "response_time": 0.29
+            "isp": "GeneralNet s.r.o.",
+            "org": "Highspeed",
+            "as": "AS205968 GeneralNet s.r.o.",
+            "query": "185.199.85.91",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.25
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "20",
+            "regionName": "Central Bohemia",
+            "city": "P\u0159\u00edbram",
+            "zip": "261 01",
+            "lat": 49.6987,
+            "lon": 14.1948,
+            "timezone": "Europe/Prague",
+            "isp": "IP4ISP z.s.p.o",
+            "org": "Vylpb Static Ip Customers and Servers",
+            "as": "AS49985 IP4ISP z.s.p.o",
+            "query": "176.62.233.206",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.55
         },
         {
             "status": "success",
@@ -58,7 +77,26 @@
             "query": "185.94.6.137",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.64
+            "response_time": 1.56
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "64",
+            "regionName": "South Moravian",
+            "city": "Hodon\u00edn",
+            "zip": "695 01",
+            "lat": 48.851,
+            "lon": 17.1163,
+            "timezone": "Europe/Prague",
+            "isp": "Net-Connect s.r.o.",
+            "org": "Connect",
+            "as": "AS197798 Net-Connect s.r.o.",
+            "query": "31.192.68.194",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.62
         },
         {
             "status": "success",
@@ -77,7 +115,26 @@
             "query": "91.237.237.201",
             "type": "socks4",
             "port": "1080",
-            "response_time": 3.3
+            "response_time": 3.32
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "10",
+            "regionName": "Prague",
+            "city": "Prague",
+            "zip": "186 00",
+            "lat": 50.098,
+            "lon": 14.4503,
+            "timezone": "Europe/Prague",
+            "isp": "Telefonica O2 Czech Republic, a.s.",
+            "org": "CZ.CZNET",
+            "as": "AS5610 O2 Czech Republic, a.s.",
+            "query": "90.178.216.215",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 3.95
         }
     ]
 }
