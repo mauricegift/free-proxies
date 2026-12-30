@@ -1,7 +1,7 @@
 {
     "countryCode": "RS",
     "country": "Serbia",
-    "count": 1,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,45 @@
             "query": "109.245.110.145",
             "type": "socks4",
             "port": "4145",
-            "response_time": 0.29
+            "response_time": 0.34
+        },
+        {
+            "status": "success",
+            "country": "Serbia",
+            "countryCode": "RS",
+            "region": "",
+            "regionName": "Central Serbia",
+            "city": "Belgrade",
+            "zip": "",
+            "lat": 44.8068,
+            "lon": 20.382,
+            "timezone": "Europe/Belgrade",
+            "isp": "Orion Telekom - Pozarevac",
+            "org": "",
+            "as": "AS28964 Orion Telekom Tim d.o.o.Beograd",
+            "query": "178.254.173.41",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.24
+        },
+        {
+            "status": "success",
+            "country": "Serbia",
+            "countryCode": "RS",
+            "region": "00",
+            "regionName": "Belgrade",
+            "city": "Belgrade",
+            "zip": "11000",
+            "lat": 44.8046,
+            "lon": 20.4637,
+            "timezone": "Europe/Belgrade",
+            "isp": "Orion Telekom Network",
+            "org": "",
+            "as": "AS9125 Drustvo za telekomunikacije Orion telekom doo Beograd-Zemun",
+            "query": "95.140.118.34",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 3.39
         }
     ]
 }
