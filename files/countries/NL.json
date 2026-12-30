@@ -1,7 +1,7 @@
 {
     "countryCode": "NL",
     "country": "The Netherlands",
-    "count": 7,
+    "count": 6,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "134.209.92.170",
             "type": "http",
             "port": "2244",
-            "response_time": 1.09
+            "response_time": 0.48
         },
         {
             "status": "success",
@@ -39,7 +39,26 @@
             "query": "72.56.89.214",
             "type": "socks5",
             "port": "443",
-            "response_time": 2.0
+            "response_time": 2.35
+        },
+        {
+            "status": "success",
+            "country": "The Netherlands",
+            "countryCode": "NL",
+            "region": "FL",
+            "regionName": "Flevoland",
+            "city": "Dronten",
+            "zip": "8253",
+            "lat": 52.5378,
+            "lon": 5.6966,
+            "timezone": "Europe/Amsterdam",
+            "isp": "The Infrastructure Group B.V.",
+            "org": "TIG",
+            "as": "AS60404 Liteserver",
+            "query": "5.255.117.250",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.03
         },
         {
             "status": "success",
@@ -52,13 +71,13 @@
             "lat": 52.3716,
             "lon": 4.8883,
             "timezone": "Europe/Amsterdam",
-            "isp": "Route 95 LLC",
-            "org": "Green Floid LLC",
-            "as": "AS21100 ROUTE 95 LLC",
-            "query": "217.12.209.4",
+            "isp": "Servers Tech Fzco",
+            "org": "Servers Tech Fzco",
+            "as": "AS216071 SERVERS TECH FZCO",
+            "query": "109.107.166.207",
             "type": "socks5",
-            "port": "1080",
-            "response_time": 2.09
+            "port": "30385",
+            "response_time": 4.33
         },
         {
             "status": "success",
@@ -75,9 +94,9 @@
             "org": "GLB Bulut Teknolojisi Limited Sirketi",
             "as": "AS48207 GLB Bulut Teknolojisi Limited Sirketi",
             "query": "194.87.79.243",
-            "type": "socks5",
-            "port": "2333",
-            "response_time": 3.1
+            "type": "http",
+            "port": "4555",
+            "response_time": 4.8
         },
         {
             "status": "success",
@@ -90,51 +109,13 @@
             "lat": 52.3675,
             "lon": 4.9041,
             "timezone": "Europe/Amsterdam",
-            "isp": "BlueVPS OU",
-            "org": "Vplab LTD",
-            "as": "AS62005 BlueVPS OU",
-            "query": "91.210.108.19",
+            "isp": "Cogent Communications",
+            "org": "LogicWeb Inc",
+            "as": "AS199458 LLC Rusbuilding",
+            "query": "149.18.66.171",
             "type": "http",
-            "port": "8080",
-            "response_time": 4.21
-        },
-        {
-            "status": "success",
-            "country": "Netherlands",
-            "countryCode": "NL",
-            "region": "NH",
-            "regionName": "North Holland",
-            "city": "Amsterdam",
-            "zip": "1098",
-            "lat": 52.352,
-            "lon": 4.9392,
-            "timezone": "Europe/Amsterdam",
-            "isp": "Oracle Corporation",
-            "org": "Oracle Cloud Infrastructure (eu-amsterdam-1)",
-            "as": "AS31898 Oracle Corporation",
-            "query": "141.144.206.124",
-            "type": "http",
-            "port": "1080",
-            "response_time": 5.07
-        },
-        {
-            "status": "success",
-            "country": "The Netherlands",
-            "countryCode": "NL",
-            "region": "ZH",
-            "regionName": "South Holland",
-            "city": "Naaldwijk",
-            "zip": "2671",
-            "lat": 51.9924,
-            "lon": 4.20803,
-            "timezone": "Europe/Amsterdam",
-            "isp": "High Speed For Internet Services L.L.C",
-            "org": "WorldStream B.V",
-            "as": "AS216472 High Speed For Internet Services L.L.C",
-            "query": "83.98.145.103",
-            "type": "http",
-            "port": "8080",
-            "response_time": 5.98
+            "port": "3128",
+            "response_time": 5.6
         }
     ]
 }
