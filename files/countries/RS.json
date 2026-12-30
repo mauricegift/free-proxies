@@ -1,8 +1,27 @@
 {
     "countryCode": "RS",
     "country": "Serbia",
-    "count": 3,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Serbia",
+            "countryCode": "RS",
+            "region": "00",
+            "regionName": "Belgrade",
+            "city": "Belgrade",
+            "zip": "11000",
+            "lat": 44.8046,
+            "lon": 20.4637,
+            "timezone": "Europe/Belgrade",
+            "isp": "ORIONTELEKOM-WLINK",
+            "org": "",
+            "as": "AS9125 Drustvo za telekomunikacije Orion telekom doo Beograd-Zemun",
+            "query": "178.254.156.245",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 0.49
+        },
         {
             "status": "success",
             "country": "Serbia",
@@ -20,45 +39,7 @@
             "query": "109.245.110.145",
             "type": "socks4",
             "port": "4145",
-            "response_time": 0.32
-        },
-        {
-            "status": "success",
-            "country": "Serbia",
-            "countryCode": "RS",
-            "region": "",
-            "regionName": "Central Serbia",
-            "city": "Belgrade",
-            "zip": "",
-            "lat": 44.8068,
-            "lon": 20.382,
-            "timezone": "Europe/Belgrade",
-            "isp": "Orion Telekom - Pozarevac",
-            "org": "",
-            "as": "AS28964 Orion Telekom Tim d.o.o.Beograd",
-            "query": "178.254.173.21",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 3.33
-        },
-        {
-            "status": "success",
-            "country": "Serbia",
-            "countryCode": "RS",
-            "region": "00",
-            "regionName": "Belgrade",
-            "city": "Belgrade",
-            "zip": "",
-            "lat": 44.8046,
-            "lon": 20.4637,
-            "timezone": "Europe/Belgrade",
-            "isp": "TELEKOM-SRBIJA",
-            "org": "",
-            "as": "AS8400 TELEKOM SRBIJA a.d.",
-            "query": "77.46.138.49",
-            "type": "http",
-            "port": "8080",
-            "response_time": 5.6
+            "response_time": 2.08
         }
     ]
 }
