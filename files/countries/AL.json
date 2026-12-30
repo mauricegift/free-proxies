@@ -20,7 +20,7 @@
             "query": "37.26.86.206",
             "type": "socks4",
             "port": "4145",
-            "response_time": 0.3
+            "response_time": 0.4
         },
         {
             "status": "success",
@@ -34,31 +34,31 @@
             "lon": 19.8184,
             "timezone": "Europe/Tirane",
             "isp": "Vodafone Albania Sh.A.",
-            "org": "Vodafone RESIDENTIAL NAT",
+            "org": "Enterprise",
             "as": "AS21183 Vodafone Albania Sh.A.",
-            "query": "80.78.78.106",
+            "query": "80.78.74.66",
             "type": "socks4",
             "port": "65530",
-            "response_time": 1.47
+            "response_time": 0.61
         },
         {
             "status": "success",
             "country": "Albania",
             "countryCode": "AL",
-            "region": "05",
-            "regionName": "Gjirokast\u00ebr County",
-            "city": "Tepelen\u00eb",
+            "region": "11",
+            "regionName": "Tirana",
+            "city": "Tirana",
             "zip": "",
-            "lat": 40.2959,
-            "lon": 20.024,
+            "lat": 41.3253,
+            "lon": 19.8184,
             "timezone": "Europe/Tirane",
-            "isp": "ONE ALBANIA SH.A.",
-            "org": "",
-            "as": "AS42313 ONE ALBANIA SH.A.",
-            "query": "79.106.108.147",
-            "type": "http",
-            "port": "8079",
-            "response_time": 1.9
+            "isp": "Vodafone Albania Sh.A.",
+            "org": "Vodafone AL class",
+            "as": "AS21183 Vodafone Albania Sh.A.",
+            "query": "46.252.38.247",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.35
         },
         {
             "status": "success",
@@ -77,7 +77,26 @@
             "query": "79.106.170.158",
             "type": "socks4",
             "port": "4145",
-            "response_time": 2.87
+            "response_time": 1.72
+        },
+        {
+            "status": "success",
+            "country": "Albania",
+            "countryCode": "AL",
+            "region": "11",
+            "regionName": "Tirana",
+            "city": "Tirana",
+            "zip": "",
+            "lat": 41.3253,
+            "lon": 19.8184,
+            "timezone": "Europe/Tirane",
+            "isp": "Vodafone Albania Sh.A.",
+            "org": "Vodafone",
+            "as": "AS21183 Vodafone Albania Sh.A.",
+            "query": "188.164.218.209",
+            "type": "http",
+            "port": "8080",
+            "response_time": 3.5
         },
         {
             "status": "success",
@@ -96,7 +115,7 @@
             "query": "79.106.229.118",
             "type": "http",
             "port": "8989",
-            "response_time": 3.2
+            "response_time": 3.71
         },
         {
             "status": "success",
@@ -106,35 +125,16 @@
             "regionName": "Tirana",
             "city": "Tirana",
             "zip": "",
-            "lat": 41.3253,
-            "lon": 19.8184,
+            "lat": 41.3219,
+            "lon": 19.8227,
             "timezone": "Europe/Tirane",
-            "isp": "Business Custommers",
+            "isp": "ATU",
             "org": "",
-            "as": "AS35047 Abissnet sh.a.",
-            "query": "77.242.21.133",
+            "as": "AS198279 Albanian Telecommunications Union SH. P.K.",
+            "query": "185.89.156.2",
             "type": "http",
-            "port": "8080",
-            "response_time": 3.92
-        },
-        {
-            "status": "success",
-            "country": "Albania",
-            "countryCode": "AL",
-            "region": "11",
-            "regionName": "Tirana",
-            "city": "Tirana",
-            "zip": "",
-            "lat": 41.3253,
-            "lon": 19.8184,
-            "timezone": "Europe/Tirane",
-            "isp": "Abissnet PPPoE",
-            "org": "",
-            "as": "AS35047 Abissnet sh.a.",
-            "query": "109.236.45.95",
-            "type": "http",
-            "port": "8989",
-            "response_time": 5.31
+            "port": "44224",
+            "response_time": 3.73
         }
     ]
 }
