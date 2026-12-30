@@ -1,7 +1,7 @@
 {
     "countryCode": "KG",
     "country": "Kyrgyzstan",
-    "count": 3,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,10 @@
             "isp": "AKNET Ltd.",
             "org": "AkNet",
             "as": "AS12764 AKNET Ltd.",
-            "query": "212.112.106.210",
-            "type": "socks4",
+            "query": "212.112.113.67",
+            "type": "socks5",
             "port": "1080",
-            "response_time": 1.44
+            "response_time": 2.79
         },
         {
             "status": "success",
@@ -36,29 +36,10 @@
             "isp": "OJSC Kyrgyztelecom",
             "org": "",
             "as": "AS12997 OJSC Kyrgyztelecom",
-            "query": "80.72.176.101",
+            "query": "85.113.29.186",
             "type": "socks5",
             "port": "1080",
-            "response_time": 2.17
-        },
-        {
-            "status": "success",
-            "country": "Kyrgyzstan",
-            "countryCode": "KG",
-            "region": "GB",
-            "regionName": "Bishkek",
-            "city": "Bishkek",
-            "zip": "",
-            "lat": 42.8696,
-            "lon": 74.5932,
-            "timezone": "Asia/Bishkek",
-            "isp": "Saimanet Telecomunications CJSC",
-            "org": "Saimanet",
-            "as": "AS29061 CJSC SAIMA TELECOM",
-            "query": "92.62.74.75",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 3.67
+            "response_time": 3.17
         }
     ]
 }
