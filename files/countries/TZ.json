@@ -1,7 +1,7 @@
 {
     "countryCode": "TZ",
     "country": "Tanzania",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,29 @@
             "isp": "Computer Sales & Services, single-ip-customers",
             "org": "Computer Sales & Services",
             "as": "AS327792 Computer Sales & Services",
-            "query": "165.16.192.85",
+            "query": "165.16.192.65",
             "type": "socks4",
             "port": "1080",
-            "response_time": 3.9
+            "response_time": 1.8
+        },
+        {
+            "status": "success",
+            "country": "Tanzania",
+            "countryCode": "TZ",
+            "region": "09",
+            "regionName": "Kilimanjaro",
+            "city": "Moshi",
+            "zip": "",
+            "lat": -3.35,
+            "lon": 37.3333,
+            "timezone": "Africa/Dar_es_Salaam",
+            "isp": "Habari Node Public Limited",
+            "org": "Habari KiliWireless",
+            "as": "AS36909 Habari Node Public Limited",
+            "query": "41.78.170.178",
+            "type": "http",
+            "port": "8040",
+            "response_time": 4.23
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "165.16.192.202",
             "type": "socks4",
             "port": "1080",
-            "response_time": 9.36
+            "response_time": 4.52
         }
     ]
 }
