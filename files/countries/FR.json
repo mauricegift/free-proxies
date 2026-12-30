@@ -1,7 +1,7 @@
 {
     "countryCode": "FR",
     "country": "France",
-    "count": 2,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "141.94.22.37",
             "type": "http",
             "port": "3128",
-            "response_time": 1.6
+            "response_time": 0.45
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "PDL",
+            "regionName": "Pays de la Loire",
+            "city": "Saint-Hilaire de Talmont",
+            "zip": "85440",
+            "lat": 46.4701,
+            "lon": -1.60332,
+            "timezone": "Europe/Paris",
+            "isp": "Eurofiber France SAS",
+            "org": "Eurofiber France",
+            "as": "AS200780 Eurofiber France SAS",
+            "query": "46.19.105.157",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.25
         },
         {
             "status": "success",
@@ -36,10 +55,48 @@
             "isp": "Contabo GmbH",
             "org": "Contabo GmbH",
             "as": "AS51167 Contabo GmbH",
-            "query": "5.189.160.163",
-            "type": "socks4",
-            "port": "9100",
-            "response_time": 3.88
+            "query": "161.97.138.117",
+            "type": "http",
+            "port": "3128",
+            "response_time": 4.5
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Lauterbourg",
+            "zip": "67630",
+            "lat": 48.9742,
+            "lon": 8.1851,
+            "timezone": "Europe/Paris",
+            "isp": "Contabo GmbH",
+            "org": "Contabo GmbH",
+            "as": "AS51167 Contabo GmbH",
+            "query": "178.238.229.197",
+            "type": "http",
+            "port": "1953",
+            "response_time": 5.37
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Lauterbourg",
+            "zip": "67630",
+            "lat": 48.9742,
+            "lon": 8.1851,
+            "timezone": "Europe/Paris",
+            "isp": "Contabo GmbH",
+            "org": "Contabo GmbH",
+            "as": "AS51167 Contabo GmbH",
+            "query": "62.171.161.88",
+            "type": "http",
+            "port": "2018",
+            "response_time": 6.23
         }
     ]
 }
