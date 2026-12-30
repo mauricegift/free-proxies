@@ -1,8 +1,27 @@
 {
     "countryCode": "SY",
     "country": "Syria",
-    "count": 3,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Syria",
+            "countryCode": "SY",
+            "region": "DI",
+            "regionName": "Damascus Governorate",
+            "city": "Damascus",
+            "zip": "",
+            "lat": 33.5132,
+            "lon": 36.2768,
+            "timezone": "Asia/Damascus",
+            "isp": "High Speed For Internet Services L.L.C",
+            "org": "Layershift Limited",
+            "as": "AS216472 High Speed For Internet Services L.L.C",
+            "query": "195.5.168.195",
+            "type": "http",
+            "port": "8080",
+            "response_time": 4.68
+        },
         {
             "status": "success",
             "country": "Syria",
@@ -17,48 +36,10 @@
             "isp": "High Speed For Internet Services L.L.C",
             "org": "",
             "as": "AS216472 High Speed For Internet Services L.L.C",
-            "query": "85.189.13.29",
+            "query": "85.189.13.66",
             "type": "http",
             "port": "8080",
-            "response_time": 4.17
-        },
-        {
-            "status": "success",
-            "country": "Syria",
-            "countryCode": "SY",
-            "region": "RD",
-            "regionName": "Rif-dimashq",
-            "city": "Damascus",
-            "zip": "",
-            "lat": 33.5137,
-            "lon": 36.3471,
-            "timezone": "Asia/Damascus",
-            "isp": "Abdul Rahman Mustafa trading as Alfateh Company for Communications",
-            "org": "AlSalamNet",
-            "as": "AS213812 Abdul Rahman Mustafa trading as Alfateh Company for Communications",
-            "query": "195.123.190.37",
-            "type": "http",
-            "port": "8585",
-            "response_time": 5.51
-        },
-        {
-            "status": "success",
-            "country": "Syria",
-            "countryCode": "SY",
-            "region": "HL",
-            "regionName": "Aleppo Governorate",
-            "city": "Manbij",
-            "zip": "",
-            "lat": 36.5281,
-            "lon": 37.9549,
-            "timezone": "Asia/Damascus",
-            "isp": "High Speed For Internet Services L.L.C",
-            "org": "",
-            "as": "AS216472 High Speed For Internet Services L.L.C",
-            "query": "89.43.135.181",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 7.53
+            "response_time": 6.41
         }
     ]
 }
