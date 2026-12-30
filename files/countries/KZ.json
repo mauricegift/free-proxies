@@ -1,8 +1,27 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 1,
+    "count": 4,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "35",
+            "regionName": "Karaganda",
+            "city": "Karaganda",
+            "zip": "",
+            "lat": 49.7989,
+            "lon": 73.0994,
+            "timezone": "Asia/Almaty",
+            "isp": "AstanaMegatel Ltd.",
+            "org": "AstanaMegatel Ltd",
+            "as": "AS203481 AstanaMegatel Ltd.",
+            "query": "46.8.252.22",
+            "type": "http",
+            "port": "8123",
+            "response_time": 2.94
+        },
         {
             "status": "success",
             "country": "Kazakhstan",
@@ -20,7 +39,45 @@
             "query": "109.248.131.121",
             "type": "socks4",
             "port": "1080",
-            "response_time": 3.87
+            "response_time": 2.98
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "43",
+            "regionName": "Kyzylorda",
+            "city": "Kyzylorda",
+            "zip": "",
+            "lat": 44.8496,
+            "lon": 65.5155,
+            "timezone": "Asia/Qyzylorda",
+            "isp": "JSC Kazakhtelecom",
+            "org": "Kgushkolaimsatpaeva",
+            "as": "AS9198 JSC Kazakhtelecom",
+            "query": "31.169.30.214",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.29
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "79",
+            "regionName": "Shymkent",
+            "city": "Shymkent",
+            "zip": "160000",
+            "lat": 42.3069,
+            "lon": 69.6031,
+            "timezone": "Asia/Almaty",
+            "isp": "Freedom Data Centers LLP",
+            "org": "Freedomtelecom",
+            "as": "AS58172 FREEDOM TELECOM LLP",
+            "query": "85.116.190.218",
+            "type": "http",
+            "port": "8080",
+            "response_time": 6.4
         }
     ]
 }
