@@ -1,8 +1,27 @@
 {
     "countryCode": "KM",
     "country": "Comoros",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Comoros",
+            "countryCode": "KM",
+            "region": "G",
+            "regionName": "Grande Comore",
+            "city": "Moroni",
+            "zip": "",
+            "lat": -11.7025,
+            "lon": 43.251,
+            "timezone": "Indian/Comoro",
+            "isp": "TELECOM COMORES S.A (TELCO S.A)",
+            "org": "Daghonet",
+            "as": "AS328061 TELECOM COMORES S.A (TELCO S.A)",
+            "query": "102.207.176.52",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.73
+        },
         {
             "status": "success",
             "country": "Comoros",
@@ -18,9 +37,9 @@
             "org": "",
             "as": "AS328061 TELECOM COMORES S.A (TELCO S.A)",
             "query": "164.160.137.40",
-            "type": "http",
-            "port": "3128",
-            "response_time": 10.09
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 11.74
         }
     ]
 }
