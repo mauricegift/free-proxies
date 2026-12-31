@@ -1,7 +1,7 @@
 {
     "countryCode": "AL",
     "country": "Albania",
-    "count": 4,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -14,13 +14,13 @@
             "lat": 41.3253,
             "lon": 19.8184,
             "timezone": "Europe/Tirane",
-            "isp": "Business Custommers",
+            "isp": "TEST0629",
             "org": "",
-            "as": "AS35047 Abissnet sh.a.",
-            "query": "77.242.21.133",
-            "type": "http",
-            "port": "8080",
-            "response_time": 4.72
+            "as": "AS42313 ONE ALBANIA SH.A.",
+            "query": "79.106.170.158",
+            "type": "socks4",
+            "port": "4145",
+            "response_time": 4.31
         },
         {
             "status": "success",
@@ -39,45 +39,26 @@
             "query": "37.26.86.206",
             "type": "socks4",
             "port": "4145",
-            "response_time": 5.36
+            "response_time": 4.37
         },
         {
             "status": "success",
             "country": "Albania",
             "countryCode": "AL",
-            "region": "11",
-            "regionName": "Tirana",
-            "city": "Tirana",
-            "zip": "",
-            "lat": 41.3253,
-            "lon": 19.8184,
+            "region": "07",
+            "regionName": "Kuk\u00ebs County",
+            "city": "Krume",
+            "zip": "8602",
+            "lat": 42.1992,
+            "lon": 20.4105,
             "timezone": "Europe/Tirane",
-            "isp": "Vodafone Albania Sh.A.",
-            "org": "Vodafone AL class",
-            "as": "AS21183 Vodafone Albania Sh.A.",
-            "query": "46.252.38.247",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 7.23
-        },
-        {
-            "status": "success",
-            "country": "Albania",
-            "countryCode": "AL",
-            "region": "11",
-            "regionName": "Tirana",
-            "city": "Tirana",
-            "zip": "",
-            "lat": 41.3253,
-            "lon": 19.8184,
-            "timezone": "Europe/Tirane",
-            "isp": "Roland Delia trading as NEWAVE",
-            "org": "Network-Saranda",
-            "as": "AS207876 Roland Delia trading as NEWAVE",
-            "query": "192.109.217.149",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 7.25
+            "isp": "shqiponjaisp.al LLC",
+            "org": "",
+            "as": "AS206088 shqiponjaisp.al LLC",
+            "query": "185.196.182.29",
+            "type": "http",
+            "port": "8080",
+            "response_time": 4.97
         }
     ]
 }
