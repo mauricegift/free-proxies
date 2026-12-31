@@ -1,7 +1,7 @@
 {
     "countryCode": "UG",
     "country": "Uganda",
-    "count": 1,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -9,18 +9,56 @@
             "countryCode": "UG",
             "region": "C",
             "regionName": "Central Region",
-            "city": "Kireka",
+            "city": "Kampala",
             "zip": "",
-            "lat": 0.3475,
-            "lon": 32.6492,
+            "lat": 0.321,
+            "lon": 32.5714,
             "timezone": "Africa/Kampala",
-            "isp": "Crown Networks Limited",
-            "org": "Crown V4",
-            "as": "AS329005 Crown Networks Limited",
-            "query": "102.217.52.2",
+            "isp": "Home",
+            "org": "",
+            "as": "AS328198 Blue Crane Communications (U) Ltd",
+            "query": "160.119.151.50",
             "type": "socks5",
             "port": "1080",
-            "response_time": 6.19
+            "response_time": 2.39
+        },
+        {
+            "status": "success",
+            "country": "Uganda",
+            "countryCode": "UG",
+            "region": "C",
+            "regionName": "Central Region",
+            "city": "Kampala",
+            "zip": "",
+            "lat": 0.321,
+            "lon": 32.5714,
+            "timezone": "Africa/Kampala",
+            "isp": "National Information Technology Authority Uganda",
+            "org": "",
+            "as": "AS327724 National Information Technology Authority Uganda",
+            "query": "154.72.204.210",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 2.92
+        },
+        {
+            "status": "success",
+            "country": "Uganda",
+            "countryCode": "UG",
+            "region": "C",
+            "regionName": "Central Region",
+            "city": "Kampala Central Division",
+            "zip": "",
+            "lat": 0.32467,
+            "lon": 32.5747,
+            "timezone": "Africa/Kampala",
+            "isp": "Sombha Solutions Store Limited",
+            "org": "Sombha Solutions Store Limited",
+            "as": "AS328015 Sombha Solutions Store Limited",
+            "query": "164.160.4.246",
+            "type": "http",
+            "port": "3128",
+            "response_time": 16.1
         }
     ]
 }
