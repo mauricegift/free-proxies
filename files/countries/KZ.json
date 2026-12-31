@@ -1,7 +1,7 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 5,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,45 +20,7 @@
             "query": "109.248.131.121",
             "type": "socks4",
             "port": "1080",
-            "response_time": 2.21
-        },
-        {
-            "status": "success",
-            "country": "Kazakhstan",
-            "countryCode": "KZ",
-            "region": "43",
-            "regionName": "Kyzylorda",
-            "city": "Kyzylorda",
-            "zip": "",
-            "lat": 44.8496,
-            "lon": 65.5155,
-            "timezone": "Asia/Qyzylorda",
-            "isp": "JSC Kazakhtelecom",
-            "org": "Kgushkolaimsatpaeva",
-            "as": "AS9198 JSC Kazakhtelecom",
-            "query": "31.169.30.214",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 2.96
-        },
-        {
-            "status": "success",
-            "country": "Kazakhstan",
-            "countryCode": "KZ",
-            "region": "79",
-            "regionName": "Shymkent",
-            "city": "Shymkent",
-            "zip": "160000",
-            "lat": 42.3069,
-            "lon": 69.6031,
-            "timezone": "Asia/Almaty",
-            "isp": "Freedom Data Centers LLP",
-            "org": "Freedomtelecom",
-            "as": "AS58172 FREEDOM TELECOM LLP",
-            "query": "85.116.190.218",
-            "type": "http",
-            "port": "8080",
-            "response_time": 4.09
+            "response_time": 0.75
         },
         {
             "status": "success",
@@ -77,26 +39,45 @@
             "query": "128.127.97.241",
             "type": "http",
             "port": "8080",
-            "response_time": 4.19
+            "response_time": 1.7
         },
         {
             "status": "success",
             "country": "Kazakhstan",
             "countryCode": "KZ",
-            "region": "71",
-            "regionName": "Astana",
-            "city": "Astana",
-            "zip": "010000",
-            "lat": 51.1655,
-            "lon": 71.4272,
+            "region": "63",
+            "regionName": "East Kazakhstan",
+            "city": "Ust-Kamenogorsk",
+            "zip": "070000",
+            "lat": 49.9713,
+            "lon": 82.6103,
             "timezone": "Asia/Almaty",
-            "isp": "TTC Network",
-            "org": "",
-            "as": "AS41798 JSC Transtelecom",
-            "query": "91.185.20.162",
+            "isp": "Freedom Data Centers LLP",
+            "org": "Freedomtelecom",
+            "as": "AS58172 FREEDOM TELECOM LLP",
+            "query": "85.116.179.6",
             "type": "http",
             "port": "8080",
-            "response_time": 5.86
+            "response_time": 6.52
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "75",
+            "regionName": "Almaty",
+            "city": "Almaty",
+            "zip": "",
+            "lat": 43.2525,
+            "lon": 76.9115,
+            "timezone": "Asia/Almaty",
+            "isp": "Kazakhstan Network Communication LLP",
+            "org": "",
+            "as": "AS58289 Kazakhstan Network Communication LLP",
+            "query": "92.240.243.117",
+            "type": "http",
+            "port": "81",
+            "response_time": 6.68
         }
     ]
 }
