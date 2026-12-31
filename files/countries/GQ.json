@@ -1,8 +1,27 @@
 {
     "countryCode": "GQ",
     "country": "Equatorial Guinea",
-    "count": 2,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Equatorial Guinea",
+            "countryCode": "GQ",
+            "region": "LI",
+            "regionName": "Litoral",
+            "city": "Bata",
+            "zip": "",
+            "lat": 1.86391,
+            "lon": 9.76582,
+            "timezone": "Africa/Malabo",
+            "isp": "Conexxia Guinea Equatorial, S.L",
+            "org": "Conexxia Bata",
+            "as": "AS328311 Conexxia Guinea Equatorial, S.L",
+            "query": "102.164.252.150",
+            "type": "http",
+            "port": "8080",
+            "response_time": 5.54
+        },
         {
             "status": "success",
             "country": "Equatorial Guinea",
@@ -20,7 +39,7 @@
             "query": "102.164.251.242",
             "type": "socks4",
             "port": "4153",
-            "response_time": 3.96
+            "response_time": 5.58
         },
         {
             "status": "success",
@@ -36,10 +55,10 @@
             "isp": "Office Tech",
             "org": "Office Tech",
             "as": "AS328207 OFFICE TECH",
-            "query": "196.251.240.122",
+            "query": "196.251.240.117",
             "type": "socks4",
             "port": "1080",
-            "response_time": 4.87
+            "response_time": 6.49
         }
     ]
 }
