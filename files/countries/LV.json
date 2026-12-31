@@ -1,7 +1,7 @@
 {
     "countryCode": "LV",
     "country": "Latvia",
-    "count": 3,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -10,17 +10,36 @@
             "region": "RIX",
             "regionName": "Riga",
             "city": "Riga",
-            "zip": "LV-1005",
-            "lat": 56.9891,
-            "lon": 24.1195,
+            "zip": "LV-1001",
+            "lat": 56.9677,
+            "lon": 24.1056,
             "timezone": "Europe/Riga",
-            "isp": "SIA \"BITE Latvija\"",
-            "org": "SIA Latnet",
-            "as": "AS2588 SIA \"BITE Latvija\"",
-            "query": "159.148.146.65",
-            "type": "socks4",
-            "port": "5678",
-            "response_time": 2.63
+            "isp": "SIA Tet",
+            "org": "Apollo DDD",
+            "as": "AS12578 SIA Tet",
+            "query": "195.13.182.212",
+            "type": "socks5",
+            "port": "443",
+            "response_time": 3.58
+        },
+        {
+            "status": "success",
+            "country": "Latvia",
+            "countryCode": "LV",
+            "region": "RIX",
+            "regionName": "Riga",
+            "city": "Riga",
+            "zip": "LV-1001",
+            "lat": 56.9473,
+            "lon": 24.0979,
+            "timezone": "Europe/Riga",
+            "isp": "CGI GLOBAL LIMITED",
+            "org": "CGI GLOBAL LIMITED",
+            "as": "AS56971 AS56971 Cloud",
+            "query": "109.248.161.54",
+            "type": "http",
+            "port": "3128",
+            "response_time": 4.38
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "195.13.182.211",
             "type": "socks5",
             "port": "8080",
-            "response_time": 2.91
+            "response_time": 8.23
         },
         {
             "status": "success",
@@ -49,16 +68,16 @@
             "regionName": "Riga",
             "city": "Riga",
             "zip": "LV-1001",
-            "lat": 56.9677,
-            "lon": 24.1056,
+            "lat": 56.9473,
+            "lon": 24.0979,
             "timezone": "Europe/Riga",
-            "isp": "SIA Tet",
-            "org": "Apollo DDD",
-            "as": "AS12578 SIA Tet",
-            "query": "195.13.182.212",
-            "type": "socks5",
-            "port": "443",
-            "response_time": 3.13
+            "isp": "CGI GLOBAL LIMITED",
+            "org": "CGI GLOBAL LIMITED",
+            "as": "AS56971 AS56971 Cloud",
+            "query": "31.58.171.182",
+            "type": "http",
+            "port": "3128",
+            "response_time": 24.19
         }
     ]
 }
