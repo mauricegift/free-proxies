@@ -1,8 +1,27 @@
 {
     "countryCode": "UG",
     "country": "Uganda",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Uganda",
+            "countryCode": "UG",
+            "region": "C",
+            "regionName": "Central Region",
+            "city": "Kireka",
+            "zip": "",
+            "lat": 0.3475,
+            "lon": 32.6492,
+            "timezone": "Africa/Kampala",
+            "isp": "Crown Networks Limited",
+            "org": "Crown V4",
+            "as": "AS329005 Crown Networks Limited",
+            "query": "102.217.52.2",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.02
+        },
         {
             "status": "success",
             "country": "Uganda",
@@ -20,7 +39,26 @@
             "query": "154.72.202.230",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.66
+            "response_time": 4.08
+        },
+        {
+            "status": "success",
+            "country": "Uganda",
+            "countryCode": "UG",
+            "region": "C",
+            "regionName": "Central Region",
+            "city": "Kampala",
+            "zip": "",
+            "lat": 0.321,
+            "lon": 32.5714,
+            "timezone": "Africa/Kampala",
+            "isp": "Uganda Telecom Ltd",
+            "org": "UGANDA-TELECOM",
+            "as": "AS21491 Uganda Telecom",
+            "query": "196.0.111.194",
+            "type": "socks4",
+            "port": "48009",
+            "response_time": 4.77
         }
     ]
 }
