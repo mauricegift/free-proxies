@@ -1,8 +1,46 @@
 {
     "countryCode": "RS",
     "country": "Serbia",
-    "count": 1,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Serbia",
+            "countryCode": "RS",
+            "region": "",
+            "regionName": "Central Serbia",
+            "city": "Belgrade",
+            "zip": "",
+            "lat": 44.8125,
+            "lon": 20.4612,
+            "timezone": "Europe/Belgrade",
+            "isp": "Akton d.o.o.",
+            "org": "Akton",
+            "as": "AS25467 Akton d.o.o.",
+            "query": "82.214.91.50",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 0.94
+        },
+        {
+            "status": "success",
+            "country": "Serbia",
+            "countryCode": "RS",
+            "region": "00",
+            "regionName": "Belgrade",
+            "city": "Belgrade",
+            "zip": "11000",
+            "lat": 44.8046,
+            "lon": 20.4637,
+            "timezone": "Europe/Belgrade",
+            "isp": "Drustvo za telekomunikacije Orion telekom doo Beograd-Zemun",
+            "org": "Drustvo za telekomunikacije Orion telekom doo Beograd-Zemun",
+            "as": "AS9125 Drustvo za telekomunikacije Orion telekom doo Beograd-Zemun",
+            "query": "178.254.148.221",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 4.75
+        },
         {
             "status": "success",
             "country": "Serbia",
@@ -20,7 +58,7 @@
             "query": "109.245.110.145",
             "type": "socks4",
             "port": "4145",
-            "response_time": 1.39
+            "response_time": 8.69
         }
     ]
 }
