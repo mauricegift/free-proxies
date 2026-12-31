@@ -1,8 +1,27 @@
 {
     "countryCode": "CZ",
     "country": "Czechia",
-    "count": 3,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "20",
+            "regionName": "Central Bohemia",
+            "city": "P\u0159\u00edbram",
+            "zip": "261 01",
+            "lat": 49.6987,
+            "lon": 14.1948,
+            "timezone": "Europe/Prague",
+            "isp": "IP4ISP z.s.p.o",
+            "org": "LuckyNet s.r.o.",
+            "as": "AS49985 IP4ISP z.s.p.o",
+            "query": "176.62.237.51",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.27
+        },
         {
             "status": "success",
             "country": "Czechia",
@@ -20,45 +39,7 @@
             "query": "185.199.85.54",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.49
-        },
-        {
-            "status": "success",
-            "country": "Czechia",
-            "countryCode": "CZ",
-            "region": "20",
-            "regionName": "Central Bohemia",
-            "city": "P\u0159\u00edbram",
-            "zip": "261 01",
-            "lat": 49.6987,
-            "lon": 14.1948,
-            "timezone": "Europe/Prague",
-            "isp": "IP4ISP z.s.p.o",
-            "org": "Vylpb Static Ip Customers and Servers",
-            "as": "AS49985 IP4ISP z.s.p.o",
-            "query": "176.62.233.206",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 4.44
-        },
-        {
-            "status": "success",
-            "country": "Czechia",
-            "countryCode": "CZ",
-            "region": "64",
-            "regionName": "South Moravian",
-            "city": "Hodon\u00edn",
-            "zip": "695 01",
-            "lat": 48.851,
-            "lon": 17.1163,
-            "timezone": "Europe/Prague",
-            "isp": "Net-Connect s.r.o.",
-            "org": "Connect",
-            "as": "AS197798 Net-Connect s.r.o.",
-            "query": "31.192.68.194",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 9.92
+            "response_time": 9.9
         }
     ]
 }
