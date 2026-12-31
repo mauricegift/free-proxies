@@ -1,7 +1,7 @@
 {
     "countryCode": "PY",
     "country": "Paraguay",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,26 +20,45 @@
             "query": "45.229.168.118",
             "type": "socks4",
             "port": "1080",
-            "response_time": 2.89
+            "response_time": 3.47
         },
         {
             "status": "success",
             "country": "Paraguay",
             "countryCode": "PY",
-            "region": "12",
-            "regionName": "\u00d1eembuc\u00fa Department",
-            "city": "Villa Pilar",
+            "region": "11",
+            "regionName": "Central Department",
+            "city": "Capiat\u00e1",
             "zip": "",
-            "lat": -26.8645,
-            "lon": -58.3071,
+            "lat": -25.348,
+            "lon": -57.4464,
             "timezone": "America/Asuncion",
-            "isp": "Wind NET S.A.",
-            "org": "Wind NET S.A",
-            "as": "AS269783 WIND NET S.A.",
-            "query": "45.184.111.70",
+            "isp": "Startelecom S.A.",
+            "org": "",
+            "as": "AS270052 STARTELECOM S.A.",
+            "query": "37.230.57.113",
             "type": "http",
             "port": "999",
-            "response_time": 3.37
+            "response_time": 5.97
+        },
+        {
+            "status": "success",
+            "country": "Paraguay",
+            "countryCode": "PY",
+            "region": "ASU",
+            "regionName": "Asuncion",
+            "city": "Asunci\u00f3n",
+            "zip": "2179",
+            "lat": -25.2869,
+            "lon": -57.6511,
+            "timezone": "America/Asuncion",
+            "isp": "Ufinet Panama S.A.",
+            "org": "UFINET",
+            "as": "AS52468 UFINET PANAMA S.A.",
+            "query": "181.78.95.30",
+            "type": "http",
+            "port": "999",
+            "response_time": 8.25
         }
     ]
 }
