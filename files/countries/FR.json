@@ -1,7 +1,7 @@
 {
     "countryCode": "FR",
     "country": "France",
-    "count": 5,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -9,18 +9,18 @@
             "countryCode": "FR",
             "region": "HDF",
             "regionName": "Hauts-de-France",
-            "city": "Roubaix",
-            "zip": "59100",
-            "lat": 50.6924,
-            "lon": 3.20113,
+            "city": "Gravelines",
+            "zip": "59820",
+            "lat": 50.9871,
+            "lon": 2.12554,
             "timezone": "Europe/Paris",
             "isp": "OVH SAS",
-            "org": "OVH SAS",
+            "org": "OVH",
             "as": "AS16276 OVH SAS",
-            "query": "37.187.109.70",
+            "query": "141.94.22.37",
             "type": "http",
-            "port": "10111",
-            "response_time": 0.39
+            "port": "3128",
+            "response_time": 0.54
         },
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "213.136.94.22",
             "type": "http",
             "port": "9213",
-            "response_time": 0.98
+            "response_time": 2.28
         },
         {
             "status": "success",
@@ -58,7 +58,7 @@
             "query": "92.205.186.129",
             "type": "http",
             "port": "1080",
-            "response_time": 2.19
+            "response_time": 6.78
         },
         {
             "status": "success",
@@ -75,28 +75,9 @@
             "org": "Host Europe GmbH",
             "as": "AS21499 Host Europe GmbH",
             "query": "92.205.186.129",
-            "type": "socks5",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 2.19
-        },
-        {
-            "status": "success",
-            "country": "France",
-            "countryCode": "FR",
-            "region": "HDF",
-            "regionName": "Hauts-de-France",
-            "city": "Gravelines",
-            "zip": "59820",
-            "lat": 50.9871,
-            "lon": 2.12554,
-            "timezone": "Europe/Paris",
-            "isp": "OVH SAS",
-            "org": "OVH",
-            "as": "AS16276 OVH SAS",
-            "query": "141.94.22.37",
-            "type": "http",
-            "port": "3128",
-            "response_time": 5.79
+            "response_time": 6.78
         }
     ]
 }
