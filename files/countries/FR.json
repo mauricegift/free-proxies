@@ -1,27 +1,8 @@
 {
     "countryCode": "FR",
     "country": "France",
-    "count": 7,
+    "count": 5,
     "proxies": [
-        {
-            "status": "success",
-            "country": "France",
-            "countryCode": "FR",
-            "region": "IDF",
-            "regionName": "\u00cele-de-France",
-            "city": "Paris",
-            "zip": "75015",
-            "lat": 48.8558,
-            "lon": 2.3494,
-            "timezone": "Europe/Paris",
-            "isp": "Alphalink SASU",
-            "org": "Initsys",
-            "as": "AS25540 Alphalink SASU",
-            "query": "130.93.44.160",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 0.2
-        },
         {
             "status": "success",
             "country": "France",
@@ -39,7 +20,26 @@
             "query": "141.94.22.37",
             "type": "http",
             "port": "3128",
-            "response_time": 1.1
+            "response_time": 0.88
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "HDF",
+            "regionName": "Hauts-de-France",
+            "city": "Gravelines",
+            "zip": "",
+            "lat": 50.987,
+            "lon": 2.1255,
+            "timezone": "Europe/Paris",
+            "isp": "OVH SAS",
+            "org": "BlueVPS OU",
+            "as": "AS16276 OVH SAS",
+            "query": "193.243.147.169",
+            "type": "socks5",
+            "port": "80",
+            "response_time": 3.11
         },
         {
             "status": "success",
@@ -55,10 +55,10 @@
             "isp": "Contabo GmbH",
             "org": "Contabo GmbH",
             "as": "AS51167 Contabo GmbH",
-            "query": "213.136.94.22",
+            "query": "194.163.183.242",
             "type": "http",
-            "port": "9213",
-            "response_time": 3.97
+            "port": "3128",
+            "response_time": 4.29
         },
         {
             "status": "success",
@@ -66,18 +66,18 @@
             "countryCode": "FR",
             "region": "GES",
             "regionName": "Grand Est",
-            "city": "Strasbourg",
-            "zip": "67000",
-            "lat": 48.5734,
-            "lon": 7.75211,
+            "city": "Lauterbourg",
+            "zip": "67630",
+            "lat": 48.9742,
+            "lon": 8.1851,
             "timezone": "Europe/Paris",
-            "isp": "OVH SAS",
-            "org": "OVH",
-            "as": "AS16276 OVH SAS",
-            "query": "51.210.247.160",
+            "isp": "Contabo GmbH",
+            "org": "Contabo GmbH",
+            "as": "AS51167 Contabo GmbH",
+            "query": "178.238.229.197",
             "type": "http",
-            "port": "3128",
-            "response_time": 4.02
+            "port": "1953",
+            "response_time": 4.4
         },
         {
             "status": "success",
@@ -96,45 +96,7 @@
             "query": "161.97.115.10",
             "type": "http",
             "port": "3128",
-            "response_time": 4.23
-        },
-        {
-            "status": "success",
-            "country": "France",
-            "countryCode": "FR",
-            "region": "HDF",
-            "regionName": "Hauts-de-France",
-            "city": "Gravelines",
-            "zip": "",
-            "lat": 50.987,
-            "lon": 2.1255,
-            "timezone": "Europe/Paris",
-            "isp": "OVH SAS",
-            "org": "BlueVPS OU",
-            "as": "AS16276 OVH SAS",
-            "query": "193.243.147.169",
-            "type": "http",
-            "port": "80",
-            "response_time": 4.27
-        },
-        {
-            "status": "success",
-            "country": "France",
-            "countryCode": "FR",
-            "region": "GES",
-            "regionName": "Grand Est",
-            "city": "Lauterbourg",
-            "zip": "67630",
-            "lat": 48.9742,
-            "lon": 8.1851,
-            "timezone": "Europe/Paris",
-            "isp": "Contabo GmbH",
-            "org": "Contabo GmbH",
-            "as": "AS51167 Contabo GmbH",
-            "query": "161.97.78.86",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 4.49
+            "response_time": 4.8
         }
     ]
 }
