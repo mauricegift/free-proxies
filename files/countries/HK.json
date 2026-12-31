@@ -1,7 +1,7 @@
 {
     "countryCode": "HK",
     "country": "Hong Kong",
-    "count": 3,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,26 +20,7 @@
             "query": "85.137.245.60",
             "type": "http",
             "port": "8888",
-            "response_time": 2.79
-        },
-        {
-            "status": "success",
-            "country": "Hong Kong",
-            "countryCode": "HK",
-            "region": "NTW",
-            "regionName": "Tsuen Wan District",
-            "city": "Tsuen Wan",
-            "zip": "",
-            "lat": 22.3638,
-            "lon": 114.1091,
-            "timezone": "Asia/Hong_Kong",
-            "isp": "CONRADIT, LLC",
-            "org": "The Media Network Ltd",
-            "as": "AS40004 CONRADIT, LLC",
-            "query": "223.254.131.51",
-            "type": "socks4",
-            "port": "10802",
-            "response_time": 4.48
+            "response_time": 2.1
         },
         {
             "status": "success",
@@ -58,7 +39,45 @@
             "query": "43.198.78.37",
             "type": "http",
             "port": "3400",
-            "response_time": 9.64
+            "response_time": 8.97
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "",
+            "regionName": "Kowloon",
+            "city": "Hong Kong",
+            "zip": "999077",
+            "lat": 22.3193,
+            "lon": 114.169,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "Century Communications - CableHigh Speed Data Division",
+            "org": "Century Communications - CableHigh Speed Data Division",
+            "as": "AS55933 Cloudie Limited",
+            "query": "24.233.0.231",
+            "type": "socks4",
+            "port": "6001",
+            "response_time": 12.62
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "HCW",
+            "regionName": "Central and Western District",
+            "city": "Hong Kong",
+            "zip": "",
+            "lat": 22.3193,
+            "lon": 114.1693,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "Hong Kong Communications International Co., Limited",
+            "org": "Ctcsci Tech Limited",
+            "as": "AS140227 Hong Kong Communications International Co., Limited",
+            "query": "200.222.229.31",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 12.98
         }
     ]
 }
