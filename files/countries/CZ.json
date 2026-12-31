@@ -1,7 +1,7 @@
 {
     "countryCode": "CZ",
     "country": "Czechia",
-    "count": 2,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
@@ -15,12 +15,69 @@
             "lon": 14.1948,
             "timezone": "Europe/Prague",
             "isp": "IP4ISP z.s.p.o",
-            "org": "LuckyNet s.r.o.",
+            "org": "Vylpb Static Ip Customers and Servers",
             "as": "AS49985 IP4ISP z.s.p.o",
-            "query": "176.62.237.51",
+            "query": "176.62.233.206",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.27
+            "response_time": 1.1
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "10",
+            "regionName": "Prague",
+            "city": "Prague",
+            "zip": "186 00",
+            "lat": 50.098,
+            "lon": 14.4503,
+            "timezone": "Europe/Prague",
+            "isp": "Telefonica O2 Czech Republic, a.s.",
+            "org": "CZ.CZNET",
+            "as": "AS5610 O2 Czech Republic, a.s.",
+            "query": "90.178.216.215",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 1.62
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "71",
+            "regionName": "Olomouc Region",
+            "city": "Olomouc",
+            "zip": "779 00",
+            "lat": 49.5864,
+            "lon": 17.2537,
+            "timezone": "Europe/Prague",
+            "isp": "GeneralNet s.r.o.",
+            "org": "Highspeed",
+            "as": "AS205968 GeneralNet s.r.o.",
+            "query": "185.199.84.69",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.29
+        },
+        {
+            "status": "success",
+            "country": "Czechia",
+            "countryCode": "CZ",
+            "region": "31",
+            "regionName": "South Bohemian Region",
+            "city": "Vesel\u00ed nad Lu\u017enic\u00ed",
+            "zip": "391 81",
+            "lat": 49.1847,
+            "lon": 14.7003,
+            "timezone": "Europe/Prague",
+            "isp": "SmartApe OU",
+            "org": "ESA",
+            "as": "AS62212 SmartApe OU",
+            "query": "188.127.247.152",
+            "type": "http",
+            "port": "3128",
+            "response_time": 2.3
         },
         {
             "status": "success",
@@ -39,7 +96,7 @@
             "query": "185.199.85.54",
             "type": "socks4",
             "port": "1080",
-            "response_time": 9.9
+            "response_time": 2.34
         }
     ]
 }
