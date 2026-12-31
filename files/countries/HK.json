@@ -1,7 +1,7 @@
 {
     "countryCode": "HK",
     "country": "Hong Kong",
-    "count": 2,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,26 +20,64 @@
             "query": "123.58.219.171",
             "type": "socks5",
             "port": "10808",
-            "response_time": 1.97
+            "response_time": 1.67
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "NKT",
+            "regionName": "Kwai Tsing District",
+            "city": "Ha Kwai Chung",
+            "zip": "",
+            "lat": 22.3604,
+            "lon": 114.128,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "HK Kwaifong Group Limited",
+            "org": "Teleglobal Services Limited",
+            "as": "AS133115 HK Kwaifong Group Limited",
+            "query": "45.15.10.174",
+            "type": "http",
+            "port": "3128",
+            "response_time": 4.35
         },
         {
             "status": "success",
             "country": "Hong Kong",
             "countryCode": "HK",
             "region": "",
-            "regionName": "Kowloon",
+            "regionName": "Central and Western District",
             "city": "Hong Kong",
-            "zip": "999077",
-            "lat": 22.3193,
-            "lon": 114.169,
+            "zip": "",
+            "lat": 22.27832,
+            "lon": 114.17469,
             "timezone": "Asia/Hong_Kong",
-            "isp": "Alibaba (US) Technology Co., Ltd.",
-            "org": "Alibaba.com LLC",
-            "as": "AS45102 Alibaba (US) Technology Co., Ltd.",
-            "query": "47.82.83.43",
-            "type": "socks5",
-            "port": "1011",
-            "response_time": 8.7
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-east-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "43.198.78.37",
+            "type": "http",
+            "port": "10799",
+            "response_time": 4.87
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "",
+            "regionName": "Central and Western District",
+            "city": "Hong Kong",
+            "zip": "",
+            "lat": 22.27832,
+            "lon": 114.17469,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-east-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "43.198.78.37",
+            "type": "http",
+            "port": "3400",
+            "response_time": 5.78
         }
     ]
 }
