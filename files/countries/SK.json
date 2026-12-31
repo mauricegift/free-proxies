@@ -1,7 +1,7 @@
 {
     "countryCode": "SK",
     "country": "Slovakia",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "185.110.142.164",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.38
+            "response_time": 1.53
+        },
+        {
+            "status": "success",
+            "country": "Slovakia",
+            "countryCode": "SK",
+            "region": "ZI",
+            "regionName": "\u017dilina Region",
+            "city": "Bel\u00e1",
+            "zip": "013 05",
+            "lat": 49.2316,
+            "lon": 18.9404,
+            "timezone": "Europe/Bratislava",
+            "isp": "Slovak Telekom, a.s.",
+            "org": "ST Bip159",
+            "as": "AS6855 Slovak Telekom, a.s.",
+            "query": "213.81.159.123",
+            "type": "http",
+            "port": "8080",
+            "response_time": 2.78
         }
     ]
 }
