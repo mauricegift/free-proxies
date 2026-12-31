@@ -1,8 +1,27 @@
 {
     "countryCode": "KZ",
     "country": "Kazakhstan",
-    "count": 2,
+    "count": 4,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "71",
+            "regionName": "Astana",
+            "city": "Astana",
+            "zip": "010000",
+            "lat": 51.1876,
+            "lon": 71.4491,
+            "timezone": "Asia/Almaty",
+            "isp": "Teraline Telecom LLP",
+            "org": "Teraline Telecom LLP",
+            "as": "AS201179 Teraline Telecom LLP",
+            "query": "109.248.131.121",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 0.91
+        },
         {
             "status": "success",
             "country": "Kazakhstan",
@@ -20,26 +39,45 @@
             "query": "95.182.107.210",
             "type": "socks4",
             "port": "1080",
-            "response_time": 0.84
+            "response_time": 1.24
         },
         {
             "status": "success",
             "country": "Kazakhstan",
             "countryCode": "KZ",
-            "region": "75",
-            "regionName": "Almaty",
-            "city": "Almaty",
-            "zip": "",
-            "lat": 43.2525,
-            "lon": 76.9115,
+            "region": "79",
+            "regionName": "Shymkent",
+            "city": "Shymkent",
+            "zip": "160000",
+            "lat": 42.3069,
+            "lon": 69.6031,
             "timezone": "Asia/Almaty",
-            "isp": "Kazakhstan Network Communication LLP",
-            "org": "",
-            "as": "AS58289 Kazakhstan Network Communication LLP",
-            "query": "92.240.243.117",
+            "isp": "Freedom Data Centers LLP",
+            "org": "Freedomtelecom",
+            "as": "AS58172 FREEDOM TELECOM LLP",
+            "query": "85.116.190.218",
             "type": "http",
-            "port": "81",
-            "response_time": 6.41
+            "port": "8080",
+            "response_time": 1.7
+        },
+        {
+            "status": "success",
+            "country": "Kazakhstan",
+            "countryCode": "KZ",
+            "region": "23",
+            "regionName": "Atyrau Oblisi",
+            "city": "Atyrau",
+            "zip": "060011",
+            "lat": 47.1169,
+            "lon": 51.8853,
+            "timezone": "Asia/Atyrau",
+            "isp": "JSC \"KazTransCom\"",
+            "org": "Kozhan LLP",
+            "as": "AS35104 QMOBILE JSC",
+            "query": "93.185.68.82",
+            "type": "http",
+            "port": "8080",
+            "response_time": 4.7
         }
     ]
 }
