@@ -1,8 +1,27 @@
 {
     "countryCode": "PS",
     "country": "Palestine",
-    "count": 2,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Palestine",
+            "countryCode": "PS",
+            "region": "GZA",
+            "regionName": "Gaza Governorate",
+            "city": "Gaza",
+            "zip": "",
+            "lat": 31.5019,
+            "lon": 34.4666,
+            "timezone": "Asia/Gaza",
+            "isp": "Palestine Telecommunications Company",
+            "org": "DSL -PALTEL",
+            "as": "AS12975 PALTEL Autonomous System",
+            "query": "213.6.193.90",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.25
+        },
         {
             "status": "success",
             "country": "Palestine",
@@ -20,7 +39,7 @@
             "query": "213.6.68.210",
             "type": "socks4",
             "port": "4145",
-            "response_time": 0.55
+            "response_time": 2.57
         },
         {
             "status": "success",
@@ -28,18 +47,18 @@
             "countryCode": "PS",
             "region": "",
             "regionName": "West Bank",
-            "city": "Ramallah",
+            "city": "Misl\u012byah",
             "zip": "",
-            "lat": 31.9038,
-            "lon": 35.2034,
+            "lat": 32.3861,
+            "lon": 35.2878,
             "timezone": "Asia/Hebron",
             "isp": "BCI Telecommunication & Advanced Technology Company",
             "org": "Bnet Network",
             "as": "AS47253 BCI Telecommunication & Advanced Technology Company",
-            "query": "93.184.7.217",
+            "query": "93.184.9.9",
             "type": "socks4",
             "port": "1080",
-            "response_time": 2.05
+            "response_time": 2.58
         }
     ]
 }
