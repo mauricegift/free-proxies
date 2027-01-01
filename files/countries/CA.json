@@ -1,7 +1,7 @@
 {
     "countryCode": "CA",
     "country": "Canada",
-    "count": 7,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,10 @@
             "isp": "Amazon Technologies Inc.",
             "org": "AWS EC2 (ca-central-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.183.78.223",
+            "query": "15.223.187.219",
             "type": "http",
-            "port": "40163",
-            "response_time": 1.05
+            "port": "24496",
+            "response_time": 1.71
         },
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "50.67.100.178",
             "type": "socks4",
             "port": "8080",
-            "response_time": 1.94
+            "response_time": 3.22
         },
         {
             "status": "success",
@@ -48,93 +48,17 @@
             "region": "QC",
             "regionName": "Quebec",
             "city": "Montreal",
-            "zip": "H3H",
-            "lat": 45.5075,
-            "lon": -73.5887,
+            "zip": "H4S",
+            "lat": 45.4914,
+            "lon": -73.74,
             "timezone": "America/Toronto",
-            "isp": "OVH SAS",
-            "org": "OVH Hosting, Inc.",
-            "as": "AS16276 OVH SAS",
-            "query": "149.56.110.191",
-            "type": "http",
-            "port": "8118",
-            "response_time": 2.63
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "QC",
-            "regionName": "Quebec",
-            "city": "Beauharnois",
-            "zip": "J6N",
-            "lat": 45.3147,
-            "lon": -73.8785,
-            "timezone": "America/Toronto",
-            "isp": "OVH SAS",
-            "org": "OVH Hosting, Inc",
-            "as": "AS16276 OVH SAS",
-            "query": "15.235.94.234",
-            "type": "socks5",
-            "port": "10811",
-            "response_time": 2.74
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "ON",
-            "regionName": "Ontario",
-            "city": "Ignace",
-            "zip": "P0T",
-            "lat": 49.4201,
-            "lon": -91.6632,
-            "timezone": "America/Winnipeg",
-            "isp": "Celerity Telecom",
-            "org": "Celerity Telecom",
-            "as": "AS397128 Celerity Telecom",
-            "query": "162.254.178.133",
+            "isp": "Oracle Corporation",
+            "org": "Oracle Cloud Infrastructure (ca-montreal-1)",
+            "as": "AS31898 Oracle Corporation",
+            "query": "151.145.63.243",
             "type": "socks5",
             "port": "1080",
-            "response_time": 2.83
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "QC",
-            "regionName": "Quebec",
-            "city": "Montreal",
-            "zip": "",
-            "lat": 45.50884,
-            "lon": -73.58781,
-            "timezone": "America/Toronto",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (ca-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.183.29.62",
-            "type": "http",
-            "port": "2730",
-            "response_time": 6.24
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "QC",
-            "regionName": "Quebec",
-            "city": "Montreal",
-            "zip": "",
-            "lat": 45.50884,
-            "lon": -73.58781,
-            "timezone": "America/Toronto",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (ca-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.183.29.62",
-            "type": "http",
-            "port": "43293",
-            "response_time": 6.57
+            "response_time": 7.2
         }
     ]
 }
