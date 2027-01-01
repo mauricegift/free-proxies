@@ -1,45 +1,26 @@
 {
     "countryCode": "DE",
     "country": "Germany",
-    "count": 7,
+    "count": 5,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Germany",
-            "countryCode": "DE",
-            "region": "RP",
-            "regionName": "Rheinland-Pfalz",
-            "city": "Rodenbach",
-            "zip": "67688",
-            "lat": 49.4728,
-            "lon": 7.65792,
-            "timezone": "Europe/Berlin",
-            "isp": "K-net Telekommunikation GmbH",
-            "org": "K-net Telekommunikation GmbH",
-            "as": "AS210298 K-net Telekommunikation GmbH",
-            "query": "95.156.200.29",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 1.15
-        },
         {
             "status": "success",
             "country": "Germany",
             "countryCode": "DE",
             "region": "HE",
             "regionName": "Hesse",
-            "city": "Frankfurt",
-            "zip": "",
-            "lat": 50.11552,
-            "lon": 8.68417,
+            "city": "Frankfurt Am Main",
+            "zip": "65931",
+            "lat": 50.094,
+            "lon": 8.4971,
             "timezone": "Europe/Berlin",
-            "isp": "Amazon.com",
-            "org": "AWS EC2 (eu-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "63.180.203.233",
-            "type": "http",
-            "port": "20052",
-            "response_time": 1.29
+            "isp": "Hetzner Online AG",
+            "org": "Hetzner Online AG",
+            "as": "AS24940 Hetzner Online GmbH",
+            "query": "91.107.179.68",
+            "type": "socks5",
+            "port": "10809",
+            "response_time": 0.8
         },
         {
             "status": "success",
@@ -58,26 +39,7 @@
             "query": "45.149.204.188",
             "type": "socks5",
             "port": "10802",
-            "response_time": 1.35
-        },
-        {
-            "status": "success",
-            "country": "Germany",
-            "countryCode": "DE",
-            "region": "SL",
-            "regionName": "Saarland",
-            "city": "Saarbr\u00fccken",
-            "zip": "66126",
-            "lat": 49.2293,
-            "lon": 6.9994,
-            "timezone": "Europe/Berlin",
-            "isp": "intersaar GmbH",
-            "org": "Intersaar",
-            "as": "AS12941 intersaar GmbH",
-            "query": "213.135.6.13",
-            "type": "http",
-            "port": "8080",
-            "response_time": 2.96
+            "response_time": 0.96
         },
         {
             "status": "success",
@@ -86,17 +48,17 @@
             "region": "HE",
             "regionName": "Hesse",
             "city": "Frankfurt am Main",
-            "zip": "60313",
-            "lat": 50.1109,
-            "lon": 8.68213,
+            "zip": "60326",
+            "lat": 50.1049,
+            "lon": 8.6295,
             "timezone": "Europe/Berlin",
-            "isp": "Chsl ONE LTD",
-            "org": "Chsl ONE LTD",
-            "as": "AS210546 CHSL ONE LTD",
-            "query": "179.253.66.78",
+            "isp": "Oracle Corporation",
+            "org": "Oracle Cloud Infrastructure (eu-frankfurt-1)",
+            "as": "AS31898 Oracle Corporation",
+            "query": "92.5.160.32",
             "type": "socks4",
             "port": "1080",
-            "response_time": 4.02
+            "response_time": 1.47
         },
         {
             "status": "success",
@@ -109,13 +71,13 @@
             "lat": 50.1169,
             "lon": 8.6837,
             "timezone": "Europe/Berlin",
-            "isp": "Packet Loss LTD",
-            "org": "Ablaykhan Akylbekovich Sharimov",
-            "as": "AS202831 Packet Loss LTD",
-            "query": "2.27.98.29",
+            "isp": "Nekobyte International Limited",
+            "org": "Nekobyte International Limited",
+            "as": "AS206134 NEKOBYTE INTERNATIONAL LIMITED",
+            "query": "177.202.88.184",
             "type": "http",
             "port": "3128",
-            "response_time": 4.57
+            "response_time": 2.85
         },
         {
             "status": "success",
@@ -129,12 +91,12 @@
             "lon": 8.68213,
             "timezone": "Europe/Berlin",
             "isp": "Chsl ONE LTD",
-            "org": "Chsl ONE LTD",
+            "org": "Cloud Hosting Solutions, Limited",
             "as": "AS210546 CHSL ONE LTD",
-            "query": "179.253.66.78",
-            "type": "http",
-            "port": "3128",
-            "response_time": 5.0
+            "query": "193.233.86.198",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 5.04
         }
     ]
 }
