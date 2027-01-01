@@ -1,8 +1,27 @@
 {
     "countryCode": "BJ",
     "country": "Benin",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Benin",
+            "countryCode": "BJ",
+            "region": "LI",
+            "regionName": "Littoral",
+            "city": "Cotonou",
+            "zip": "",
+            "lat": 6.38369,
+            "lon": 2.36415,
+            "timezone": "Africa/Porto-Novo",
+            "isp": "ISOCEL SA",
+            "org": "Isocel SA",
+            "as": "AS37090 ISOCEL SA",
+            "query": "102.38.144.216",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.86
+        },
         {
             "status": "success",
             "country": "Benin",
@@ -20,7 +39,7 @@
             "query": "102.38.130.154",
             "type": "socks5",
             "port": "1080",
-            "response_time": 6.47
+            "response_time": 4.01
         }
     ]
 }
