@@ -1,8 +1,27 @@
 {
     "countryCode": "IS",
     "country": "Iceland",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Iceland",
+            "countryCode": "IS",
+            "region": "2",
+            "regionName": "Southern Peninsula",
+            "city": "Keflavik",
+            "zip": "235",
+            "lat": 63.9998,
+            "lon": -22.5583,
+            "timezone": "Atlantic/Reykjavik",
+            "isp": "Bunny Technology LLC",
+            "org": "Bunny Communications LLC",
+            "as": "AS399073 BUNNY TECHNOLOGY LLC",
+            "query": "31.57.40.235",
+            "type": "socks4",
+            "port": "8443",
+            "response_time": 2.7
+        },
         {
             "status": "success",
             "country": "Iceland",
@@ -20,7 +39,7 @@
             "query": "31.57.40.235",
             "type": "socks5",
             "port": "8443",
-            "response_time": 1.22
+            "response_time": 2.7
         }
     ]
 }
