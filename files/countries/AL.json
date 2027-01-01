@@ -1,46 +1,8 @@
 {
     "countryCode": "AL",
     "country": "Albania",
-    "count": 6,
+    "count": 5,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Albania",
-            "countryCode": "AL",
-            "region": "03",
-            "regionName": "Elbasan County",
-            "city": "Elbasan",
-            "zip": "",
-            "lat": 41.1122,
-            "lon": 20.0818,
-            "timezone": "Europe/Tirane",
-            "isp": "ATU",
-            "org": "",
-            "as": "AS198279 Albanian Telecommunications Union SH. P.K.",
-            "query": "37.26.86.206",
-            "type": "socks4",
-            "port": "4145",
-            "response_time": 0.71
-        },
-        {
-            "status": "success",
-            "country": "Albania",
-            "countryCode": "AL",
-            "region": "02",
-            "regionName": "Durr\u00ebs County",
-            "city": "Durr\u00ebs",
-            "zip": "",
-            "lat": 41.3236,
-            "lon": 19.4547,
-            "timezone": "Europe/Tirane",
-            "isp": "Lightnet Sh.p.k.",
-            "org": "Lightnet Sh.p.k",
-            "as": "AS212637 LightNet Sh.p.k.",
-            "query": "185.190.90.2",
-            "type": "socks4",
-            "port": "4145",
-            "response_time": 1.42
-        },
         {
             "status": "success",
             "country": "Albania",
@@ -53,12 +15,12 @@
             "lon": 19.8184,
             "timezone": "Europe/Tirane",
             "isp": "Vodafone Albania Sh.A.",
-            "org": "Vodafone RESIDENTIAL NAT",
+            "org": "Vodafone AL class",
             "as": "AS21183 Vodafone Albania Sh.A.",
-            "query": "80.78.78.106",
+            "query": "46.252.38.247",
             "type": "socks4",
-            "port": "65530",
-            "response_time": 1.47
+            "port": "1080",
+            "response_time": 0.32
         },
         {
             "status": "success",
@@ -74,10 +36,10 @@
             "isp": "Vodafone Albania Sh.A.",
             "org": "Enterprise",
             "as": "AS21183 Vodafone Albania Sh.A.",
-            "query": "80.78.74.56",
+            "query": "80.78.74.66",
             "type": "socks4",
             "port": "65530",
-            "response_time": 1.72
+            "response_time": 1.71
         },
         {
             "status": "success",
@@ -90,13 +52,13 @@
             "lat": 41.3253,
             "lon": 19.8184,
             "timezone": "Europe/Tirane",
-            "isp": "ONE ALBANIA SH.A.",
+            "isp": "DUR-ISP",
             "org": "",
             "as": "AS42313 ONE ALBANIA SH.A.",
-            "query": "79.106.231.17",
+            "query": "79.106.229.118",
             "type": "http",
-            "port": "8080",
-            "response_time": 1.87
+            "port": "8989",
+            "response_time": 2.91
         },
         {
             "status": "success",
@@ -104,18 +66,37 @@
             "countryCode": "AL",
             "region": "11",
             "regionName": "Tirana",
-            "city": "Tirana",
+            "city": "Kavaj\u00eb",
             "zip": "",
-            "lat": 41.3253,
-            "lon": 19.8184,
+            "lat": 41.1884,
+            "lon": 19.5533,
             "timezone": "Europe/Tirane",
-            "isp": "Business Custommers",
+            "isp": "TEST3777",
             "org": "",
-            "as": "AS35047 Abissnet sh.a.",
-            "query": "77.242.21.133",
+            "as": "AS42313 ONE ALBANIA SH.A.",
+            "query": "79.106.79.154",
+            "type": "http",
+            "port": "8989",
+            "response_time": 4.23
+        },
+        {
+            "status": "success",
+            "country": "Albania",
+            "countryCode": "AL",
+            "region": "07",
+            "regionName": "Kuk\u00ebs County",
+            "city": "Krume",
+            "zip": "8602",
+            "lat": 42.1992,
+            "lon": 20.4105,
+            "timezone": "Europe/Tirane",
+            "isp": "shqiponjaisp.al LLC",
+            "org": "",
+            "as": "AS206088 shqiponjaisp.al LLC",
+            "query": "185.196.182.22",
             "type": "http",
             "port": "8080",
-            "response_time": 4.87
+            "response_time": 4.6
         }
     ]
 }
