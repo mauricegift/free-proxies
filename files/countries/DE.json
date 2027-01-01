@@ -1,7 +1,7 @@
 {
     "countryCode": "DE",
     "country": "Germany",
-    "count": 9,
+    "count": 8,
     "proxies": [
         {
             "status": "success",
@@ -20,26 +20,7 @@
             "query": "45.149.204.188",
             "type": "socks5",
             "port": "10802",
-            "response_time": 0.92
-        },
-        {
-            "status": "success",
-            "country": "Germany",
-            "countryCode": "DE",
-            "region": "BY",
-            "regionName": "Bavaria",
-            "city": "Nuremberg",
-            "zip": "90403",
-            "lat": 49.4527,
-            "lon": 11.0783,
-            "timezone": "Europe/Berlin",
-            "isp": "Hetzner Online GmbH",
-            "org": "Hetzner",
-            "as": "AS24940 Hetzner Online GmbH",
-            "query": "157.90.113.23",
-            "type": "socks4",
-            "port": "9052",
-            "response_time": 1.43
+            "response_time": 0.09
         },
         {
             "status": "success",
@@ -58,7 +39,7 @@
             "query": "157.90.113.23",
             "type": "socks5",
             "port": "9052",
-            "response_time": 1.43
+            "response_time": 0.5
         },
         {
             "status": "success",
@@ -77,26 +58,7 @@
             "query": "92.5.95.105",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.82
-        },
-        {
-            "status": "success",
-            "country": "Germany",
-            "countryCode": "DE",
-            "region": "SL",
-            "regionName": "Saarland",
-            "city": "Saarbr\u00fccken",
-            "zip": "66126",
-            "lat": 49.2293,
-            "lon": 6.9994,
-            "timezone": "Europe/Berlin",
-            "isp": "intersaar GmbH",
-            "org": "Intersaar",
-            "as": "AS12941 intersaar GmbH",
-            "query": "213.135.6.13",
-            "type": "http",
-            "port": "8080",
-            "response_time": 2.82
+            "response_time": 1.2
         },
         {
             "status": "success",
@@ -115,45 +77,26 @@
             "query": "63.180.203.233",
             "type": "http",
             "port": "20052",
-            "response_time": 4.13
+            "response_time": 2.22
         },
         {
             "status": "success",
             "country": "Germany",
             "countryCode": "DE",
-            "region": "HE",
-            "regionName": "Hesse",
-            "city": "Frankfurt am Main",
-            "zip": "60326",
-            "lat": 50.1049,
-            "lon": 8.6295,
+            "region": "RP",
+            "regionName": "Rheinland-Pfalz",
+            "city": "Rodenbach",
+            "zip": "67688",
+            "lat": 49.4728,
+            "lon": 7.65792,
             "timezone": "Europe/Berlin",
-            "isp": "Oracle Corporation",
-            "org": "Oracle Cloud Infrastructure (eu-frankfurt-1)",
-            "as": "AS31898 Oracle Corporation",
-            "query": "130.61.148.213",
-            "type": "http",
-            "port": "8888",
-            "response_time": 5.36
-        },
-        {
-            "status": "success",
-            "country": "Germany",
-            "countryCode": "DE",
-            "region": "HE",
-            "regionName": "Hesse",
-            "city": "Frankfurt am Main",
-            "zip": "60313",
-            "lat": 50.1169,
-            "lon": 8.6837,
-            "timezone": "Europe/Berlin",
-            "isp": "Nekobyte International Limited",
-            "org": "Nekobyte International Limited",
-            "as": "AS206134 NEKOBYTE INTERNATIONAL LIMITED",
-            "query": "177.202.88.184",
-            "type": "http",
-            "port": "3128",
-            "response_time": 7.38
+            "isp": "K-net Telekommunikation GmbH",
+            "org": "K-net Telekommunikation GmbH",
+            "as": "AS210298 K-net Telekommunikation GmbH",
+            "query": "95.156.200.29",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.25
         },
         {
             "status": "success",
@@ -170,9 +113,47 @@
             "org": "Oracle Cloud Infrastructure (eu-frankfurt-1)",
             "as": "AS31898 Oracle Corporation",
             "query": "92.5.160.32",
-            "type": "socks4",
+            "type": "socks5",
             "port": "1080",
-            "response_time": 8.32
+            "response_time": 3.18
+        },
+        {
+            "status": "success",
+            "country": "Germany",
+            "countryCode": "DE",
+            "region": "SL",
+            "regionName": "Saarland",
+            "city": "Saarbr\u00fccken",
+            "zip": "66126",
+            "lat": 49.2293,
+            "lon": 6.9994,
+            "timezone": "Europe/Berlin",
+            "isp": "intersaar GmbH",
+            "org": "Intersaar",
+            "as": "AS12941 intersaar GmbH",
+            "query": "213.135.6.13",
+            "type": "http",
+            "port": "8080",
+            "response_time": 3.78
+        },
+        {
+            "status": "success",
+            "country": "Germany",
+            "countryCode": "DE",
+            "region": "NW",
+            "regionName": "North Rhine-Westphalia",
+            "city": "D\u00fcsseldorf",
+            "zip": "40237",
+            "lat": 51.2357,
+            "lon": 6.8091,
+            "timezone": "Europe/Berlin",
+            "isp": "Contabo GmbH",
+            "org": "Contabo GmbH",
+            "as": "AS51167 Contabo GmbH",
+            "query": "84.247.171.137",
+            "type": "http",
+            "port": "3128",
+            "response_time": 4.85
         }
     ]
 }
