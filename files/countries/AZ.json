@@ -1,7 +1,7 @@
 {
     "countryCode": "AZ",
     "country": "Azerbaijan",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -10,17 +10,17 @@
             "region": "BA",
             "regionName": "Baku City",
             "city": "Baku",
-            "zip": "1012",
+            "zip": "",
             "lat": 40.3771,
             "lon": 49.8875,
             "timezone": "Asia/Baku",
-            "isp": "AzerSat",
-            "org": "",
-            "as": "AS207251 CASPEL LLC",
-            "query": "85.132.42.228",
+            "isp": "NetPoint LLC",
+            "org": "Datacenter",
+            "as": "AS205367 NetPoint LLC",
+            "query": "185.220.183.102",
             "type": "socks5",
             "port": "1080",
-            "response_time": 0.9
+            "response_time": 2.09
         },
         {
             "status": "success",
@@ -39,7 +39,26 @@
             "query": "185.43.189.253",
             "type": "socks4",
             "port": "3629",
-            "response_time": 1.86
+            "response_time": 4.11
+        },
+        {
+            "status": "success",
+            "country": "Azerbaijan",
+            "countryCode": "AZ",
+            "region": "BA",
+            "regionName": "Baku City",
+            "city": "Baku",
+            "zip": "",
+            "lat": 40.406,
+            "lon": 49.7996,
+            "timezone": "Asia/Baku",
+            "isp": "Delta Telecom",
+            "org": "",
+            "as": "AS49345 BEEONLINE OJSC",
+            "query": "94.20.247.34",
+            "type": "http",
+            "port": "8080",
+            "response_time": 21.69
         }
     ]
 }
