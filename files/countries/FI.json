@@ -1,8 +1,27 @@
 {
     "countryCode": "FI",
     "country": "Finland",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Finland",
+            "countryCode": "FI",
+            "region": "18",
+            "regionName": "Uusimaa",
+            "city": "Helsinki",
+            "zip": "00221",
+            "lat": 60.1719,
+            "lon": 24.9347,
+            "timezone": "Europe/Helsinki",
+            "isp": "Ihor Hosting LTD",
+            "org": "POWER-SERVERS-ROLE-ORG",
+            "as": "AS207569 IHOR HOSTING LTD",
+            "query": "157.228.143.68",
+            "type": "http",
+            "port": "8081",
+            "response_time": 2.61
+        },
         {
             "status": "success",
             "country": "Finland",
@@ -17,10 +36,10 @@
             "isp": "Hetzner Online GmbH",
             "org": "HETZNER-DC",
             "as": "AS24940 Hetzner Online GmbH",
-            "query": "46.62.246.93",
-            "type": "socks5",
-            "port": "9050",
-            "response_time": 5.59
+            "query": "77.42.95.221",
+            "type": "http",
+            "port": "8889",
+            "response_time": 2.76
         }
     ]
 }
