@@ -1,8 +1,27 @@
 {
     "countryCode": "CG",
     "country": "Republic of the Congo",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Congo Republic",
+            "countryCode": "CG",
+            "region": "16",
+            "regionName": "Pointe-Noire",
+            "city": "Pointe-Noire",
+            "zip": "",
+            "lat": -4.7776,
+            "lon": 11.8659,
+            "timezone": "Africa/Brazzaville",
+            "isp": "Congo Telecom",
+            "org": "",
+            "as": "AS37451 CONGO TELECOM",
+            "query": "102.129.93.25",
+            "type": "socks4",
+            "port": "4145",
+            "response_time": 1.3
+        },
         {
             "status": "success",
             "country": "Republic of the Congo",
@@ -17,10 +36,10 @@
             "isp": "A.M.C Telecom",
             "org": "A.M.C Telecom",
             "as": "AS328500 A.M.C Telecom",
-            "query": "102.64.116.100",
+            "query": "102.64.116.121",
             "type": "socks4",
             "port": "4145",
-            "response_time": 4.08
+            "response_time": 4.4
         }
     ]
 }
