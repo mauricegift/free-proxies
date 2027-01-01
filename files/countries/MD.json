@@ -1,7 +1,7 @@
 {
     "countryCode": "MD",
     "country": "Moldova",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,10 @@
             "isp": "JSC \"Moldtelecom\" S.A",
             "org": "JSC Moldtelecom S.A.",
             "as": "AS8926 Moldtelecom SA",
-            "query": "109.185.124.55",
-            "type": "socks5",
+            "query": "46.55.3.113",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 4.88
+            "response_time": 0.47
         },
         {
             "status": "success",
@@ -39,7 +39,26 @@
             "query": "185.70.189.2",
             "type": "socks5",
             "port": "1080",
-            "response_time": 6.53
+            "response_time": 1.64
+        },
+        {
+            "status": "success",
+            "country": "Moldova",
+            "countryCode": "MD",
+            "region": "CU",
+            "regionName": "Chi\u0219in\u0103u Municipality",
+            "city": "Chisinau",
+            "zip": "MD-2000",
+            "lat": 47.012,
+            "lon": 28.858,
+            "timezone": "Europe/Chisinau",
+            "isp": "MivoCloud SRL",
+            "org": "MivoCloud",
+            "as": "AS39798 MivoCloud SRL",
+            "query": "5.181.158.54",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.42
         }
     ]
 }
