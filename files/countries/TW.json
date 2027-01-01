@@ -1,7 +1,7 @@
 {
     "countryCode": "TW",
     "country": "Taiwan",
-    "count": 7,
+    "count": 11,
     "proxies": [
         {
             "status": "success",
@@ -17,10 +17,10 @@
             "isp": "Chunghwa Telecom Co., Ltd.",
             "org": "Chunghwa Telecom Co. Ltd.",
             "as": "AS3462 Data Communication Business Group",
-            "query": "220.132.41.160",
+            "query": "211.22.151.163",
             "type": "socks4",
-            "port": "1088",
-            "response_time": 1.6
+            "port": "60909",
+            "response_time": 2.4
         },
         {
             "status": "success",
@@ -36,10 +36,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (ap-east-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "43.213.27.38",
+            "query": "43.213.58.211",
             "type": "http",
-            "port": "14812",
-            "response_time": 2.6
+            "port": "2398",
+            "response_time": 2.91
         },
         {
             "status": "success",
@@ -55,10 +55,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (ap-east-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "43.213.27.38",
+            "query": "43.213.46.8",
             "type": "http",
-            "port": "27473",
-            "response_time": 2.7
+            "port": "8088",
+            "response_time": 3.47
         },
         {
             "status": "success",
@@ -74,29 +74,10 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (ap-east-2)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "43.212.249.212",
+            "query": "43.213.79.120",
             "type": "http",
-            "port": "443",
-            "response_time": 2.89
-        },
-        {
-            "status": "success",
-            "country": "Taiwan",
-            "countryCode": "TW",
-            "region": "TPE",
-            "regionName": "Taiwan",
-            "city": "Taipei",
-            "zip": "",
-            "lat": 25.0329,
-            "lon": 121.5654,
-            "timezone": "Asia/Taipei",
-            "isp": "Google LLC",
-            "org": "Google Cloud (asia-east1)",
-            "as": "AS396982 Google LLC",
-            "query": "35.194.202.128",
-            "type": "socks5",
-            "port": "5555",
-            "response_time": 3.63
+            "port": "52634",
+            "response_time": 3.96
         },
         {
             "status": "success",
@@ -115,7 +96,64 @@
             "query": "43.213.46.8",
             "type": "http",
             "port": "42794",
-            "response_time": 4.88
+            "response_time": 4.03
+        },
+        {
+            "status": "success",
+            "country": "Taiwan",
+            "countryCode": "TW",
+            "region": "TPE",
+            "regionName": "Taiwan",
+            "city": "Taipei",
+            "zip": "",
+            "lat": 25.04776,
+            "lon": 121.53185,
+            "timezone": "Asia/Taipei",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-east-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "43.213.27.38",
+            "type": "http",
+            "port": "27473",
+            "response_time": 4.13
+        },
+        {
+            "status": "success",
+            "country": "Taiwan",
+            "countryCode": "TW",
+            "region": "TPE",
+            "regionName": "Taiwan",
+            "city": "Taipei",
+            "zip": "",
+            "lat": 25.04776,
+            "lon": 121.53185,
+            "timezone": "Asia/Taipei",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-east-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "43.212.249.212",
+            "type": "http",
+            "port": "443",
+            "response_time": 4.25
+        },
+        {
+            "status": "success",
+            "country": "Taiwan",
+            "countryCode": "TW",
+            "region": "TPE",
+            "regionName": "Taiwan",
+            "city": "Taipei",
+            "zip": "",
+            "lat": 25.04776,
+            "lon": 121.53185,
+            "timezone": "Asia/Taipei",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-east-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "43.213.27.38",
+            "type": "http",
+            "port": "14812",
+            "response_time": 4.9
         },
         {
             "status": "success",
@@ -128,13 +166,51 @@
             "lat": 25.0329,
             "lon": 121.5654,
             "timezone": "Asia/Taipei",
-            "isp": "Akile LTD",
-            "org": "Akile LTD",
-            "as": "AS61112 AKILE LTD",
-            "query": "37.128.252.5",
+            "isp": "Google LLC",
+            "org": "Google Cloud (asia-east1)",
+            "as": "AS396982 Google LLC",
+            "query": "35.194.202.128",
             "type": "socks5",
-            "port": "1080",
-            "response_time": 4.93
+            "port": "5555",
+            "response_time": 5.33
+        },
+        {
+            "status": "success",
+            "country": "Taiwan",
+            "countryCode": "TW",
+            "region": "TPE",
+            "regionName": "Taiwan",
+            "city": "Taipei",
+            "zip": "",
+            "lat": 25.04776,
+            "lon": 121.53185,
+            "timezone": "Asia/Taipei",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-east-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "43.213.79.120",
+            "type": "http",
+            "port": "32659",
+            "response_time": 7.48
+        },
+        {
+            "status": "success",
+            "country": "Taiwan",
+            "countryCode": "TW",
+            "region": "TPE",
+            "regionName": "Taiwan",
+            "city": "Taipei",
+            "zip": "",
+            "lat": 25.04776,
+            "lon": 121.53185,
+            "timezone": "Asia/Taipei",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-east-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "43.213.72.152",
+            "type": "http",
+            "port": "57053",
+            "response_time": 8.63
         }
     ]
 }
