@@ -1,7 +1,7 @@
 {
     "countryCode": "KG",
     "country": "Kyrgyzstan",
-    "count": 6,
+    "count": 9,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "212.112.106.210",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.07
+            "response_time": 1.61
         },
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "92.62.74.75",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.68
+            "response_time": 2.57
         },
         {
             "status": "success",
@@ -53,12 +53,31 @@
             "lon": 74.5932,
             "timezone": "Asia/Bishkek",
             "isp": "AKNET Ltd.",
-            "org": "Kyrgyz -Turkey University",
+            "org": "AkNet",
             "as": "AS12764 AKNET Ltd.",
-            "query": "212.112.115.242",
+            "query": "212.112.113.99",
             "type": "socks5",
             "port": "1080",
-            "response_time": 6.38
+            "response_time": 2.9
+        },
+        {
+            "status": "success",
+            "country": "Kyrgyzstan",
+            "countryCode": "KG",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
+            "zip": "",
+            "lat": 42.8696,
+            "lon": 74.5932,
+            "timezone": "Asia/Bishkek",
+            "isp": "AKNET Ltd.",
+            "org": "AkNet",
+            "as": "AS12764 AKNET Ltd.",
+            "query": "212.112.101.200",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 3.84
         },
         {
             "status": "success",
@@ -74,10 +93,67 @@
             "isp": "OJSC Kyrgyztelecom",
             "org": "",
             "as": "AS12997 OJSC Kyrgyztelecom",
-            "query": "80.72.181.13",
+            "query": "80.72.185.48",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 4.33
+        },
+        {
+            "status": "success",
+            "country": "Kyrgyzstan",
+            "countryCode": "KG",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
+            "zip": "",
+            "lat": 42.8696,
+            "lon": 74.5932,
+            "timezone": "Asia/Bishkek",
+            "isp": "AKNET Ltd.",
+            "org": "Kyrgyz -Turkey University",
+            "as": "AS12764 AKNET Ltd.",
+            "query": "212.112.115.211",
             "type": "socks5",
             "port": "1080",
-            "response_time": 7.6
+            "response_time": 6.51
+        },
+        {
+            "status": "success",
+            "country": "Kyrgyzstan",
+            "countryCode": "KG",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
+            "zip": "",
+            "lat": 42.8696,
+            "lon": 74.5932,
+            "timezone": "Asia/Bishkek",
+            "isp": "OJSC Kyrgyztelecom",
+            "org": "",
+            "as": "AS12997 OJSC Kyrgyztelecom",
+            "query": "80.72.176.230",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 6.9
+        },
+        {
+            "status": "success",
+            "country": "Kyrgyzstan",
+            "countryCode": "KG",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
+            "zip": "",
+            "lat": 42.8696,
+            "lon": 74.5932,
+            "timezone": "Asia/Bishkek",
+            "isp": "Saimanet Telecomunications CJSC",
+            "org": "Saimanet",
+            "as": "AS29061 CJSC SAIMA TELECOM",
+            "query": "92.62.65.136",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 7.67
         },
         {
             "status": "success",
@@ -96,26 +172,7 @@
             "query": "80.72.176.101",
             "type": "socks5",
             "port": "1080",
-            "response_time": 9.99
-        },
-        {
-            "status": "success",
-            "country": "Kyrgyzstan",
-            "countryCode": "KG",
-            "region": "GB",
-            "regionName": "Bishkek",
-            "city": "Bishkek",
-            "zip": "",
-            "lat": 42.8696,
-            "lon": 74.5932,
-            "timezone": "Asia/Bishkek",
-            "isp": "Saimanet Telecomunications CJSC",
-            "org": "Saimanet",
-            "as": "AS29061 CJSC SAIMA TELECOM",
-            "query": "92.62.73.8",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 14.12
+            "response_time": 8.29
         }
     ]
 }
