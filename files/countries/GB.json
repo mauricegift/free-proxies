@@ -1,8 +1,27 @@
 {
     "countryCode": "GB",
     "country": "United Kingdom",
-    "count": 2,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "United Kingdom",
+            "countryCode": "GB",
+            "region": "ENG",
+            "regionName": "England",
+            "city": "Archway",
+            "zip": "N19",
+            "lat": 51.557,
+            "lon": -0.141179,
+            "timezone": "Europe/London",
+            "isp": "YottaSrc",
+            "org": "YottaSrc",
+            "as": "AS213535 YottaSrc",
+            "query": "206.245.166.167",
+            "type": "http",
+            "port": "8443",
+            "response_time": 0.2
+        },
         {
             "status": "success",
             "country": "United Kingdom",
@@ -20,7 +39,7 @@
             "query": "206.245.166.167",
             "type": "socks5",
             "port": "8443",
-            "response_time": 3.74
+            "response_time": 0.2
         },
         {
             "status": "success",
@@ -28,18 +47,18 @@
             "countryCode": "GB",
             "region": "ENG",
             "regionName": "England",
-            "city": "Leeds",
-            "zip": "LS26",
-            "lat": 53.7363,
-            "lon": -1.4035,
+            "city": "London",
+            "zip": "",
+            "lat": 51.5123,
+            "lon": -0.0909,
             "timezone": "Europe/London",
-            "isp": "CCS Leeds Ltd",
-            "org": "CCS Leeds Ltd",
-            "as": "AS34555 C.C.S. (Leeds) Ltd",
-            "query": "188.92.234.135",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 6.44
+            "isp": "Google LLC",
+            "org": "Google Cloud (europe-west2)",
+            "as": "AS396982 Google LLC",
+            "query": "34.105.252.3",
+            "type": "http",
+            "port": "3128",
+            "response_time": 0.74
         }
     ]
 }
