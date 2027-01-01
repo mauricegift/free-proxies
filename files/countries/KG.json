@@ -1,8 +1,46 @@
 {
     "countryCode": "KG",
     "country": "Kyrgyzstan",
-    "count": 2,
+    "count": 4,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Kyrgyzstan",
+            "countryCode": "KG",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
+            "zip": "",
+            "lat": 42.8696,
+            "lon": 74.5932,
+            "timezone": "Asia/Bishkek",
+            "isp": "AKNET Ltd.",
+            "org": "AkNet",
+            "as": "AS12764 AKNET Ltd.",
+            "query": "212.112.101.200",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 2.01
+        },
+        {
+            "status": "success",
+            "country": "Kyrgyzstan",
+            "countryCode": "KG",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
+            "zip": "",
+            "lat": 42.8696,
+            "lon": 74.5932,
+            "timezone": "Asia/Bishkek",
+            "isp": "Saimanet Telecomunications CJSC",
+            "org": "Saimanet",
+            "as": "AS29061 CJSC SAIMA TELECOM",
+            "query": "92.62.73.8",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.29
+        },
         {
             "status": "success",
             "country": "Kyrgyzstan",
@@ -20,7 +58,7 @@
             "query": "212.112.115.211",
             "type": "http",
             "port": "3128",
-            "response_time": 0.99
+            "response_time": 3.23
         },
         {
             "status": "success",
@@ -33,13 +71,13 @@
             "lat": 42.8696,
             "lon": 74.5932,
             "timezone": "Asia/Bishkek",
-            "isp": "Saimanet Telecomunications CJSC",
-            "org": "Saimanet",
-            "as": "AS29061 CJSC SAIMA TELECOM",
-            "query": "92.62.74.75",
-            "type": "socks4",
+            "isp": "AKNET Ltd.",
+            "org": "Kyrgyz -Turkey University",
+            "as": "AS12764 AKNET Ltd.",
+            "query": "212.112.115.242",
+            "type": "socks5",
             "port": "1080",
-            "response_time": 1.21
+            "response_time": 4.09
         }
     ]
 }
