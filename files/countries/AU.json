@@ -1,7 +1,7 @@
 {
     "countryCode": "AU",
     "country": "Australia",
-    "count": 8,
+    "count": 10,
     "proxies": [
         {
             "status": "success",
@@ -19,8 +19,65 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "16.51.5.77",
             "type": "http",
-            "port": "11952",
-            "response_time": 3.57
+            "port": "17819",
+            "response_time": 4.31
+        },
+        {
+            "status": "success",
+            "country": "Australia",
+            "countryCode": "AU",
+            "region": "VIC",
+            "regionName": "Victoria",
+            "city": "Melbourne",
+            "zip": "",
+            "lat": -37.814,
+            "lon": 144.96332,
+            "timezone": "Australia/Melbourne",
+            "isp": "Amazon.com",
+            "org": "AWS EC2 (ap-southeast-4)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "16.51.5.77",
+            "type": "http",
+            "port": "1394",
+            "response_time": 4.31
+        },
+        {
+            "status": "success",
+            "country": "Australia",
+            "countryCode": "AU",
+            "region": "NSW",
+            "regionName": "New South Wales",
+            "city": "Sydney",
+            "zip": "",
+            "lat": -33.86785,
+            "lon": 151.20732,
+            "timezone": "Australia/Sydney",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ap-southeast-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "13.239.253.213",
+            "type": "http",
+            "port": "2505",
+            "response_time": 4.31
+        },
+        {
+            "status": "success",
+            "country": "Australia",
+            "countryCode": "AU",
+            "region": "NSW",
+            "regionName": "New South Wales",
+            "city": "Sydney",
+            "zip": "",
+            "lat": -33.86785,
+            "lon": 151.20732,
+            "timezone": "Australia/Sydney",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ap-southeast-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "13.239.253.213",
+            "type": "http",
+            "port": "42687",
+            "response_time": 4.32
         },
         {
             "status": "success",
@@ -39,26 +96,7 @@
             "query": "3.26.199.107",
             "type": "http",
             "port": "44096",
-            "response_time": 3.6
-        },
-        {
-            "status": "success",
-            "country": "Australia",
-            "countryCode": "AU",
-            "region": "VIC",
-            "regionName": "Victoria",
-            "city": "Melbourne",
-            "zip": "",
-            "lat": -37.814,
-            "lon": 144.96332,
-            "timezone": "Australia/Melbourne",
-            "isp": "Amazon.com",
-            "org": "AWS EC2 (ap-southeast-4)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.51.53.116",
-            "type": "http",
-            "port": "2428",
-            "response_time": 3.86
+            "response_time": 4.5
         },
         {
             "status": "success",
@@ -77,26 +115,7 @@
             "query": "16.51.53.116",
             "type": "http",
             "port": "47901",
-            "response_time": 4.18
-        },
-        {
-            "status": "success",
-            "country": "Australia",
-            "countryCode": "AU",
-            "region": "VIC",
-            "regionName": "Victoria",
-            "city": "Melbourne",
-            "zip": "",
-            "lat": -37.814,
-            "lon": 144.96332,
-            "timezone": "Australia/Melbourne",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (ap-southeast-4)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.26.208.68",
-            "type": "http",
-            "port": "10228",
-            "response_time": 4.58
+            "response_time": 4.86
         },
         {
             "status": "success",
@@ -115,7 +134,7 @@
             "query": "3.106.248.225",
             "type": "http",
             "port": "3270",
-            "response_time": 5.18
+            "response_time": 5.72
         },
         {
             "status": "success",
@@ -133,8 +152,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "16.26.208.68",
             "type": "http",
-            "port": "31438",
-            "response_time": 6.43
+            "port": "18366",
+            "response_time": 6.01
         },
         {
             "status": "success",
@@ -143,17 +162,36 @@
             "region": "VIC",
             "regionName": "Victoria",
             "city": "Melbourne",
-            "zip": "3000",
-            "lat": -37.8159,
-            "lon": 144.9669,
+            "zip": "",
+            "lat": -37.814,
+            "lon": 144.96332,
             "timezone": "Australia/Melbourne",
-            "isp": "AAPT Limited",
-            "org": "AAPT Limited",
-            "as": "AS2764 AAPT Limited",
-            "query": "61.29.96.146",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-southeast-4)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "16.26.208.68",
             "type": "http",
-            "port": "80",
-            "response_time": 7.09
+            "port": "54067",
+            "response_time": 6.04
+        },
+        {
+            "status": "success",
+            "country": "Australia",
+            "countryCode": "AU",
+            "region": "NSW",
+            "regionName": "New South Wales",
+            "city": "Sydney",
+            "zip": "",
+            "lat": -33.86785,
+            "lon": 151.20732,
+            "timezone": "Australia/Sydney",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ap-southeast-2)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "3.106.248.225",
+            "type": "http",
+            "port": "40000",
+            "response_time": 6.08
         }
     ]
 }
