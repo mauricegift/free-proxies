@@ -20,7 +20,7 @@
             "query": "141.94.22.37",
             "type": "http",
             "port": "3128",
-            "response_time": 1.0
+            "response_time": 0.69
         },
         {
             "status": "success",
@@ -39,7 +39,7 @@
             "query": "207.180.220.108",
             "type": "socks4",
             "port": "8443",
-            "response_time": 1.7
+            "response_time": 1.79
         },
         {
             "status": "success",
@@ -58,45 +58,7 @@
             "query": "207.180.220.108",
             "type": "socks5",
             "port": "8443",
-            "response_time": 1.7
-        },
-        {
-            "status": "success",
-            "country": "France",
-            "countryCode": "FR",
-            "region": "IDF",
-            "regionName": "\u00cele-de-France",
-            "city": "Paris",
-            "zip": "75015",
-            "lat": 48.8558,
-            "lon": 2.3494,
-            "timezone": "Europe/Paris",
-            "isp": "Alphalink SASU",
-            "org": "Initsys",
-            "as": "AS25540 Alphalink SASU",
-            "query": "130.93.44.160",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 3.55
-        },
-        {
-            "status": "success",
-            "country": "France",
-            "countryCode": "FR",
-            "region": "IDF",
-            "regionName": "\u00cele-de-France",
-            "city": "Paris",
-            "zip": "75001",
-            "lat": 48.8558,
-            "lon": 2.3494,
-            "timezone": "Europe/Paris",
-            "isp": "Akamai Technologies, Inc.",
-            "org": "Akamai Technologies, Inc.",
-            "as": "AS63949 Akamai Connected Cloud",
-            "query": "172.232.49.246",
-            "type": "http",
-            "port": "9190",
-            "response_time": 6.72
+            "response_time": 1.79
         },
         {
             "status": "success",
@@ -113,9 +75,9 @@
             "org": "Contabo GmbH",
             "as": "AS51167 Contabo GmbH",
             "query": "161.97.78.86",
-            "type": "socks5",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 8.79
+            "response_time": 5.56
         },
         {
             "status": "success",
@@ -125,16 +87,54 @@
             "regionName": "Grand Est",
             "city": "Strasbourg",
             "zip": "67000",
-            "lat": 48.602,
-            "lon": 7.78352,
+            "lat": 48.5848,
+            "lon": 7.7419,
             "timezone": "Europe/Paris",
-            "isp": "Dauphin Telecom",
-            "org": "Dauphin Telecom",
-            "as": "AS33392 Dauphin Telecom",
-            "query": "170.233.72.43",
+            "isp": "Host Europe GmbH",
+            "org": "Host Europe GmbH",
+            "as": "AS21499 Host Europe GmbH",
+            "query": "92.205.186.129",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 7.78
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Strasbourg",
+            "zip": "67000",
+            "lat": 48.5848,
+            "lon": 7.7419,
+            "timezone": "Europe/Paris",
+            "isp": "Host Europe GmbH",
+            "org": "Host Europe GmbH",
+            "as": "AS21499 Host Europe GmbH",
+            "query": "92.205.186.129",
             "type": "socks5",
             "port": "1080",
-            "response_time": 8.8
+            "response_time": 7.78
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "PDL",
+            "regionName": "Pays de la Loire",
+            "city": "Saint-Hilaire de Talmont",
+            "zip": "85440",
+            "lat": 46.4701,
+            "lon": -1.60332,
+            "timezone": "Europe/Paris",
+            "isp": "Eurofiber France SAS",
+            "org": "Eurofiber France",
+            "as": "AS200780 Eurofiber France SAS",
+            "query": "46.19.105.157",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 8.61
         }
     ]
 }
