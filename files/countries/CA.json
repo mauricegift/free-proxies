@@ -1,7 +1,7 @@
 {
     "countryCode": "CA",
     "country": "Canada",
-    "count": 7,
+    "count": 6,
     "proxies": [
         {
             "status": "success",
@@ -19,8 +19,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "35.183.78.223",
             "type": "http",
-            "port": "4643",
-            "response_time": 1.36
+            "port": "30799",
+            "response_time": 2.77
         },
         {
             "status": "success",
@@ -36,10 +36,10 @@
             "isp": "Oracle Corporation",
             "org": "Oracle Cloud Infrastructure (ca-montreal-1)",
             "as": "AS31898 Oracle Corporation",
-            "query": "151.145.63.243",
+            "query": "68.233.127.229",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.47
+            "response_time": 3.5
         },
         {
             "status": "success",
@@ -55,10 +55,29 @@
             "isp": "Amazon Technologies Inc.",
             "org": "AWS EC2 (ca-central-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "15.223.187.219",
+            "query": "35.183.78.223",
             "type": "http",
-            "port": "24496",
-            "response_time": 1.83
+            "port": "4643",
+            "response_time": 6.39
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "ON",
+            "regionName": "Ontario",
+            "city": "Toronto",
+            "zip": "L4L",
+            "lat": 43.8072,
+            "lon": -79.5946,
+            "timezone": "America/Toronto",
+            "isp": "Oracle Corporation",
+            "org": "Oracle Cloud Infrastructure (ca-toronto-1)",
+            "as": "AS31898 Oracle Corporation",
+            "query": "150.230.25.232",
+            "type": "http",
+            "port": "3128",
+            "response_time": 8.05
         },
         {
             "status": "success",
@@ -77,26 +96,7 @@
             "query": "35.183.29.62",
             "type": "http",
             "port": "2730",
-            "response_time": 3.09
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "QC",
-            "regionName": "Quebec",
-            "city": "Montreal",
-            "zip": "H4G",
-            "lat": 45.4681,
-            "lon": -73.5382,
-            "timezone": "America/Toronto",
-            "isp": "Leaseweb Canada Inc.",
-            "org": "iWeb Technologies Inc",
-            "as": "AS32613 Leaseweb Canada Inc.",
-            "query": "70.38.101.182",
-            "type": "http",
-            "port": "40000",
-            "response_time": 4.04
+            "response_time": 8.56
         },
         {
             "status": "success",
@@ -109,32 +109,13 @@
             "lat": 51.05011,
             "lon": -114.08529,
             "timezone": "America/Edmonton",
-            "isp": "Amazon.com, Inc.",
+            "isp": "Amazon.com",
             "org": "AWS EC2 (ca-west-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "40.177.104.199",
+            "query": "56.112.92.32",
             "type": "http",
-            "port": "17",
-            "response_time": 6.42
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "QC",
-            "regionName": "Quebec",
-            "city": "Montreal",
-            "zip": "",
-            "lat": 45.50884,
-            "lon": -73.58781,
-            "timezone": "America/Toronto",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (ca-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "15.223.187.219",
-            "type": "http",
-            "port": "15880",
-            "response_time": 7.36
+            "port": "15679",
+            "response_time": 12.95
         }
     ]
 }
