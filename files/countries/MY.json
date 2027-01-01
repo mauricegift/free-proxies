@@ -1,8 +1,27 @@
 {
     "countryCode": "MY",
     "country": "Malaysia",
-    "count": 5,
+    "count": 4,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Malaysia",
+            "countryCode": "MY",
+            "region": "14",
+            "regionName": "Kuala Lumpur",
+            "city": "Kuala Lumpur",
+            "zip": "",
+            "lat": 3.1412,
+            "lon": 101.68653,
+            "timezone": "Asia/Kuala_Lumpur",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ap-southeast-5)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "43.216.197.62",
+            "type": "http",
+            "port": "18964",
+            "response_time": 2.8
+        },
         {
             "status": "success",
             "country": "Malaysia",
@@ -20,26 +39,7 @@
             "query": "45.117.228.97",
             "type": "socks4",
             "port": "4145",
-            "response_time": 1.33
-        },
-        {
-            "status": "success",
-            "country": "Malaysia",
-            "countryCode": "MY",
-            "region": "14",
-            "regionName": "Kuala Lumpur",
-            "city": "Kuala Lumpur",
-            "zip": "50515",
-            "lat": 3.1398,
-            "lon": 101.6853,
-            "timezone": "Asia/Kuala_Lumpur",
-            "isp": "E-world Communication SDN BHD",
-            "org": "E-world Communication SDN BHD",
-            "as": "AS134202 E-WORLD COMMUNICATION SDN BHD",
-            "query": "103.58.16.106",
-            "type": "socks4",
-            "port": "4145",
-            "response_time": 2.13
+            "response_time": 4.24
         },
         {
             "status": "success",
@@ -57,46 +57,27 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "43.216.197.62",
             "type": "http",
-            "port": "17626",
-            "response_time": 2.38
+            "port": "2499",
+            "response_time": 4.97
         },
         {
             "status": "success",
             "country": "Malaysia",
             "countryCode": "MY",
-            "region": "14",
-            "regionName": "Kuala Lumpur",
-            "city": "Kuala Lumpur",
-            "zip": "59100",
-            "lat": 3.11613,
-            "lon": 101.666,
+            "region": "04",
+            "regionName": "Melaka",
+            "city": "Malacca",
+            "zip": "75250",
+            "lat": 2.23,
+            "lon": 102.2369,
             "timezone": "Asia/Kuala_Lumpur",
             "isp": "TM TECHNOLOGY SERVICES SDN BHD",
-            "org": "Streamyx",
+            "org": "Unifi Home",
             "as": "AS4788 TM TECHNOLOGY SERVICES SDN. BHD.",
-            "query": "103.1.105.10",
-            "type": "socks4",
-            "port": "4153",
-            "response_time": 4.26
-        },
-        {
-            "status": "success",
-            "country": "Malaysia",
-            "countryCode": "MY",
-            "region": "10",
-            "regionName": "Selangor",
-            "city": "Shi Mao Yue",
-            "zip": "43700",
-            "lat": 2.94761,
-            "lon": 101.847,
-            "timezone": "Asia/Kuala_Lumpur",
-            "isp": "Extreme Broadband",
-            "org": "Extreme Broadband",
-            "as": "AS38182 Extreme Broadband - Total Broadband Experience",
-            "query": "113.23.202.21",
+            "query": "180.74.105.95",
             "type": "http",
-            "port": "9898",
-            "response_time": 5.68
+            "port": "8080",
+            "response_time": 5.5
         }
     ]
 }
