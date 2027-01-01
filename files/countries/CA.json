@@ -1,45 +1,26 @@
 {
     "countryCode": "CA",
     "country": "Canada",
-    "count": 7,
+    "count": 6,
     "proxies": [
         {
             "status": "success",
             "country": "Canada",
             "countryCode": "CA",
-            "region": "ON",
-            "regionName": "Ontario",
-            "city": "Ignace",
-            "zip": "P0T",
-            "lat": 49.4201,
-            "lon": -91.6632,
-            "timezone": "America/Winnipeg",
-            "isp": "Celerity Telecom",
-            "org": "Celerity Telecom",
-            "as": "AS397128 Celerity Telecom",
-            "query": "162.254.178.133",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 1.0
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "BC",
-            "regionName": "British Columbia",
-            "city": "West Vancouver",
-            "zip": "V7S",
-            "lat": 49.375,
-            "lon": -123.1838,
-            "timezone": "America/Vancouver",
-            "isp": "Shaw Communications",
-            "org": "Shaw Communications Inc",
-            "as": "AS6327 Shaw Communications",
-            "query": "50.67.100.178",
+            "region": "QC",
+            "regionName": "Quebec",
+            "city": "Montreal",
+            "zip": "H3K",
+            "lat": 45.4803,
+            "lon": -73.5558,
+            "timezone": "America/Toronto",
+            "isp": "Le Groupe Videotron Ltee",
+            "org": "Videotron Ltee",
+            "as": "AS5769 Videotron Ltee",
+            "query": "24.37.245.42",
             "type": "socks4",
-            "port": "8080",
-            "response_time": 2.33
+            "port": "51056",
+            "response_time": 2.17
         },
         {
             "status": "success",
@@ -58,7 +39,7 @@
             "query": "15.223.187.219",
             "type": "http",
             "port": "357",
-            "response_time": 2.49
+            "response_time": 2.8
         },
         {
             "status": "success",
@@ -77,26 +58,7 @@
             "query": "35.183.78.223",
             "type": "http",
             "port": "11826",
-            "response_time": 3.35
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "QC",
-            "regionName": "Quebec",
-            "city": "Montreal",
-            "zip": "",
-            "lat": 45.50884,
-            "lon": -73.58781,
-            "timezone": "America/Toronto",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (ca-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.183.29.62",
-            "type": "http",
-            "port": "499",
-            "response_time": 4.08
+            "response_time": 2.8
         },
         {
             "status": "success",
@@ -115,7 +77,26 @@
             "query": "35.183.29.62",
             "type": "http",
             "port": "44096",
-            "response_time": 5.57
+            "response_time": 4.95
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "AB",
+            "regionName": "Alberta",
+            "city": "Calgary",
+            "zip": "",
+            "lat": 51.05011,
+            "lon": -114.08529,
+            "timezone": "America/Edmonton",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (ca-west-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "40.177.104.199",
+            "type": "http",
+            "port": "52093",
+            "response_time": 8.59
         },
         {
             "status": "success",
@@ -134,7 +115,7 @@
             "query": "40.177.104.199",
             "type": "http",
             "port": "31761",
-            "response_time": 8.71
+            "response_time": 9.8
         }
     ]
 }
