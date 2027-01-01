@@ -1,13 +1,13 @@
 # free-proxies
 
-> **1,664 working validated proxies** last updated on **Thursday 31-12-2026 23:30:13 EAT**
+> **1,755 working validated proxies** last updated on **Friday 01-01-2027 00:08:07 EAT**
 
 Free, continuously validated **HTTP**, **SOCKS4** and **SOCKS5** proxies tested live and organised by protocol and country. Updated every **30 mins/1hr depending on my server's load balancing**.
 
-![HTTP](https://img.shields.io/badge/HTTP-981-blue?style=flat-square)
-![SOCKS4](https://img.shields.io/badge/SOCKS4-422-green?style=flat-square)
-![SOCKS5](https://img.shields.io/badge/SOCKS5-261-purple?style=flat-square)
-![Countries](https://img.shields.io/badge/Countries-95-orange?style=flat-square)
+![HTTP](https://img.shields.io/badge/HTTP-1,102-blue?style=flat-square)
+![SOCKS4](https://img.shields.io/badge/SOCKS4-379-green?style=flat-square)
+![SOCKS5](https://img.shields.io/badge/SOCKS5-274-purple?style=flat-square)
+![Countries](https://img.shields.io/badge/Countries-97-orange?style=flat-square)
 
 🌐 Access Proxies [Here](https://proxies.gifted.co.ke)
 
