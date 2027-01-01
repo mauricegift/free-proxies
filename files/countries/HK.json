@@ -1,8 +1,27 @@
 {
     "countryCode": "HK",
     "country": "Hong Kong",
-    "count": 3,
+    "count": 4,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "",
+            "regionName": "Kowloon",
+            "city": "Hong Kong",
+            "zip": "999077",
+            "lat": 22.3193,
+            "lon": 114.169,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+            "org": "Ucloud Information Technology (hk) Limited",
+            "as": "AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+            "query": "123.58.219.171",
+            "type": "socks5",
+            "port": "10808",
+            "response_time": 1.0
+        },
         {
             "status": "success",
             "country": "Hong Kong",
@@ -20,26 +39,7 @@
             "query": "223.254.131.51",
             "type": "socks4",
             "port": "10802",
-            "response_time": 1.22
-        },
-        {
-            "status": "success",
-            "country": "Hong Kong",
-            "countryCode": "HK",
-            "region": "HCW",
-            "regionName": "Central and Western District",
-            "city": "Hong Kong",
-            "zip": "",
-            "lat": 22.3193,
-            "lon": 114.1693,
-            "timezone": "Asia/Hong_Kong",
-            "isp": "Hong Kong Communications International Co., Limited",
-            "org": "Ctcsci Tech Limited",
-            "as": "AS140227 Hong Kong Communications International Co., Limited",
-            "query": "200.222.229.31",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 7.52
+            "response_time": 1.78
         },
         {
             "status": "success",
@@ -52,13 +52,32 @@
             "lat": 22.3193,
             "lon": 114.169,
             "timezone": "Asia/Hong_Kong",
-            "isp": "Yunify Technologies Inc",
-            "org": "Yunify Technologies Inc.",
-            "as": "AS134366 Cloud Computing HK Limited",
-            "query": "139.198.113.42",
+            "isp": "Alibaba.com LLC",
+            "org": "IPXO LLC, Zenlayer Inc, Delta Centric LLC",
+            "as": "AS45102 Alibaba (US) Technology Co., Ltd.",
+            "query": "47.83.130.74",
             "type": "http",
-            "port": "10023",
-            "response_time": 11.51
+            "port": "3128",
+            "response_time": 5.13
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "KKT",
+            "regionName": "Kwun Tong District",
+            "city": "Kwun Tong",
+            "zip": "",
+            "lat": 22.3165,
+            "lon": 114.214,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "Hong Kong Broadband Network Limited",
+            "org": "Hong Kong Broadband Network Limited",
+            "as": "AS9269 Hong Kong Broadband Network Ltd.",
+            "query": "183.178.50.58",
+            "type": "http",
+            "port": "8080",
+            "response_time": 8.76
         }
     ]
 }
