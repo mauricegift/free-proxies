@@ -1,27 +1,8 @@
 {
     "countryCode": "PS",
     "country": "Palestine",
-    "count": 2,
+    "count": 1,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Palestine",
-            "countryCode": "PS",
-            "region": "GZA",
-            "regionName": "Gaza Governorate",
-            "city": "Gaza",
-            "zip": "",
-            "lat": 31.5019,
-            "lon": 34.4666,
-            "timezone": "Asia/Gaza",
-            "isp": "Corporate -PALTEL",
-            "org": "",
-            "as": "AS12975 PALTEL Autonomous System",
-            "query": "82.213.29.53",
-            "type": "http",
-            "port": "19000",
-            "response_time": 5.7
-        },
         {
             "status": "success",
             "country": "Palestine",
@@ -36,10 +17,10 @@
             "isp": "Palestine Telecommunications Company",
             "org": "DSL -PALTEL",
             "as": "AS12975 PALTEL Autonomous System",
-            "query": "213.6.241.27",
-            "type": "socks5",
+            "query": "213.6.253.113",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 6.58
+            "response_time": 1.89
         }
     ]
 }
