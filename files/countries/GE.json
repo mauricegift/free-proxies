@@ -1,27 +1,8 @@
 {
     "countryCode": "GE",
     "country": "Georgia",
-    "count": 5,
+    "count": 3,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Georgia",
-            "countryCode": "GE",
-            "region": "TB",
-            "regionName": "Tbilisi",
-            "city": "Tbilisi",
-            "zip": "",
-            "lat": 41.6959,
-            "lon": 44.832,
-            "timezone": "Asia/Tbilisi",
-            "isp": "JSC \"Silknet\"",
-            "org": "JSC \"Silknet\"",
-            "as": "AS35805 JSC \"Silknet\"",
-            "query": "149.3.104.46",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 0.68
-        },
         {
             "status": "success",
             "country": "Georgia",
@@ -39,7 +20,7 @@
             "query": "217.147.236.209",
             "type": "socks5",
             "port": "8080",
-            "response_time": 1.02
+            "response_time": 1.68
         },
         {
             "status": "success",
@@ -58,7 +39,7 @@
             "query": "185.207.128.237",
             "type": "http",
             "port": "3129",
-            "response_time": 2.01
+            "response_time": 2.19
         },
         {
             "status": "success",
@@ -67,36 +48,17 @@
             "region": "TB",
             "regionName": "Tbilisi",
             "city": "Tbilisi",
-            "zip": "",
+            "zip": "0186",
             "lat": 41.6959,
             "lon": 44.832,
             "timezone": "Asia/Tbilisi",
-            "isp": "Caucasus Online Ltd.",
-            "org": "Caucasus",
-            "as": "AS20771 Caucasus Online Ltd.",
-            "query": "85.117.62.70",
+            "isp": "JSC \"Silknet\"",
+            "org": "Internal Network",
+            "as": "AS35805 JSC \"Silknet\"",
+            "query": "213.131.46.254",
             "type": "http",
-            "port": "8080",
-            "response_time": 3.4
-        },
-        {
-            "status": "success",
-            "country": "Georgia",
-            "countryCode": "GE",
-            "region": "TB",
-            "regionName": "Tbilisi",
-            "city": "Tbilisi",
-            "zip": "",
-            "lat": 41.6959,
-            "lon": 44.832,
-            "timezone": "Asia/Tbilisi",
-            "isp": "Airmax LLC",
-            "org": "",
-            "as": "AS208320 AIRMAX LLC",
-            "query": "45.143.108.114",
-            "type": "http",
-            "port": "8080",
-            "response_time": 3.67
+            "port": "8888",
+            "response_time": 9.7
         }
     ]
 }
