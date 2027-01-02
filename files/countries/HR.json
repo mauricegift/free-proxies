@@ -1,7 +1,7 @@
 {
     "countryCode": "HR",
     "country": "Croatia",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "82.132.19.108",
             "type": "socks4",
             "port": "4153",
-            "response_time": 0.33
+            "response_time": 0.28
+        },
+        {
+            "status": "success",
+            "country": "Croatia",
+            "countryCode": "HR",
+            "region": "21",
+            "regionName": "City of Zagreb",
+            "city": "Zagreb",
+            "zip": "10000",
+            "lat": 45.815,
+            "lon": 15.9819,
+            "timezone": "Europe/Zagreb",
+            "isp": "Dsl-elektronika D.O.O",
+            "org": "",
+            "as": "AS57888 Telesat d.o.o.",
+            "query": "5.149.79.236",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 0.77
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "178.254.186.1",
             "type": "http",
             "port": "6666",
-            "response_time": 0.79
+            "response_time": 2.86
         }
     ]
 }
