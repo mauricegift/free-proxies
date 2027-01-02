@@ -1,7 +1,7 @@
 {
     "countryCode": "UG",
     "country": "Uganda",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -14,13 +14,32 @@
             "lat": 0.321,
             "lon": 32.5714,
             "timezone": "Africa/Kampala",
-            "isp": "National Information Technology Authority Uganda",
-            "org": "Kampala 256 414, UG",
-            "as": "AS327724 National Information Technology Authority Uganda",
-            "query": "154.72.195.174",
-            "type": "socks4",
+            "isp": "Home",
+            "org": "",
+            "as": "AS328198 Blue Crane Communications (U) Ltd",
+            "query": "160.119.151.50",
+            "type": "socks5",
             "port": "1080",
-            "response_time": 3.49
+            "response_time": 2.48
+        },
+        {
+            "status": "success",
+            "country": "Uganda",
+            "countryCode": "UG",
+            "region": "C",
+            "regionName": "Central Region",
+            "city": "Kampala",
+            "zip": "",
+            "lat": 0.31628,
+            "lon": 32.5822,
+            "timezone": "Africa/Kampala",
+            "isp": "Datanet LLC",
+            "org": "DATANET.COM LLC",
+            "as": "AS29032 DATANET LLC",
+            "query": "41.220.217.60",
+            "type": "http",
+            "port": "8080",
+            "response_time": 7.41
         }
     ]
 }
