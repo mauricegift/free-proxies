@@ -1,7 +1,7 @@
 {
     "countryCode": "AE",
     "country": "United Arab Emirates",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -10,17 +10,36 @@
             "region": "DU",
             "regionName": "Dubai",
             "city": "Dubai",
-            "zip": "",
-            "lat": 25.0734,
-            "lon": 55.2979,
+            "zip": "20040 64619",
+            "lat": 25.2048,
+            "lon": 55.2708,
             "timezone": "Asia/Dubai",
-            "isp": "Zenlayer Inc",
+            "isp": "ITGLOBAL",
             "org": "",
-            "as": "AS21859 Zenlayer Inc",
-            "query": "31.57.228.100",
-            "type": "http",
-            "port": "8080",
-            "response_time": 3.21
+            "as": "AS44578 ITGLOBAL COM DMCC",
+            "query": "81.85.93.225",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 2.38
+        },
+        {
+            "status": "success",
+            "country": "United Arab Emirates",
+            "countryCode": "AE",
+            "region": "DU",
+            "regionName": "Dubai",
+            "city": "Dubai",
+            "zip": "20040 64619",
+            "lat": 25.2048,
+            "lon": 55.2708,
+            "timezone": "Asia/Dubai",
+            "isp": "ITGLOBAL",
+            "org": "",
+            "as": "AS44578 ITGLOBAL COM DMCC",
+            "query": "81.85.93.225",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.38
         }
     ]
 }
