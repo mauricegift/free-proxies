@@ -1,7 +1,7 @@
 {
     "countryCode": "IL",
     "country": "Israel",
-    "count": 2,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -19,8 +19,8 @@
             "as": "AS16509 Amazon.com, Inc.",
             "query": "51.17.99.116",
             "type": "http",
-            "port": "38580",
-            "response_time": 9.15
+            "port": "56608",
+            "response_time": 6.55
         },
         {
             "status": "success",
@@ -36,10 +36,29 @@
             "isp": "Amazon.com, Inc.",
             "org": "AWS EC2 (il-central-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "51.16.4.39",
+            "query": "51.85.44.162",
             "type": "http",
-            "port": "12046",
-            "response_time": 9.38
+            "port": "18755",
+            "response_time": 6.84
+        },
+        {
+            "status": "success",
+            "country": "Israel",
+            "countryCode": "IL",
+            "region": "TA",
+            "regionName": "Tel Aviv",
+            "city": "Tel Aviv",
+            "zip": "",
+            "lat": 32.08088,
+            "lon": 34.78057,
+            "timezone": "Asia/Jerusalem",
+            "isp": "Amazon.com, Inc.",
+            "org": "AWS EC2 (il-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "51.85.44.162",
+            "type": "http",
+            "port": "57446",
+            "response_time": 7.37
         }
     ]
 }
