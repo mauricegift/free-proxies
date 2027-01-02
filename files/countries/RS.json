@@ -1,7 +1,7 @@
 {
     "countryCode": "RS",
     "country": "Serbia",
-    "count": 3,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -14,51 +14,32 @@
             "lat": 44.8046,
             "lon": 20.4637,
             "timezone": "Europe/Belgrade",
-            "isp": "TELEKOM-SRBIJA",
-            "org": "",
-            "as": "AS8400 TELEKOM SRBIJA a.d.",
-            "query": "109.92.27.108",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 2.73
+            "isp": "CETIN Ltd. Belgrade",
+            "org": "CETIN Ltd. Belgrade",
+            "as": "AS15958 CETINdoo-NET",
+            "query": "109.245.110.145",
+            "type": "socks4",
+            "port": "4145",
+            "response_time": 0.28
         },
         {
             "status": "success",
             "country": "Serbia",
             "countryCode": "RS",
-            "region": "00",
-            "regionName": "Belgrade",
-            "city": "Belgrade",
+            "region": "VO",
+            "regionName": "Vojvodina",
+            "city": "Novi Sad",
             "zip": "",
-            "lat": 44.8046,
-            "lon": 20.4637,
+            "lat": 45.25,
+            "lon": 19.8362,
             "timezone": "Europe/Belgrade",
-            "isp": "Orion Telekom users in Odzaci",
-            "org": "",
-            "as": "AS52116 Orion Telekom Tim d.o.o.Beograd",
-            "query": "81.18.52.54",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 3.56
-        },
-        {
-            "status": "success",
-            "country": "Serbia",
-            "countryCode": "RS",
-            "region": "00",
-            "regionName": "Belgrade",
-            "city": "Belgrade",
-            "zip": "",
-            "lat": 44.8046,
-            "lon": 20.4637,
-            "timezone": "Europe/Belgrade",
-            "isp": "TELEKOM-SRBIJA",
-            "org": "",
+            "isp": "TELEKOM SRBIJA a.d.",
+            "org": "Telekom BB",
             "as": "AS8400 TELEKOM SRBIJA a.d.",
-            "query": "77.46.138.49",
+            "query": "212.200.223.89",
             "type": "http",
             "port": "8080",
-            "response_time": 8.49
+            "response_time": 2.38
         }
     ]
 }
