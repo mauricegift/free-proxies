@@ -1,7 +1,7 @@
 {
     "countryCode": "CA",
     "country": "Canada",
-    "count": 8,
+    "count": 9,
     "proxies": [
         {
             "status": "success",
@@ -18,9 +18,85 @@
             "org": "iWeb Technologies Inc",
             "as": "AS32613 Leaseweb Canada Inc.",
             "query": "70.38.101.182",
-            "type": "socks4",
+            "type": "socks5",
             "port": "40000",
-            "response_time": 0.64
+            "response_time": 0.74
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "QC",
+            "regionName": "Quebec",
+            "city": "Montreal",
+            "zip": "",
+            "lat": 45.50884,
+            "lon": -73.58781,
+            "timezone": "America/Toronto",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ca-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "35.183.78.223",
+            "type": "http",
+            "port": "40913",
+            "response_time": 1.67
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "QC",
+            "regionName": "Quebec",
+            "city": "Montreal",
+            "zip": "",
+            "lat": 45.50884,
+            "lon": -73.58781,
+            "timezone": "America/Toronto",
+            "isp": "Amazon Technologies Inc.",
+            "org": "AWS EC2 (ca-central-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "35.183.78.223",
+            "type": "http",
+            "port": "45514",
+            "response_time": 1.69
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "BC",
+            "regionName": "British Columbia",
+            "city": "Kelowna",
+            "zip": "V1Y",
+            "lat": 49.8956,
+            "lon": -119.4897,
+            "timezone": "America/Vancouver",
+            "isp": "Hut 8 Mining Corp.",
+            "org": "Hut 8 Mining Corp",
+            "as": "AS912 Hut 8 Mining Corp.",
+            "query": "209.97.204.27",
+            "type": "http",
+            "port": "8080",
+            "response_time": 1.8
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "BC",
+            "regionName": "British Columbia",
+            "city": "Burnaby",
+            "zip": "V5C",
+            "lat": 49.2614,
+            "lon": -123.006,
+            "timezone": "America/Vancouver",
+            "isp": "ZhouyiSat Communications",
+            "org": "Huize Holdings LLC",
+            "as": "AS400992 ZhouyiSat Communications",
+            "query": "185.210.155.81",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.24
         },
         {
             "status": "success",
@@ -39,7 +115,7 @@
             "query": "15.223.187.219",
             "type": "http",
             "port": "11078",
-            "response_time": 1.81
+            "response_time": 2.54
         },
         {
             "status": "success",
@@ -55,67 +131,10 @@
             "isp": "Amazon Technologies Inc.",
             "org": "AWS EC2 (ca-central-1)",
             "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.183.78.223",
+            "query": "15.223.187.219",
             "type": "http",
-            "port": "35107",
-            "response_time": 3.17
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "QC",
-            "regionName": "Quebec",
-            "city": "Montreal",
-            "zip": "H2T",
-            "lat": 45.5242,
-            "lon": -73.593,
-            "timezone": "America/Toronto",
-            "isp": "Bell Canada",
-            "org": "Bell Canada",
-            "as": "AS577 Bell Canada",
-            "query": "142.112.52.229",
-            "type": "socks4",
-            "port": "8443",
-            "response_time": 3.85
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "QC",
-            "regionName": "Quebec",
-            "city": "Montreal",
-            "zip": "",
-            "lat": 45.50884,
-            "lon": -73.58781,
-            "timezone": "America/Toronto",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (ca-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.183.29.62",
-            "type": "http",
-            "port": "57911",
-            "response_time": 9.21
-        },
-        {
-            "status": "success",
-            "country": "Canada",
-            "countryCode": "CA",
-            "region": "AB",
-            "regionName": "Alberta",
-            "city": "Calgary",
-            "zip": "",
-            "lat": 51.05011,
-            "lon": -114.08529,
-            "timezone": "America/Edmonton",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (ca-west-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "40.177.104.199",
-            "type": "http",
-            "port": "15708",
-            "response_time": 9.3
+            "port": "357",
+            "response_time": 2.63
         },
         {
             "status": "success",
@@ -134,7 +153,7 @@
             "query": "209.97.204.2",
             "type": "http",
             "port": "8080",
-            "response_time": 9.3
+            "response_time": 5.18
         },
         {
             "status": "success",
@@ -150,10 +169,10 @@
             "isp": "Oracle Corporation",
             "org": "Oracle Cloud Infrastructure (ca-montreal-1)",
             "as": "AS31898 Oracle Corporation",
-            "query": "68.233.127.229",
+            "query": "151.145.63.243",
             "type": "socks5",
             "port": "1080",
-            "response_time": 9.72
+            "response_time": 6.72
         }
     ]
 }
