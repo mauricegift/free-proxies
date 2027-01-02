@@ -1,7 +1,7 @@
 {
     "countryCode": "CY",
     "country": "Cyprus",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -14,13 +14,32 @@
             "lat": 34.6874,
             "lon": 33.0366,
             "timezone": "Asia/Nicosia",
-            "isp": "Cyprus Telecommunications Authority",
-            "org": "Cyprus Telecommunications Authority",
+            "isp": "CYTANET - Cyprus Telecommunications Authority",
+            "org": "",
             "as": "AS6866 Cyprus Telecommunications Authority",
-            "query": "176.92.237.81",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 3.69
+            "query": "212.31.100.138",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 0.59
+        },
+        {
+            "status": "success",
+            "country": "Cyprus",
+            "countryCode": "CY",
+            "region": "02",
+            "regionName": "Limassol District",
+            "city": "Limassol",
+            "zip": "",
+            "lat": 34.6874,
+            "lon": 33.0366,
+            "timezone": "Asia/Nicosia",
+            "isp": "CYTANET - Cyprus Telecommunications Authority",
+            "org": "",
+            "as": "AS6866 Cyprus Telecommunications Authority",
+            "query": "213.7.196.26",
+            "type": "socks4",
+            "port": "4153",
+            "response_time": 4.5
         }
     ]
 }
