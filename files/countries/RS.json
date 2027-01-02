@@ -1,8 +1,27 @@
 {
     "countryCode": "RS",
     "country": "Serbia",
-    "count": 2,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Serbia",
+            "countryCode": "RS",
+            "region": "00",
+            "regionName": "Belgrade",
+            "city": "Belgrade",
+            "zip": "11000",
+            "lat": 44.8046,
+            "lon": 20.4637,
+            "timezone": "Europe/Belgrade",
+            "isp": "Orion Telekom Network",
+            "org": "",
+            "as": "AS9125 Drustvo za telekomunikacije Orion telekom doo Beograd-Zemun",
+            "query": "95.140.118.34",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.42
+        },
         {
             "status": "success",
             "country": "Serbia",
@@ -20,26 +39,26 @@
             "query": "109.245.110.145",
             "type": "socks4",
             "port": "4145",
-            "response_time": 0.28
+            "response_time": 2.32
         },
         {
             "status": "success",
             "country": "Serbia",
             "countryCode": "RS",
-            "region": "VO",
-            "regionName": "Vojvodina",
-            "city": "Novi Sad",
+            "region": "",
+            "regionName": "Central Serbia",
+            "city": "Belgrade",
             "zip": "",
-            "lat": 45.25,
-            "lon": 19.8362,
+            "lat": 44.8125,
+            "lon": 20.4612,
             "timezone": "Europe/Belgrade",
-            "isp": "TELEKOM SRBIJA a.d.",
-            "org": "Telekom BB",
-            "as": "AS8400 TELEKOM SRBIJA a.d.",
-            "query": "212.200.223.89",
-            "type": "http",
-            "port": "8080",
-            "response_time": 2.38
+            "isp": "Akton d.o.o.",
+            "org": "Akton",
+            "as": "AS25467 Akton d.o.o.",
+            "query": "82.214.91.50",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.51
         }
     ]
 }
