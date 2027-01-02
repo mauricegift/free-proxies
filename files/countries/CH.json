@@ -1,7 +1,7 @@
 {
     "countryCode": "CH",
     "country": "Switzerland",
-    "count": 4,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -9,37 +9,18 @@
             "countryCode": "CH",
             "region": "ZH",
             "regionName": "Zurich",
-            "city": "Zurich",
-            "zip": "",
-            "lat": 47.36667,
-            "lon": 8.55,
+            "city": "R\u00fcmlang",
+            "zip": "8153",
+            "lat": 47.4505,
+            "lon": 8.5255,
             "timezone": "Europe/Zurich",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (eu-central-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.18.22.211",
+            "isp": "Private Layer INC",
+            "org": "Private Layer Inc",
+            "as": "AS51852 Private Layer INC",
+            "query": "179.43.187.120",
             "type": "http",
-            "port": "37136",
-            "response_time": 2.63
-        },
-        {
-            "status": "success",
-            "country": "Switzerland",
-            "countryCode": "CH",
-            "region": "ZH",
-            "regionName": "Zurich",
-            "city": "Zurich",
-            "zip": "",
-            "lat": 47.36667,
-            "lon": 8.55,
-            "timezone": "Europe/Zurich",
-            "isp": "Amazon.com, Inc.",
-            "org": "AWS EC2 (eu-central-2)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "16.18.22.211",
-            "type": "http",
-            "port": "1111",
-            "response_time": 2.89
+            "port": "8080",
+            "response_time": 4.94
         },
         {
             "status": "success",
@@ -57,8 +38,8 @@
             "as": "AS51852 Private Layer INC",
             "query": "179.43.187.120",
             "type": "socks4",
-            "port": "8080",
-            "response_time": 3.16
+            "port": "1080",
+            "response_time": 6.76
         },
         {
             "status": "success",
@@ -75,9 +56,9 @@
             "org": "Private Layer Inc",
             "as": "AS51852 Private Layer INC",
             "query": "179.43.187.120",
-            "type": "http",
+            "type": "socks5",
             "port": "1080",
-            "response_time": 4.59
+            "response_time": 6.76
         }
     ]
 }
