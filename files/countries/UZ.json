@@ -1,7 +1,7 @@
 {
     "countryCode": "UZ",
     "country": "Uzbekistan",
-    "count": 1,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,64 @@
             "query": "195.158.8.123",
             "type": "http",
             "port": "3128",
-            "response_time": 5.1
+            "response_time": 2.12
+        },
+        {
+            "status": "success",
+            "country": "Uzbekistan",
+            "countryCode": "UZ",
+            "region": "TO",
+            "regionName": "Tashkent Region",
+            "city": "Salor",
+            "zip": "",
+            "lat": 41.375,
+            "lon": 69.352,
+            "timezone": "Asia/Tashkent",
+            "isp": "Turon Media XK",
+            "org": "PE Turon Media",
+            "as": "AS59668 Turon Media XK",
+            "query": "93.157.58.68",
+            "type": "http",
+            "port": "8080",
+            "response_time": 6.9
+        },
+        {
+            "status": "success",
+            "country": "Uzbekistan",
+            "countryCode": "UZ",
+            "region": "FA",
+            "regionName": "Fergana",
+            "city": "Kirguli",
+            "zip": "",
+            "lat": 40.4355,
+            "lon": 71.7672,
+            "timezone": "Asia/Tashkent",
+            "isp": "PE Turon Media",
+            "org": "second IP Network of ISP Turon Telecom",
+            "as": "AS59668 Turon Media XK",
+            "query": "31.40.27.211",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 7.11
+        },
+        {
+            "status": "success",
+            "country": "Uzbekistan",
+            "countryCode": "UZ",
+            "region": "TK",
+            "regionName": "Tashkent",
+            "city": "Tashkent",
+            "zip": "",
+            "lat": 41.2646,
+            "lon": 69.2163,
+            "timezone": "Asia/Tashkent",
+            "isp": "\"Uzbektelekom\" Joint Stock Company",
+            "org": "Uztelecom",
+            "as": "AS8193 \"Uzbektelekom\" Joint Stock Company",
+            "query": "83.222.7.47",
+            "type": "http",
+            "port": "3333",
+            "response_time": 8.98
         }
     ]
 }
