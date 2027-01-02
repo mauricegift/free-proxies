@@ -1,8 +1,27 @@
 {
     "countryCode": "RS",
     "country": "Serbia",
-    "count": 3,
+    "count": 5,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Serbia",
+            "countryCode": "RS",
+            "region": "00",
+            "regionName": "Belgrade",
+            "city": "Belgrade",
+            "zip": "11000",
+            "lat": 44.8046,
+            "lon": 20.4637,
+            "timezone": "Europe/Belgrade",
+            "isp": "ORIONTELEKOM",
+            "org": "",
+            "as": "AS9125 Drustvo za telekomunikacije Orion telekom doo Beograd-Zemun",
+            "query": "178.254.146.215",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 0.82
+        },
         {
             "status": "success",
             "country": "Serbia",
@@ -20,7 +39,7 @@
             "query": "93.86.195.193",
             "type": "http",
             "port": "8080",
-            "response_time": 0.6
+            "response_time": 0.87
         },
         {
             "status": "success",
@@ -29,17 +48,17 @@
             "region": "00",
             "regionName": "Belgrade",
             "city": "Belgrade",
-            "zip": "",
+            "zip": "11000",
             "lat": 44.8046,
             "lon": 20.4637,
             "timezone": "Europe/Belgrade",
-            "isp": "CETIN Ltd. Belgrade",
-            "org": "Cetindoo",
-            "as": "AS15958 CETINdoo-NET",
-            "query": "109.245.67.55",
+            "isp": "Orion Telekom Client Network",
+            "org": "",
+            "as": "AS9125 Drustvo za telekomunikacije Orion telekom doo Beograd-Zemun",
+            "query": "217.169.223.18",
             "type": "socks4",
             "port": "1080",
-            "response_time": 2.53
+            "response_time": 2.31
         },
         {
             "status": "success",
@@ -48,17 +67,36 @@
             "region": "00",
             "regionName": "Belgrade",
             "city": "Belgrade",
-            "zip": "",
+            "zip": "11000",
             "lat": 44.8046,
             "lon": 20.4637,
             "timezone": "Europe/Belgrade",
-            "isp": "CETIN Ltd. Belgrade",
-            "org": "CETIN Ltd. Belgrade",
-            "as": "AS15958 CETINdoo-NET",
-            "query": "109.245.110.145",
+            "isp": "Orion Telekom Network",
+            "org": "",
+            "as": "AS9125 Drustvo za telekomunikacije Orion telekom doo Beograd-Zemun",
+            "query": "95.140.118.34",
             "type": "socks4",
-            "port": "4145",
-            "response_time": 3.58
+            "port": "1080",
+            "response_time": 3.75
+        },
+        {
+            "status": "success",
+            "country": "Serbia",
+            "countryCode": "RS",
+            "region": "",
+            "regionName": "Central Serbia",
+            "city": "Belgrade",
+            "zip": "",
+            "lat": 44.8125,
+            "lon": 20.4612,
+            "timezone": "Europe/Belgrade",
+            "isp": "Akton d.o.o.",
+            "org": "Akton",
+            "as": "AS25467 Akton d.o.o.",
+            "query": "82.214.91.50",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 4.91
         }
     ]
 }
