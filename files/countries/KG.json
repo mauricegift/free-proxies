@@ -1,8 +1,27 @@
 {
     "countryCode": "KG",
     "country": "Kyrgyzstan",
-    "count": 3,
+    "count": 5,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Kyrgyzstan",
+            "countryCode": "KG",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
+            "zip": "",
+            "lat": 42.8696,
+            "lon": 74.5932,
+            "timezone": "Asia/Bishkek",
+            "isp": "OJSC Kyrgyztelecom",
+            "org": "",
+            "as": "AS12997 OJSC Kyrgyztelecom",
+            "query": "85.113.29.186",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 3.0
+        },
         {
             "status": "success",
             "country": "Kyrgyzstan",
@@ -17,29 +36,29 @@
             "isp": "AKNET Ltd.",
             "org": "AkNet",
             "as": "AS12764 AKNET Ltd.",
-            "query": "212.112.101.200",
+            "query": "212.112.106.210",
             "type": "socks4",
             "port": "1080",
-            "response_time": 2.58
+            "response_time": 3.22
         },
         {
             "status": "success",
             "country": "Kyrgyzstan",
             "countryCode": "KG",
-            "region": "O",
-            "regionName": "Osh Region",
-            "city": "Osh",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
             "zip": "",
-            "lat": 40.5318,
-            "lon": 72.7858,
+            "lat": 42.8696,
+            "lon": 74.5932,
             "timezone": "Asia/Bishkek",
-            "isp": "Megaline LLC",
+            "isp": "OJSC Kyrgyztelecom",
             "org": "",
-            "as": "AS41750 Mega-Line Ltd.",
-            "query": "92.245.114.209",
-            "type": "socks5",
+            "as": "AS12997 OJSC Kyrgyztelecom",
+            "query": "80.72.185.48",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 3.54
+            "response_time": 4.41
         },
         {
             "status": "success",
@@ -55,10 +74,29 @@
             "isp": "AKNET Ltd.",
             "org": "Kyrgyz -Turkey University",
             "as": "AS12764 AKNET Ltd.",
-            "query": "212.112.115.211",
-            "type": "http",
-            "port": "3128",
-            "response_time": 5.41
+            "query": "212.112.115.242",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 6.72
+        },
+        {
+            "status": "success",
+            "country": "Kyrgyzstan",
+            "countryCode": "KG",
+            "region": "GB",
+            "regionName": "Bishkek",
+            "city": "Bishkek",
+            "zip": "",
+            "lat": 42.8696,
+            "lon": 74.5932,
+            "timezone": "Asia/Bishkek",
+            "isp": "AKNET Ltd.",
+            "org": "AKNET Ltd.",
+            "as": "AS12764 AKNET Ltd.",
+            "query": "213.109.69.84",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 10.17
         }
     ]
 }
