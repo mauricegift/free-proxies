@@ -1,7 +1,7 @@
 {
     "countryCode": "GE",
     "country": "Georgia",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -14,13 +14,32 @@
             "lat": 41.6959,
             "lon": 44.832,
             "timezone": "Asia/Tbilisi",
-            "isp": "LLC Skytel",
-            "org": "Skytel",
-            "as": "AS49628 LLC Skytel",
-            "query": "185.168.226.14",
+            "isp": "Caucasus Online Ltd.",
+            "org": "Caucasus",
+            "as": "AS20771 Caucasus Online Ltd.",
+            "query": "85.117.56.28",
             "type": "http",
-            "port": "8888",
-            "response_time": 5.0
+            "port": "8080",
+            "response_time": 3.34
+        },
+        {
+            "status": "success",
+            "country": "Georgia",
+            "countryCode": "GE",
+            "region": "TB",
+            "regionName": "Tbilisi",
+            "city": "Tbilisi",
+            "zip": "",
+            "lat": 41.6959,
+            "lon": 44.832,
+            "timezone": "Asia/Tbilisi",
+            "isp": "New Georgia LLC",
+            "org": "New Georgia LLC",
+            "as": "AS42140 New Georgia LLC",
+            "query": "185.207.128.237",
+            "type": "http",
+            "port": "3129",
+            "response_time": 3.41
         }
     ]
 }
