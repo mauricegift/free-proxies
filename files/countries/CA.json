@@ -1,8 +1,27 @@
 {
     "countryCode": "CA",
     "country": "Canada",
-    "count": 3,
+    "count": 6,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "QC",
+            "regionName": "Quebec",
+            "city": "Montreal",
+            "zip": "H4X",
+            "lat": 45.5029,
+            "lon": -73.5723,
+            "timezone": "America/Toronto",
+            "isp": "OVH SAS",
+            "org": "OVH Hosting, Inc.",
+            "as": "AS16276 OVH SAS",
+            "query": "51.161.12.130",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.63
+        },
         {
             "status": "success",
             "country": "Canada",
@@ -20,7 +39,7 @@
             "query": "35.183.78.223",
             "type": "http",
             "port": "990",
-            "response_time": 2.25
+            "response_time": 1.7
         },
         {
             "status": "success",
@@ -29,17 +48,55 @@
             "region": "QC",
             "regionName": "Quebec",
             "city": "Montreal",
-            "zip": "",
-            "lat": 45.50884,
-            "lon": -73.58781,
+            "zip": "H4G",
+            "lat": 45.4681,
+            "lon": -73.5382,
             "timezone": "America/Toronto",
-            "isp": "Amazon Technologies Inc.",
-            "org": "AWS EC2 (ca-central-1)",
-            "as": "AS16509 Amazon.com, Inc.",
-            "query": "35.183.29.62",
+            "isp": "Leaseweb Canada Inc.",
+            "org": "iWeb Technologies Inc",
+            "as": "AS32613 Leaseweb Canada Inc.",
+            "query": "70.38.101.182",
             "type": "http",
-            "port": "21950",
-            "response_time": 5.21
+            "port": "40000",
+            "response_time": 1.73
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "BC",
+            "regionName": "British Columbia",
+            "city": "Burnaby",
+            "zip": "V5C",
+            "lat": 49.2614,
+            "lon": -123.006,
+            "timezone": "America/Vancouver",
+            "isp": "ZhouyiSat Communications",
+            "org": "Huize Holdings LLC",
+            "as": "AS400992 ZhouyiSat Communications",
+            "query": "185.210.155.81",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 2.25
+        },
+        {
+            "status": "success",
+            "country": "Canada",
+            "countryCode": "CA",
+            "region": "BC",
+            "regionName": "British Columbia",
+            "city": "West Vancouver",
+            "zip": "V7S",
+            "lat": 49.375,
+            "lon": -123.1838,
+            "timezone": "America/Vancouver",
+            "isp": "Shaw Communications",
+            "org": "Shaw Communications Inc",
+            "as": "AS6327 Shaw Communications",
+            "query": "50.67.100.178",
+            "type": "socks4",
+            "port": "8080",
+            "response_time": 2.35
         },
         {
             "status": "success",
@@ -58,7 +115,7 @@
             "query": "35.183.29.62",
             "type": "http",
             "port": "8069",
-            "response_time": 6.01
+            "response_time": 7.26
         }
     ]
 }
