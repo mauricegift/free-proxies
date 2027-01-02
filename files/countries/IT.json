@@ -1,26 +1,26 @@
 {
     "countryCode": "IT",
     "country": "Italy",
-    "count": 7,
+    "count": 5,
     "proxies": [
         {
             "status": "success",
             "country": "Italy",
             "countryCode": "IT",
-            "region": "55",
-            "regionName": "Umbria",
-            "city": "Terni",
-            "zip": "05100",
-            "lat": 42.5601,
-            "lon": 12.6507,
+            "region": "52",
+            "regionName": "Tuscany",
+            "city": "Portoferraio",
+            "zip": "57037",
+            "lat": 42.81,
+            "lon": 10.3176,
             "timezone": "Europe/Rome",
-            "isp": "Stiadsl S.R.L",
-            "org": "Stiadsl S.R.L",
-            "as": "AS43648 STIADSL S.R.L",
-            "query": "45.132.222.35",
+            "isp": "air2bite s.r.l.",
+            "org": "Unitel S.R.L",
+            "as": "AS35617 air2bite s.r.l.",
+            "query": "5.133.99.199",
             "type": "socks5",
-            "port": "8081",
-            "response_time": 0.8
+            "port": "1080",
+            "response_time": 1.41
         },
         {
             "status": "success",
@@ -39,26 +39,7 @@
             "query": "80.68.183.166",
             "type": "socks5",
             "port": "1080",
-            "response_time": 1.76
-        },
-        {
-            "status": "success",
-            "country": "Italy",
-            "countryCode": "IT",
-            "region": "62",
-            "regionName": "Lazio",
-            "city": "Pomezia",
-            "zip": "00071",
-            "lat": 41.6693,
-            "lon": 12.5012,
-            "timezone": "Europe/Rome",
-            "isp": "Ehinet Srl",
-            "org": "Ehinet Srl",
-            "as": "AS43989 Ehinet Srl",
-            "query": "79.98.46.212",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 2.34
+            "response_time": 2.3
         },
         {
             "status": "success",
@@ -77,7 +58,26 @@
             "query": "91.192.25.158",
             "type": "socks4",
             "port": "4145",
-            "response_time": 3.99
+            "response_time": 2.45
+        },
+        {
+            "status": "success",
+            "country": "Italy",
+            "countryCode": "IT",
+            "region": "21",
+            "regionName": "Piedmont",
+            "city": "Gattinara",
+            "zip": "13045",
+            "lat": 45.6131,
+            "lon": 8.36463,
+            "timezone": "Europe/Rome",
+            "isp": "Wind TRE S.P.A",
+            "org": "INFOSTRADA",
+            "as": "AS1267 WIND TRE S.P.A.",
+            "query": "151.59.53.128",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 2.58
         },
         {
             "status": "success",
@@ -96,45 +96,7 @@
             "query": "84.8.248.36",
             "type": "http",
             "port": "3128",
-            "response_time": 4.6
-        },
-        {
-            "status": "success",
-            "country": "Italy",
-            "countryCode": "IT",
-            "region": "52",
-            "regionName": "Tuscany",
-            "city": "Portiglioni",
-            "zip": "",
-            "lat": 42.8805,
-            "lon": 10.7793,
-            "timezone": "Europe/Rome",
-            "isp": "DIGITAL TELECOMMUNICATION SERVICES 3th",
-            "org": "Digital Telecommunication Services",
-            "as": "AS49605 Digital Telecommunication Services S.r.l.",
-            "query": "185.8.148.81",
-            "type": "http",
-            "port": "8085",
-            "response_time": 5.33
-        },
-        {
-            "status": "success",
-            "country": "Italy",
-            "countryCode": "IT",
-            "region": "21",
-            "regionName": "Piedmont",
-            "city": "Volpiano",
-            "zip": "10088",
-            "lat": 45.1819,
-            "lon": 7.78924,
-            "timezone": "Europe/Rome",
-            "isp": "Auxilium",
-            "org": "Auxilium S.R.L",
-            "as": "AS205926 AUXILIUM S.R.L.",
-            "query": "185.191.97.1",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 5.79
+            "response_time": 5.89
         }
     ]
 }
