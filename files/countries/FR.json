@@ -1,8 +1,27 @@
 {
     "countryCode": "FR",
     "country": "France",
-    "count": 2,
+    "count": 5,
     "proxies": [
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "IDF",
+            "regionName": "\u00cele-de-France",
+            "city": "Paris",
+            "zip": "75015",
+            "lat": 48.8558,
+            "lon": 2.3494,
+            "timezone": "Europe/Paris",
+            "isp": "Alphalink SASU",
+            "org": "Initsys",
+            "as": "AS25540 Alphalink SASU",
+            "query": "130.93.44.160",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 1.25
+        },
         {
             "status": "success",
             "country": "France",
@@ -20,7 +39,45 @@
             "query": "141.94.22.37",
             "type": "http",
             "port": "3128",
-            "response_time": 1.08
+            "response_time": 1.48
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "IDF",
+            "regionName": "\u00cele-de-France",
+            "city": "Paris",
+            "zip": "75001",
+            "lat": 48.8558,
+            "lon": 2.3494,
+            "timezone": "Europe/Paris",
+            "isp": "Online SAS",
+            "org": "",
+            "as": "AS12876 Scaleway SAS",
+            "query": "195.154.206.222",
+            "type": "socks4",
+            "port": "9050",
+            "response_time": 6.52
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "PAC",
+            "regionName": "Provence-Alpes-C\u00f4te d'Azur",
+            "city": "Cannes",
+            "zip": "06150",
+            "lat": 43.5513,
+            "lon": 7.01275,
+            "timezone": "Europe/Paris",
+            "isp": "Netwo SAS",
+            "org": "Netwo",
+            "as": "AS35077 Netwo SAS",
+            "query": "166.108.136.193",
+            "type": "socks5",
+            "port": "1080",
+            "response_time": 6.64
         },
         {
             "status": "success",
@@ -39,7 +96,7 @@
             "query": "92.205.186.129",
             "type": "socks5",
             "port": "1080",
-            "response_time": 15.23
+            "response_time": 7.12
         }
     ]
 }
