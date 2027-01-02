@@ -1,7 +1,7 @@
 {
     "countryCode": "YE",
     "country": "Yemen",
-    "count": 2,
+    "count": 4,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,26 @@
             "query": "9.246.150.56",
             "type": "socks4",
             "port": "1080",
-            "response_time": 1.54
+            "response_time": 1.08
+        },
+        {
+            "status": "success",
+            "country": "Yemen",
+            "countryCode": "YE",
+            "region": "AD",
+            "regionName": "Aden",
+            "city": "Aden",
+            "zip": "",
+            "lat": 12.7854,
+            "lon": 45.0186,
+            "timezone": "Asia/Aden",
+            "isp": "Starlink Nrbiken1",
+            "org": "",
+            "as": "AS14593 Space Exploration Technologies Corporation",
+            "query": "9.246.73.92",
+            "type": "http",
+            "port": "8080",
+            "response_time": 2.44
         },
         {
             "status": "success",
@@ -39,7 +58,26 @@
             "query": "9.246.150.56",
             "type": "http",
             "port": "8085",
-            "response_time": 7.18
+            "response_time": 3.6
+        },
+        {
+            "status": "success",
+            "country": "Yemen",
+            "countryCode": "YE",
+            "region": "AD",
+            "regionName": "Aden",
+            "city": "Aden",
+            "zip": "",
+            "lat": 12.7854,
+            "lon": 45.0186,
+            "timezone": "Asia/Aden",
+            "isp": "Starlink Nrbiken1",
+            "org": "",
+            "as": "AS14593 Space Exploration Technologies Corporation",
+            "query": "209.198.150.36",
+            "type": "http",
+            "port": "80",
+            "response_time": 3.91
         }
     ]
 }
