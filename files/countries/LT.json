@@ -1,7 +1,7 @@
 {
     "countryCode": "LT",
     "country": "Lithuania",
-    "count": 1,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -14,13 +14,51 @@
             "lat": 54.6876,
             "lon": 25.2806,
             "timezone": "Europe/Vilnius",
+            "isp": "AB \"Ogmios Centras\"",
+            "org": "Intesta",
+            "as": "AS44613 Ogmios centras AS number",
+            "query": "93.93.61.153",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.54
+        },
+        {
+            "status": "success",
+            "country": "Lithuania",
+            "countryCode": "LT",
+            "region": "VL",
+            "regionName": "Vilnius",
+            "city": "Vilnius",
+            "zip": "01001",
+            "lat": 54.6876,
+            "lon": 25.2806,
+            "timezone": "Europe/Vilnius",
             "isp": "UAB \"Interneto vizija\"",
-            "org": "InternetoVizija",
+            "org": "RACKRAY",
             "as": "AS212531 Interneto vizija",
-            "query": "176.223.143.29",
+            "query": "80.209.227.196",
             "type": "http",
-            "port": "8118",
-            "response_time": 0.49
+            "port": "8443",
+            "response_time": 7.18
+        },
+        {
+            "status": "success",
+            "country": "Lithuania",
+            "countryCode": "LT",
+            "region": "VL",
+            "regionName": "Vilnius",
+            "city": "Vilnius",
+            "zip": "01001",
+            "lat": 54.6876,
+            "lon": 25.2806,
+            "timezone": "Europe/Vilnius",
+            "isp": "UAB \"Interneto vizija\"",
+            "org": "RACKRAY",
+            "as": "AS212531 Interneto vizija",
+            "query": "80.209.227.196",
+            "type": "socks5",
+            "port": "8443",
+            "response_time": 7.18
         }
     ]
 }
