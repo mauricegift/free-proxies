@@ -1,8 +1,27 @@
 {
     "countryCode": "CH",
     "country": "Switzerland",
-    "count": 1,
+    "count": 2,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Switzerland",
+            "countryCode": "CH",
+            "region": "VD",
+            "regionName": "Vaud",
+            "city": "Lausanne",
+            "zip": "1001",
+            "lat": 46.5189,
+            "lon": 6.6362,
+            "timezone": "Europe/Zurich",
+            "isp": "Saitis Network, N.Desir",
+            "org": "Ordi Services",
+            "as": "AS6893 Saitis Network, N.Desir",
+            "query": "62.220.129.81",
+            "type": "http",
+            "port": "8080",
+            "response_time": 3.48
+        },
         {
             "status": "success",
             "country": "Switzerland",
@@ -18,9 +37,9 @@
             "org": "Private Layer Inc",
             "as": "AS51852 Private Layer INC",
             "query": "179.43.187.120",
-            "type": "socks4",
+            "type": "socks5",
             "port": "8080",
-            "response_time": 1.71
+            "response_time": 13.19
         }
     ]
 }
