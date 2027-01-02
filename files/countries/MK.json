@@ -1,7 +1,7 @@
 {
     "countryCode": "MK",
     "country": "North Macedonia",
-    "count": 1,
+    "count": 2,
     "proxies": [
         {
             "status": "success",
@@ -11,16 +11,35 @@
             "regionName": "Grad Skopje",
             "city": "Skopje",
             "zip": "1000",
-            "lat": 42.0022,
-            "lon": 21.4199,
+            "lat": 41.9981,
+            "lon": 21.4254,
             "timezone": "Europe/Skopje",
-            "isp": "MTNET",
-            "org": "",
+            "isp": "INTERSPACE DOOEL Skopje",
+            "org": "Interspace Endusers",
+            "as": "AS200899 INTERSPACE DOOEL Skopje",
+            "query": "185.226.0.97",
+            "type": "http",
+            "port": "8081",
+            "response_time": 4.48
+        },
+        {
+            "status": "success",
+            "country": "North Macedonia",
+            "countryCode": "MK",
+            "region": "",
+            "regionName": "Grad Skopje",
+            "city": "Skopje",
+            "zip": "1000",
+            "lat": 41.9959,
+            "lon": 21.4328,
+            "timezone": "Europe/Skopje",
+            "isp": "Makedonski Telekom AD-Skopje",
+            "org": "Makedonski Telekom AD-Skopje",
             "as": "AS6821 Makedonski Telekom AD-Skopje",
-            "query": "62.162.215.250",
+            "query": "79.125.160.238",
             "type": "socks5",
             "port": "1080",
-            "response_time": 8.81
+            "response_time": 4.83
         }
     ]
 }
