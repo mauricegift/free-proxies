@@ -1,7 +1,7 @@
 {
     "countryCode": "HK",
     "country": "Hong Kong",
-    "count": 5,
+    "count": 9,
     "proxies": [
         {
             "status": "success",
@@ -20,7 +20,7 @@
             "query": "123.58.219.171",
             "type": "socks5",
             "port": "10808",
-            "response_time": 2.26
+            "response_time": 1.46
         },
         {
             "status": "success",
@@ -38,27 +38,46 @@
             "as": "AS4760 HKT Limited",
             "query": "219.77.174.65",
             "type": "http",
-            "port": "1080",
-            "response_time": 4.15
+            "port": "1081",
+            "response_time": 1.49
         },
         {
             "status": "success",
             "country": "Hong Kong",
             "countryCode": "HK",
-            "region": "",
-            "regionName": "Kowloon",
-            "city": "Hong Kong",
-            "zip": "999077",
-            "lat": 22.3193,
-            "lon": 114.169,
+            "region": "NKT",
+            "regionName": "Kwai Tsing District",
+            "city": "Kwai Chung",
+            "zip": "",
+            "lat": 22.374,
+            "lon": 114.1369,
             "timezone": "Asia/Hong_Kong",
-            "isp": "Union FU WAH Digital Technology Limited",
-            "org": "Union FU WAH Digital Technology Limited",
-            "as": "AS149175 UNION FU WAH DIGITAL TECHNOLOGY LIMITED",
-            "query": "39.109.76.241",
-            "type": "http",
-            "port": "8080",
-            "response_time": 4.79
+            "isp": "cognetcloud INC",
+            "org": "HONGKONG CLOUD NETWORK TECHNOLOGY CO., LIMITED",
+            "as": "AS401696 cognetcloud INC",
+            "query": "149.88.72.174",
+            "type": "socks5",
+            "port": "5555",
+            "response_time": 2.81
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "NSK",
+            "regionName": "Sai Kung District",
+            "city": "Tseung Kwan O",
+            "zip": "",
+            "lat": 22.3119,
+            "lon": 114.257,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "FASTMOS CO",
+            "org": "Fastmos Co., Limited",
+            "as": "AS400619 AROSSCLOUD INC.",
+            "query": "191.124.172.116",
+            "type": "socks5",
+            "port": "9050",
+            "response_time": 2.9
         },
         {
             "status": "success",
@@ -76,8 +95,8 @@
             "as": "AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
             "query": "150.107.38.220",
             "type": "socks5",
-            "port": "7890",
-            "response_time": 5.4
+            "port": "7891",
+            "response_time": 3.44
         },
         {
             "status": "success",
@@ -96,7 +115,64 @@
             "query": "156.238.237.121",
             "type": "socks5",
             "port": "1080",
-            "response_time": 7.47
+            "response_time": 4.41
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "HCW",
+            "regionName": "Central and Western District",
+            "city": "Hong Kong",
+            "zip": "",
+            "lat": 22.3193,
+            "lon": 114.1693,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "Huawei-Cloud",
+            "org": "",
+            "as": "AS136907 HUAWEI CLOUDS",
+            "query": "189.1.236.200",
+            "type": "http",
+            "port": "3128",
+            "response_time": 4.82
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "",
+            "regionName": "Kowloon",
+            "city": "Hong Kong",
+            "zip": "999077",
+            "lat": 22.3193,
+            "lon": 114.169,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "Alibaba.com LLC",
+            "org": "IPXO LLC, Zenlayer Inc, Delta Centric LLC",
+            "as": "AS45102 Alibaba (US) Technology Co., Ltd.",
+            "query": "47.83.130.74",
+            "type": "http",
+            "port": "3128",
+            "response_time": 6.27
+        },
+        {
+            "status": "success",
+            "country": "Hong Kong",
+            "countryCode": "HK",
+            "region": "KSS",
+            "regionName": "Sham Shui Po District",
+            "city": "Cheung Sha Wan",
+            "zip": "",
+            "lat": 22.3358,
+            "lon": 114.149,
+            "timezone": "Asia/Hong_Kong",
+            "isp": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+            "org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+            "as": "AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+            "query": "150.107.38.220",
+            "type": "socks5",
+            "port": "7890",
+            "response_time": 8.39
         }
     ]
 }
