@@ -1,46 +1,8 @@
 {
     "countryCode": "SE",
     "country": "Sweden",
-    "count": 3,
+    "count": 2,
     "proxies": [
-        {
-            "status": "success",
-            "country": "Sweden",
-            "countryCode": "SE",
-            "region": "Y",
-            "regionName": "V\u00e4sternorrland County",
-            "city": "Sundsvall",
-            "zip": "850 03",
-            "lat": 62.3924,
-            "lon": 17.3006,
-            "timezone": "Europe/Stockholm",
-            "isp": "Telia Company AB",
-            "org": "",
-            "as": "AS3301 Telia Company AB",
-            "query": "217.215.74.95",
-            "type": "socks4",
-            "port": "1080",
-            "response_time": 0.43
-        },
-        {
-            "status": "success",
-            "country": "Sweden",
-            "countryCode": "SE",
-            "region": "O",
-            "regionName": "V\u00e4stra G\u00f6taland County",
-            "city": "V\u00e4nersborg",
-            "zip": "462 37",
-            "lat": 58.3807,
-            "lon": 12.3234,
-            "timezone": "Europe/Stockholm",
-            "isp": "Bahnhof AB",
-            "org": "General Private",
-            "as": "AS8473 Bahnhof AB",
-            "query": "176.10.230.172",
-            "type": "http",
-            "port": "8080",
-            "response_time": 0.55
-        },
         {
             "status": "success",
             "country": "Sweden",
@@ -58,7 +20,26 @@
             "query": "56.228.13.15",
             "type": "http",
             "port": "25885",
-            "response_time": 3.1
+            "response_time": 0.98
+        },
+        {
+            "status": "success",
+            "country": "Sweden",
+            "countryCode": "SE",
+            "region": "AB",
+            "regionName": "Stockholm",
+            "city": "Stockholm",
+            "zip": "",
+            "lat": 59.32938,
+            "lon": 18.06871,
+            "timezone": "Europe/Stockholm",
+            "isp": "Amazon.com",
+            "org": "AWS EC2 (eu-north-1)",
+            "as": "AS16509 Amazon.com, Inc.",
+            "query": "56.228.13.15",
+            "type": "http",
+            "port": "21288",
+            "response_time": 2.06
         }
     ]
 }
