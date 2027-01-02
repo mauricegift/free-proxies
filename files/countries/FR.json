@@ -1,46 +1,8 @@
 {
     "countryCode": "FR",
     "country": "France",
-    "count": 7,
+    "count": 5,
     "proxies": [
-        {
-            "status": "success",
-            "country": "France",
-            "countryCode": "FR",
-            "region": "IDF",
-            "regionName": "\u00cele-de-France",
-            "city": "Paris",
-            "zip": "75000",
-            "lat": 48.8575,
-            "lon": 2.35138,
-            "timezone": "Europe/Paris",
-            "isp": "FBW NETWORKS SAS",
-            "org": "Beafort Limited",
-            "as": "AS34534 FBW NETWORKS SAS",
-            "query": "194.76.154.247",
-            "type": "socks4",
-            "port": "9050",
-            "response_time": 0.63
-        },
-        {
-            "status": "success",
-            "country": "France",
-            "countryCode": "FR",
-            "region": "HDF",
-            "regionName": "Hauts-de-France",
-            "city": "Roubaix",
-            "zip": "59100",
-            "lat": 50.6924,
-            "lon": 3.20113,
-            "timezone": "Europe/Paris",
-            "isp": "OVH SAS",
-            "org": "OVH",
-            "as": "AS16276 OVH SAS",
-            "query": "51.255.64.128",
-            "type": "socks4",
-            "port": "9050",
-            "response_time": 0.76
-        },
         {
             "status": "success",
             "country": "France",
@@ -58,26 +20,26 @@
             "query": "130.93.44.160",
             "type": "socks5",
             "port": "1080",
-            "response_time": 3.1
+            "response_time": 1.12
         },
         {
             "status": "success",
             "country": "France",
             "countryCode": "FR",
-            "region": "GES",
-            "regionName": "Grand Est",
-            "city": "Lauterbourg",
-            "zip": "67630",
-            "lat": 48.9742,
-            "lon": 8.1851,
+            "region": "IDF",
+            "regionName": "\u00cele-de-France",
+            "city": "Paris",
+            "zip": "75000",
+            "lat": 48.8575,
+            "lon": 2.35138,
             "timezone": "Europe/Paris",
-            "isp": "Contabo GmbH",
-            "org": "Contabo GmbH",
-            "as": "AS51167 Contabo GmbH",
-            "query": "161.97.78.86",
+            "isp": "FBW NETWORKS SAS",
+            "org": "Beafort Limited",
+            "as": "AS34534 FBW NETWORKS SAS",
+            "query": "194.76.154.247",
             "type": "socks4",
-            "port": "1080",
-            "response_time": 5.73
+            "port": "9050",
+            "response_time": 1.4
         },
         {
             "status": "success",
@@ -96,7 +58,26 @@
             "query": "141.94.22.37",
             "type": "http",
             "port": "3128",
-            "response_time": 7.0
+            "response_time": 2.82
+        },
+        {
+            "status": "success",
+            "country": "France",
+            "countryCode": "FR",
+            "region": "GES",
+            "regionName": "Grand Est",
+            "city": "Lauterbourg",
+            "zip": "67630",
+            "lat": 48.9742,
+            "lon": 8.1851,
+            "timezone": "Europe/Paris",
+            "isp": "Contabo GmbH",
+            "org": "Contabo GmbH",
+            "as": "AS51167 Contabo GmbH",
+            "query": "144.91.82.219",
+            "type": "socks4",
+            "port": "9050",
+            "response_time": 3.18
         },
         {
             "status": "success",
@@ -113,28 +94,9 @@
             "org": "Host Europe GmbH",
             "as": "AS21499 Host Europe GmbH",
             "query": "92.205.186.129",
-            "type": "socks5",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 7.68
-        },
-        {
-            "status": "success",
-            "country": "France",
-            "countryCode": "FR",
-            "region": "IDF",
-            "regionName": "\u00cele-de-France",
-            "city": "Paris",
-            "zip": "75001",
-            "lat": 48.8558,
-            "lon": 2.3494,
-            "timezone": "Europe/Paris",
-            "isp": "Akamai Technologies, Inc.",
-            "org": "Akamai Technologies, Inc.",
-            "as": "AS63949 Akamai Connected Cloud",
-            "query": "172.232.49.246",
-            "type": "socks5",
-            "port": "9190",
-            "response_time": 11.96
+            "response_time": 7.95
         }
     ]
 }
