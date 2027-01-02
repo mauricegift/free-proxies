@@ -1,8 +1,27 @@
 {
     "countryCode": "LT",
     "country": "Lithuania",
-    "count": 2,
+    "count": 3,
     "proxies": [
+        {
+            "status": "success",
+            "country": "Lithuania",
+            "countryCode": "LT",
+            "region": "VL",
+            "regionName": "Vilnius",
+            "city": "Vilnius",
+            "zip": "01001",
+            "lat": 54.6876,
+            "lon": 25.2806,
+            "timezone": "Europe/Vilnius",
+            "isp": "AB \"Ogmios Centras\"",
+            "org": "Intesta",
+            "as": "AS44613 Ogmios centras AS number",
+            "query": "93.93.61.153",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 1.61
+        },
         {
             "status": "success",
             "country": "Lithuania",
@@ -20,7 +39,7 @@
             "query": "80.209.227.196",
             "type": "http",
             "port": "8443",
-            "response_time": 7.1
+            "response_time": 3.57
         },
         {
             "status": "success",
@@ -39,7 +58,7 @@
             "query": "80.209.227.196",
             "type": "socks5",
             "port": "8443",
-            "response_time": 7.1
+            "response_time": 3.57
         }
     ]
 }
