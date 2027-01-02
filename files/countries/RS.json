@@ -1,7 +1,7 @@
 {
     "countryCode": "RS",
     "country": "Serbia",
-    "count": 4,
+    "count": 3,
     "proxies": [
         {
             "status": "success",
@@ -20,45 +20,7 @@
             "query": "109.245.110.145",
             "type": "socks4",
             "port": "4145",
-            "response_time": 1.79
-        },
-        {
-            "status": "success",
-            "country": "Serbia",
-            "countryCode": "RS",
-            "region": "",
-            "regionName": "Central Serbia",
-            "city": "Belgrade",
-            "zip": "",
-            "lat": 44.8125,
-            "lon": 20.4612,
-            "timezone": "Europe/Belgrade",
-            "isp": "Akton d.o.o.",
-            "org": "Akton",
-            "as": "AS25467 Akton d.o.o.",
-            "query": "82.214.91.50",
-            "type": "socks5",
-            "port": "1080",
-            "response_time": 2.66
-        },
-        {
-            "status": "success",
-            "country": "Serbia",
-            "countryCode": "RS",
-            "region": "VO",
-            "regionName": "Vojvodina",
-            "city": "Novi Sad",
-            "zip": "",
-            "lat": 45.25,
-            "lon": 19.8362,
-            "timezone": "Europe/Belgrade",
-            "isp": "TELEKOM SRBIJA a.d.",
-            "org": "Telekom BB",
-            "as": "AS8400 TELEKOM SRBIJA a.d.",
-            "query": "212.200.223.89",
-            "type": "http",
-            "port": "8080",
-            "response_time": 4.21
+            "response_time": 1.41
         },
         {
             "status": "success",
@@ -67,17 +29,36 @@
             "region": "00",
             "regionName": "Belgrade",
             "city": "Belgrade",
-            "zip": "",
+            "zip": "11000",
             "lat": 44.8046,
             "lon": 20.4637,
             "timezone": "Europe/Belgrade",
-            "isp": "Orion Telekom users in Odzaci",
+            "isp": "ORIONTELEKOM-WLINK",
             "org": "",
-            "as": "AS52116 Orion Telekom Tim d.o.o.Beograd",
-            "query": "81.18.52.54",
-            "type": "socks5",
+            "as": "AS9125 Drustvo za telekomunikacije Orion telekom doo Beograd-Zemun",
+            "query": "178.254.156.245",
+            "type": "socks4",
             "port": "1080",
-            "response_time": 6.43
+            "response_time": 2.68
+        },
+        {
+            "status": "success",
+            "country": "Serbia",
+            "countryCode": "RS",
+            "region": "00",
+            "regionName": "Belgrade",
+            "city": "Belgrade",
+            "zip": "11000",
+            "lat": 44.8046,
+            "lon": 20.4637,
+            "timezone": "Europe/Belgrade",
+            "isp": "Drustvo za telekomunikacije Orion telekom doo Beograd-Zemun",
+            "org": "Drustvo za telekomunikacije Orion telekom doo Beograd-Zemun",
+            "as": "AS9125 Drustvo za telekomunikacije Orion telekom doo Beograd-Zemun",
+            "query": "178.254.148.221",
+            "type": "socks4",
+            "port": "1080",
+            "response_time": 3.33
         }
     ]
 }
